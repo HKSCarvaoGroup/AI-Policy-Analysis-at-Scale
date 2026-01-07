@@ -1,0 +1,44 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+.Spotlight-V100
+.Trashes
+
+# Project-specific
+logs/
+output/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data files (optional - uncomment if you don't want to track large data files)
+# *.npy
+# *.pkl
+# *.h5
+
