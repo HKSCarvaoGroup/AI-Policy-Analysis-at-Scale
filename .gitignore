@@ -42,3 +42,6 @@ output/
 # *.pkl
 # *.h5
 
+# Large result files (>100MB, keep local only)
+policy_area_classification_results/classification_results.json
+rubric_validation_results/validation_results.json
