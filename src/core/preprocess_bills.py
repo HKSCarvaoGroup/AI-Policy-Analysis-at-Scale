@@ -12,13 +12,13 @@ import re
 # Legal boilerplate and filler words to filter out
 LEGAL_STOP_WORDS = {
     'shall', 'include', 'includes', 'including', 'included',
-    'section', 'sections', 'subsection', 'subsections',
-    'paragraph', 'paragraphs', 'subparagraph', 'subparagraphs',
+    'section', 'sections', 'subsection', 'subsections', 'sec', 'secs',
+    'paragraph', 'paragraphs', 'subparagraph', 'subparagraphs', 'para', 'paras',
     'clause', 'clauses', 'subclause', 'subclauses',
-    'act', 'acts', 'amendment', 'amendments',
+    'act', 'acts', 'amendment', 'amendments', 'amend', 'insert', 'delete', 'strike', 'redesignate',
     'congress', 'senate', 'house', 'representative', 'representatives',
     'senator', 'senators', 'bill', 'bills', 'resolution', 'resolutions',
-    'title', 'titles', 'chapter', 'chapters', 'article', 'articles',
+    'title', 'titles', 'chapter', 'chapters', 'article', 'articles', 'art',
     'part', 'parts', 'division', 'divisions',
     'may', 'must', 'will', 'would', 'should', 'could',
     'herein', 'hereof', 'hereto', 'hereunder', 'thereof', 'thereto',

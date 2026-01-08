@@ -161,20 +161,17 @@ class TFIDFAnalyzer:
         
         documents = []
         
-        # Find all JSON result files
-        json_files = list(policy_path.glob("*_results.json"))
+        # Find all token files (preferred over old JSON files)
+        token_files = list(policy_path.glob("*_tokens.txt"))
         
-        for json_file in json_files:
+        for token_file in token_files:
             try:
-                with open(json_file, 'r', encoding='utf-8') as f:
-                    data = json.load(f)
+                # Read tokens from file (one token per line)
+                with open(token_file, 'r', encoding='utf-8') as f:
+                    tokens = [line.strip() for line in f if line.strip()]
                 
-                # Get document identifier
-                bill_info = data.get("bill_info", {})
-                doc_name = bill_info.get("bill_number", json_file.stem)
-                
-                # Get tokens from the results
-                tokens = data.get("tokens", [])
+                # Get document identifier from filename
+                doc_name = token_file.stem.replace("_tokens", "")
                 
                 if tokens and len(tokens) > 0:
                     # Filter out legal stop words and numbers
@@ -184,10 +181,10 @@ class TFIDFAnalyzer:
                     documents.append((doc_name, token_string))
                     print(f"  Loaded {doc_name}: {len(tokens):,} tokens (filtered to {len(filtered_tokens):,})")
                 else:
-                    print(f"  Warning: No tokens found in {json_file.name}")
+                    print(f"  Warning: No tokens found in {token_file.name}")
             
             except Exception as e:
-                print(f"  Error loading {json_file.name}: {e}")
+                print(f"  Error loading {token_file.name}: {e}")
         
         return documents
     
