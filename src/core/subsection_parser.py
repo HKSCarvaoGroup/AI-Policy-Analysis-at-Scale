@@ -23,15 +23,18 @@ class SubsectionParser:
     - The smallest common unit of legislation
     """
     
-    def __init__(self, min_subsection_length: int = 30):
+    def __init__(self, min_subsection_length: int = 30, filter_boilerplate: bool = True):
         """
         Initialize subsection parser.
         
         Args:
             min_subsection_length: Minimum words in a subsection (default: 30)
                                    Subsections shorter than this are excluded
+            filter_boilerplate: Whether to filter out boilerplate subsections (default: True)
+                               Filters common administrative sections like "Effective Date", "Definitions", etc.
         """
         self.min_subsection_length = min_subsection_length
+        self.filter_boilerplate = filter_boilerplate
         
         # Patterns for identifying subsections and sections
         # Common patterns: (a), (b), (1), (2), (A), (B), etc.
@@ -214,21 +217,38 @@ class SubsectionParser:
         if len(words) < self.min_subsection_length:
             return False
         
-        # Filter out common boilerplate patterns
-        boilerplate_patterns = [
-            r'^Effective Date',
-            r'^Authorization of Appropriations',
-            r'^Short Title',
-            r'^Table of Contents',
-            r'^Definitions',
-            r'^Severability',
-            r'^Sunset',
-        ]
-        
-        first_line = text.split('\n')[0].strip()
-        for pattern in boilerplate_patterns:
-            if re.match(pattern, first_line, re.IGNORECASE):
-                return False
+        # Filter out common boilerplate patterns (if enabled)
+        # Based on Table 13: Common boilerplate subsection titles
+        if self.filter_boilerplate:
+            boilerplate_patterns = [
+                r'^Effective Date',
+                r'^Authorization of Appropriations',
+                r'^Vacancies',
+                r'^Termination',
+                r'^Table of Contents',
+                r'^Short Title',
+                r'^Reference',
+                r'^Sunset',
+                r'^Appropriation',
+                r'^Severability',
+                r'^Matching Requirement',
+                r'^Definitions',
+                # Additional common boilerplate
+                r'^Conforming Amendment',
+                r'^Clerical Amendment',
+                r'^Applicability',
+                r'^Rule of Construction',
+                r'^Savings Provision',
+                r'^Funding',
+                r'^Budget',
+                r'^Authorization',
+                r'^Repeal',
+            ]
+            
+            first_line = text.split('\n')[0].strip()
+            for pattern in boilerplate_patterns:
+                if re.match(pattern, first_line, re.IGNORECASE):
+                    return False
         
         return True
     

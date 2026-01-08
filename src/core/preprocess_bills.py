@@ -166,18 +166,37 @@ class BillPreprocessor:
             if processed_token in LEGAL_STOP_WORDS:
                 continue
             
-            # Filter out numbers (including dates like "2022/1925", "2022-1925", etc.)
-            # Match pure numbers, numbers with slashes, dashes, or periods
+            # Filter out pure numbers and dates (e.g., "2022", "2022/1925", "09/12/2022")
             if re.match(r'^[\d./\-]+$', processed_token):
                 continue
             
-            # Filter out tokens that are mostly numbers (e.g., "2022a", "section2022")
-            # But keep words that might have numbers in them if they're meaningful
-            # (e.g., "section2" could be meaningful, but "2022abc" is probably not)
-            if re.match(r'^\d+[a-z]*$', processed_token) or re.match(r'^[a-z]*\d+$', processed_token):
-                # Only filter if it's clearly a date/year pattern
-                if re.match(r'^(19|20)\d{2}[a-z]*$', processed_token):
+            # Filter out tokens with parentheses and numbers (e.g., "8(3", "ares(2022)8573176")
+            if '(' in processed_token or ')' in processed_token:
+                continue
+            
+            # Filter out placeholder tokens (e.g., "xxx", "yyy", "zzz")
+            if re.match(r'^([xyz])\1+$', processed_token, re.IGNORECASE):
+                continue
+            
+            # Filter out tokens that are mostly numbers with few letters
+            # (e.g., "2022a", "14th", but keep meaningful words like "section2")
+            if re.match(r'^\d+[a-z]{0,2}$', processed_token):
+                continue
+            
+            # Filter out tokens starting with letters but dominated by numbers
+            # (e.g., "ares8573176") - if >50% digits, likely a code
+            if len(processed_token) > 3:
+                digit_ratio = sum(c.isdigit() for c in processed_token) / len(processed_token)
+                if digit_ratio > 0.5:
                     continue
+            
+            # Filter out single characters and very short tokens (unless they're common words)
+            if len(processed_token) < 2:
+                continue
+            
+            # Only keep tokens that are purely alphabetic at this point
+            if not processed_token.isalpha():
+                continue
             
             tokens.append(processed_token)
         
