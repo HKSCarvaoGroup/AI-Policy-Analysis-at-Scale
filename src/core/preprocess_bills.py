@@ -36,7 +36,17 @@ LEGAL_STOP_WORDS = {
     'addressee', 'implementing', 'delegated', 'annex', 'regulation',
     'deem', 'lay', 'ensure', 'time',
     'mean', 'concern', 'submit', 'file', 'files', 'submitted', 'submission',
-    'appropriate', 'date', 'head', 'day', 'days', 'u.s.', 'us', 'new', 'newly'
+    'appropriate', 'date', 'head', 'day', 'days', 'u.s.', 'us', 'new', 'newly',
+    # Month names (full and abbreviated)
+    'january', 'february', 'march', 'april', 'may', 'june',
+    'july', 'august', 'september', 'october', 'november', 'december',
+    'jan', 'mar', 'apr', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec',
+    # AI-specific terms (not distinctive across AI policy bills)
+    'ai', 'artificial', 'intelligence', 'machine', 'learning',
+    'algorithm', 'algorithmic', 'algorithms',
+    # Common generic terms that appear everywhere
+    'system', 'systems', 'technology', 'technologies',
+    'model', 'models', 'datum', 'data'
 }
 
 
