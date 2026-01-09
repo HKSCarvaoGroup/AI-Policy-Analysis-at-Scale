@@ -1,0 +1,52 @@
+================================================================================
+RUBRIC SCORING RESULTS
+================================================================================
+
+Bill: TRUMP EO - PREVENTING WOKE AI IN THE FEDERAL GOVERNMENT – THE WHITE HOUSE
+Top Index: safety_security
+Top Score: 0.4537
+
+--------------------------------------------------------------------------------
+INDEX SCORES (Sorted by Score)
+--------------------------------------------------------------------------------
+
+SAFETY_SECURITY INDEX: 0.4537
+  Testing & Evaluation Requirements                  | Similarity: 0.4621 | Weight: 0.20 | Weighted: 0.0924
+  Incident Reporting & Transparency                  | Similarity: 0.5182 | Weight: 0.15 | Weighted: 0.0777
+  Human Oversight & Accountability                   | Similarity: 0.4650 | Weight: 0.15 | Weighted: 0.0697
+  Third-Party Audits & Compliance                    | Similarity: 0.4632 | Weight: 0.15 | Weighted: 0.0695
+  Cybersecurity Provisions                           | Similarity: 0.3739 | Weight: 0.15 | Weighted: 0.0561
+  Risk Categorization / Tiered Obligations           | Similarity: 0.4529 | Weight: 0.10 | Weighted: 0.0453
+  Public Safety Protections                          | Similarity: 0.4296 | Weight: 0.10 | Weighted: 0.0430
+
+PUBLIC_INTEREST INDEX: 0.4229
+  Consumer Protection                                | Similarity: 0.4702 | Weight: 0.20 | Weighted: 0.0940
+  Bias & Fairness                                    | Similarity: 0.4417 | Weight: 0.20 | Weighted: 0.0883
+  Transparency & Explainability                      | Similarity: 0.5477 | Weight: 0.15 | Weighted: 0.0822
+  Privacy & Data Rights                              | Similarity: 0.2904 | Weight: 0.20 | Weighted: 0.0581
+  Accessibility & Inclusion                          | Similarity: 0.3559 | Weight: 0.15 | Weighted: 0.0534
+  Civil Liberties & Human Rights                     | Similarity: 0.4691 | Weight: 0.10 | Weighted: 0.0469
+
+ANTITRUST INDEX: 0.4193
+  Market Concentration & Dominance                   | Similarity: 0.3958 | Weight: 0.25 | Weighted: 0.0990
+  Competition Enforcement Resources                  | Similarity: 0.4490 | Weight: 0.20 | Weighted: 0.0898
+  Interoperability & Open Standards                  | Similarity: 0.4358 | Weight: 0.20 | Weighted: 0.0872
+  Merger & Acquisition Scrutiny                      | Similarity: 0.4076 | Weight: 0.20 | Weighted: 0.0815
+  Data Access & Sharing Provisions                   | Similarity: 0.4121 | Weight: 0.15 | Weighted: 0.0618
+
+NATIONAL_SECURITY INDEX: 0.3674
+  Defense & Military Applications                    | Similarity: 0.4308 | Weight: 0.20 | Weighted: 0.0862
+  Critical Infrastructure Protection                 | Similarity: 0.3189 | Weight: 0.20 | Weighted: 0.0638
+  Foreign Influence & Espionage                      | Similarity: 0.3797 | Weight: 0.15 | Weighted: 0.0570
+  Export Controls & Tech Sovereignty                 | Similarity: 0.3795 | Weight: 0.15 | Weighted: 0.0569
+  Interagency & International Coordination           | Similarity: 0.3479 | Weight: 0.15 | Weighted: 0.0522
+  Cyber Defense & Resilience                         | Similarity: 0.3426 | Weight: 0.15 | Weighted: 0.0514
+
+INDUSTRIAL_POLICY INDEX: 0.3529
+  Workforce Development                              | Similarity: 0.3864 | Weight: 0.20 | Weighted: 0.0773
+  R&D Investment & Incentives                        | Similarity: 0.3582 | Weight: 0.20 | Weighted: 0.0716
+  Global Competitiveness                             | Similarity: 0.3965 | Weight: 0.15 | Weighted: 0.0595
+  Domestic Manufacturing & Supply Chains             | Similarity: 0.2972 | Weight: 0.20 | Weighted: 0.0594
+  Infrastructure & Compute Capacity                  | Similarity: 0.3387 | Weight: 0.15 | Weighted: 0.0508
+  SME & Startup Support                              | Similarity: 0.3425 | Weight: 0.10 | Weighted: 0.0342
+

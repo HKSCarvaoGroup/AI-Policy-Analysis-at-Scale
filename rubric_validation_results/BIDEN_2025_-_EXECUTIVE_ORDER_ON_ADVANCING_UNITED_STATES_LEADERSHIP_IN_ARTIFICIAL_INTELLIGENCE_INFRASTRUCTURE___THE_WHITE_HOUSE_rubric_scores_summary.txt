@@ -1,0 +1,52 @@
+================================================================================
+RUBRIC SCORING RESULTS
+================================================================================
+
+Bill: BIDEN 2025 - EXECUTIVE ORDER ON ADVANCING UNITED STATES LEADERSHIP IN ARTIFICIAL INTELLIGENCE INFRASTRUCTURE _ THE WHITE HOUSE
+Top Index: national_security
+Top Score: 0.5508
+
+--------------------------------------------------------------------------------
+INDEX SCORES (Sorted by Score)
+--------------------------------------------------------------------------------
+
+NATIONAL_SECURITY INDEX: 0.5508
+  Defense & Military Applications                    | Similarity: 0.6129 | Weight: 0.20 | Weighted: 0.1226
+  Critical Infrastructure Protection                 | Similarity: 0.5098 | Weight: 0.20 | Weighted: 0.1020
+  Export Controls & Tech Sovereignty                 | Similarity: 0.5602 | Weight: 0.15 | Weighted: 0.0840
+  Cyber Defense & Resilience                         | Similarity: 0.5596 | Weight: 0.15 | Weighted: 0.0839
+  Foreign Influence & Espionage                      | Similarity: 0.5300 | Weight: 0.15 | Weighted: 0.0795
+  Interagency & International Coordination           | Similarity: 0.5253 | Weight: 0.15 | Weighted: 0.0788
+
+INDUSTRIAL_POLICY INDEX: 0.5427
+  Domestic Manufacturing & Supply Chains             | Similarity: 0.5440 | Weight: 0.20 | Weighted: 0.1088
+  Workforce Development                              | Similarity: 0.5230 | Weight: 0.20 | Weighted: 0.1046
+  R&D Investment & Incentives                        | Similarity: 0.5134 | Weight: 0.20 | Weighted: 0.1027
+  Global Competitiveness                             | Similarity: 0.6011 | Weight: 0.15 | Weighted: 0.0902
+  Infrastructure & Compute Capacity                  | Similarity: 0.5889 | Weight: 0.15 | Weighted: 0.0883
+  SME & Startup Support                              | Similarity: 0.4807 | Weight: 0.10 | Weighted: 0.0481
+
+ANTITRUST INDEX: 0.4926
+  Market Concentration & Dominance                   | Similarity: 0.5075 | Weight: 0.25 | Weighted: 0.1269
+  Merger & Acquisition Scrutiny                      | Similarity: 0.5262 | Weight: 0.20 | Weighted: 0.1052
+  Competition Enforcement Resources                  | Similarity: 0.4859 | Weight: 0.20 | Weighted: 0.0972
+  Interoperability & Open Standards                  | Similarity: 0.4367 | Weight: 0.20 | Weighted: 0.0873
+  Data Access & Sharing Provisions                   | Similarity: 0.5067 | Weight: 0.15 | Weighted: 0.0760
+
+SAFETY_SECURITY INDEX: 0.4836
+  Testing & Evaluation Requirements                  | Similarity: 0.5036 | Weight: 0.20 | Weighted: 0.1007
+  Cybersecurity Provisions                           | Similarity: 0.5337 | Weight: 0.15 | Weighted: 0.0801
+  Incident Reporting & Transparency                  | Similarity: 0.4871 | Weight: 0.15 | Weighted: 0.0731
+  Human Oversight & Accountability                   | Similarity: 0.4692 | Weight: 0.15 | Weighted: 0.0704
+  Third-Party Audits & Compliance                    | Similarity: 0.4430 | Weight: 0.15 | Weighted: 0.0665
+  Public Safety Protections                          | Similarity: 0.5097 | Weight: 0.10 | Weighted: 0.0510
+  Risk Categorization / Tiered Obligations           | Similarity: 0.4192 | Weight: 0.10 | Weighted: 0.0419
+
+PUBLIC_INTEREST INDEX: 0.4437
+  Consumer Protection                                | Similarity: 0.4773 | Weight: 0.20 | Weighted: 0.0955
+  Bias & Fairness                                    | Similarity: 0.4256 | Weight: 0.20 | Weighted: 0.0851
+  Accessibility & Inclusion                          | Similarity: 0.5324 | Weight: 0.15 | Weighted: 0.0799
+  Privacy & Data Rights                              | Similarity: 0.3338 | Weight: 0.20 | Weighted: 0.0668
+  Transparency & Explainability                      | Similarity: 0.4352 | Weight: 0.15 | Weighted: 0.0653
+  Civil Liberties & Human Rights                     | Similarity: 0.5126 | Weight: 0.10 | Weighted: 0.0513
+

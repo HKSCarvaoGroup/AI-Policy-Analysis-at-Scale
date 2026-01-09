@@ -1,0 +1,81 @@
+{
+  "calculate_probabilities": false,
+  "language": null,
+  "low_memory": false,
+  "min_topic_size": 10,
+  "n_gram_range": [
+    1,
+    1
+  ],
+  "nr_topics": null,
+  "seed_topic_list": [
+    [
+      "testing",
+      "evaluation",
+      "validation",
+      "red team",
+      "benchmark"
+    ],
+    [
+      "incident",
+      "reporting",
+      "disclosure",
+      "transparency",
+      "accountability"
+    ],
+    [
+      "oversight",
+      "human-in-the-loop",
+      "supervision",
+      "monitoring"
+    ],
+    [
+      "cybersecurity",
+      "encryption",
+      "protection",
+      "vulnerability",
+      "secure"
+    ],
+    [
+      "risk",
+      "assessment",
+      "categorization",
+      "high-risk",
+      "tiered"
+    ],
+    [
+      "audit",
+      "certification",
+      "compliance",
+      "third-party",
+      "verification"
+    ],
+    [
+      "safety",
+      "harm",
+      "protection",
+      "consumer",
+      "fraud"
+    ],
+    [
+      "mandates",
+      "pre-deployment testing",
+      "red teaming",
+      "safety benchmark"
+    ],
+    [
+      "liability",
+      "pre-deployment",
+      "evaluation",
+      "benchmark",
+      "transparency",
+      "export controls",
+      "AI chips",
+      "semiconductor"
+    ]
+  ],
+  "top_n_words": 10,
+  "verbose": true,
+  "zeroshot_min_similarity": 0.7,
+  "zeroshot_topic_list": null
+}

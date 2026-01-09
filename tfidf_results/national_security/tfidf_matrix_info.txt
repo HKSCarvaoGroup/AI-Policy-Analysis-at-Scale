@@ -1,0 +1,8 @@
+TF-IDF Matrix Information
+================================================================================
+
+Policy Area: national_security
+Number of Documents: 8
+Vocabulary Size: 1000
+Matrix Shape: (8, 1000)
+Average Similarity: 0.3272

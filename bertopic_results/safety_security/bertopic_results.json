@@ -1,0 +1,673 @@
+{
+  "policy_area": "safety_security",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "num_documents": 14,
+  "num_topics": 4,
+  "guided": true,
+  "topics": [
+    {
+      "topic_id": 0,
+      "count": 4,
+      "name": "0_regulation_obligations_law_competent authorities",
+      "words": [
+        {
+          "word": "regulation",
+          "score": 0.34830033779144287
+        },
+        {
+          "word": "obligations",
+          "score": 0.3361302316188812
+        },
+        {
+          "word": "law",
+          "score": 0.3050854504108429
+        },
+        {
+          "word": "competent authorities",
+          "score": 0.3014242947101593
+        },
+        {
+          "word": "purpose models",
+          "score": 0.30051013827323914
+        },
+        {
+          "word": "general purpose models",
+          "score": 0.29093948006629944
+        },
+        {
+          "word": "protection",
+          "score": 0.2766992151737213
+        },
+        {
+          "word": "fundamental rights",
+          "score": 0.254936158657074
+        },
+        {
+          "word": "high risk systems",
+          "score": 0.250705748796463
+        },
+        {
+          "word": "safety",
+          "score": 0.24471816420555115
+        }
+      ],
+      "representation": [
+        "regulation",
+        "obligations",
+        "law",
+        "competent authorities",
+        "purpose models",
+        "general purpose models",
+        "protection",
+        "fundamental rights",
+        "high risk systems",
+        "safety"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "count": 4,
+      "name": "1_oversight_technological_regulatory_agents",
+      "words": [
+        {
+          "word": "oversight",
+          "score": 0.3506582975387573
+        },
+        {
+          "word": "technological",
+          "score": 0.32707905769348145
+        },
+        {
+          "word": "regulatory",
+          "score": 0.32636895775794983
+        },
+        {
+          "word": "agents",
+          "score": 0.3222372233867645
+        },
+        {
+          "word": "action plan",
+          "score": 0.32167354226112366
+        },
+        {
+          "word": "federal government",
+          "score": 0.31640174984931946
+        },
+        {
+          "word": "agencies",
+          "score": 0.31180912256240845
+        },
+        {
+          "word": "safety",
+          "score": 0.3103659749031067
+        },
+        {
+          "word": "government",
+          "score": 0.30883508920669556
+        },
+        {
+          "word": "critical infrastructure",
+          "score": 0.29642656445503235
+        }
+      ],
+      "representation": [
+        "oversight",
+        "technological",
+        "regulatory",
+        "agents",
+        "action plan",
+        "federal government",
+        "agencies",
+        "safety",
+        "government",
+        "critical infrastructure"
+      ]
+    },
+    {
+      "topic_id": 2,
+      "count": 3,
+      "name": "2_export control reform_industry security_security mechanisms_export control classification",
+      "words": [
+        {
+          "word": "export control reform",
+          "score": 0.40681546926498413
+        },
+        {
+          "word": "industry security",
+          "score": 0.39017394185066223
+        },
+        {
+          "word": "security mechanisms",
+          "score": 0.3769848048686981
+        },
+        {
+          "word": "export control classification",
+          "score": 0.366451233625412
+        },
+        {
+          "word": "export control",
+          "score": 0.34181246161460876
+        },
+        {
+          "word": "control reform",
+          "score": 0.31793591380119324
+        },
+        {
+          "word": "remote access",
+          "score": 0.3159950375556946
+        },
+        {
+          "word": "remote access items",
+          "score": 0.3074583411216736
+        },
+        {
+          "word": "integrated",
+          "score": 0.2960986793041229
+        },
+        {
+          "word": "advanced integrated",
+          "score": 0.29442593455314636
+        }
+      ],
+      "representation": [
+        "export control reform",
+        "industry security",
+        "security mechanisms",
+        "export control classification",
+        "export control",
+        "control reform",
+        "remote access",
+        "remote access items",
+        "integrated",
+        "advanced integrated"
+      ]
+    },
+    {
+      "topic_id": 3,
+      "count": 3,
+      "name": "3_government operations_federal law_federal_regulation",
+      "words": [
+        {
+          "word": "government operations",
+          "score": 0.3276355266571045
+        },
+        {
+          "word": "federal law",
+          "score": 0.32665807008743286
+        },
+        {
+          "word": "federal",
+          "score": 0.31231802701950073
+        },
+        {
+          "word": "regulation",
+          "score": 0.2932623326778412
+        },
+        {
+          "word": "government",
+          "score": 0.2891543507575989
+        },
+        {
+          "word": "critical safety",
+          "score": 0.2810245156288147
+        },
+        {
+          "word": "safety",
+          "score": 0.2567571997642517
+        },
+        {
+          "word": "covered employees",
+          "score": 0.23968908190727234
+        },
+        {
+          "word": "consortium",
+          "score": 0.23513098061084747
+        },
+        {
+          "word": "agency",
+          "score": 0.23372898995876312
+        }
+      ],
+      "representation": [
+        "government operations",
+        "federal law",
+        "federal",
+        "regulation",
+        "government",
+        "critical safety",
+        "safety",
+        "covered employees",
+        "consortium",
+        "agency"
+      ]
+    }
+  ],
+  "document_topics": [
+    {
+      "document": "Code_of_Practice_for_GeneralPurpose_AI_Models_Copyright_Chapter_fshXtuvTnRbVP8mccv9oQAjdo_118115",
+      "primary_topic": 0,
+      "primary_probability": 1.0,
+      "primary_topic_name": "0_regulation_obligations_law_competent authorities",
+      "secondary_topics": [],
+      "topic_distribution": {
+        "0": {
+          "probability": 0.7215827458239297,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        },
+        "1": {
+          "probability": 0.11919172036170023,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        },
+        "2": {
+          "probability": 0.011651857905260701,
+          "topic_name": "2_export control reform_industry security_security mechanisms_export control classification"
+        },
+        "3": {
+          "probability": 0.14757367590910933,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        }
+      },
+      "has_mixed_topics": false
+    },
+    {
+      "document": "CAIP-RFI-2025",
+      "primary_topic": 1,
+      "primary_probability": 1.0,
+      "primary_topic_name": "1_oversight_technological_regulatory_agents",
+      "secondary_topics": [
+        {
+          "topic": 3,
+          "probability": 0.2075160906047487,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        }
+      ],
+      "topic_distribution": {
+        "0": {
+          "probability": 0.149786187011962,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        },
+        "1": {
+          "probability": 0.6059112470834099,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        },
+        "2": {
+          "probability": 0.036786475299879384,
+          "topic_name": "2_export control reform_industry security_security mechanisms_export control classification"
+        },
+        "3": {
+          "probability": 0.2075160906047487,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        }
+      },
+      "has_mixed_topics": true
+    },
+    {
+      "document": "Code_of_Practice_for_GeneralPurpose_AI_Models_Transparency_Chapter_PRBovKWAFZP1cstpd8DEuwCWQQ_118120",
+      "primary_topic": 0,
+      "primary_probability": 1.0,
+      "primary_topic_name": "0_regulation_obligations_law_competent authorities",
+      "secondary_topics": [
+        {
+          "topic": 3,
+          "probability": 0.1886830261885281,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        }
+      ],
+      "topic_distribution": {
+        "0": {
+          "probability": 0.6708906285150905,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        },
+        "1": {
+          "probability": 0.13202719678287006,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        },
+        "3": {
+          "probability": 0.1886830261885281,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        }
+      },
+      "has_mixed_topics": true
+    },
+    {
+      "document": "hr5885_119th_congress",
+      "primary_topic": 2,
+      "primary_probability": 1.0,
+      "primary_topic_name": "2_export control reform_industry security_security mechanisms_export control classification",
+      "secondary_topics": [],
+      "topic_distribution": {
+        "0": {
+          "probability": 0.047641658121660095,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        },
+        "1": {
+          "probability": 0.08102162507193748,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        },
+        "2": {
+          "probability": 0.8541595965267821,
+          "topic_name": "2_export control reform_industry security_security mechanisms_export control classification"
+        },
+        "3": {
+          "probability": 0.01717712027962034,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        }
+      },
+      "has_mixed_topics": false
+    },
+    {
+      "document": "Code_of_Practice_for_GeneralPurpose_AI_Models_Safety_and_Security_Chapter_hchDfNmrzSPiuU5PNh77HCxHu0c_118119",
+      "primary_topic": 0,
+      "primary_probability": 1.0,
+      "primary_topic_name": "0_regulation_obligations_law_competent authorities",
+      "secondary_topics": [
+        {
+          "topic": 3,
+          "probability": 0.23167850888968436,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        },
+        {
+          "topic": 1,
+          "probability": 0.17365181251623057,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        }
+      ],
+      "topic_distribution": {
+        "0": {
+          "probability": 0.5835502365296059,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        },
+        "1": {
+          "probability": 0.17365181251623057,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        },
+        "2": {
+          "probability": 0.011119442064479066,
+          "topic_name": "2_export control reform_industry security_security mechanisms_export control classification"
+        },
+        "3": {
+          "probability": 0.23167850888968436,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        }
+      },
+      "has_mixed_topics": true
+    },
+    {
+      "document": "NY Raise Act",
+      "primary_topic": 3,
+      "primary_probability": 0.9746753883263956,
+      "primary_topic_name": "3_government operations_federal law_federal_regulation",
+      "secondary_topics": [
+        {
+          "topic": 0,
+          "probability": 0.21727843426781882,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        },
+        {
+          "topic": 1,
+          "probability": 0.15660912111744946,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        }
+      ],
+      "topic_distribution": {
+        "0": {
+          "probability": 0.21727843426781882,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        },
+        "1": {
+          "probability": 0.15660912111744946,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        },
+        "2": {
+          "probability": 0.012368985326817588,
+          "topic_name": "2_export control reform_industry security_security mechanisms_export control classification"
+        },
+        "3": {
+          "probability": 0.6137434592879141,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        }
+      },
+      "has_mixed_topics": true
+    },
+    {
+      "document": "California-2025-SB53-Enrolled",
+      "primary_topic": 3,
+      "primary_probability": 1.0,
+      "primary_topic_name": "3_government operations_federal law_federal_regulation",
+      "secondary_topics": [
+        {
+          "topic": 1,
+          "probability": 0.15312781507950785,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        }
+      ],
+      "topic_distribution": {
+        "0": {
+          "probability": 0.13215530698171032,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        },
+        "1": {
+          "probability": 0.15312781507950785,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        },
+        "3": {
+          "probability": 0.7047553574003358,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        }
+      },
+      "has_mixed_topics": true
+    },
+    {
+      "document": "Anthropic-AI-RFI-2025",
+      "primary_topic": 1,
+      "primary_probability": 1.0,
+      "primary_topic_name": "1_oversight_technological_regulatory_agents",
+      "secondary_topics": [
+        {
+          "topic": 3,
+          "probability": 0.1664501809637191,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        },
+        {
+          "topic": 0,
+          "probability": 0.1548839945125841,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        }
+      ],
+      "topic_distribution": {
+        "0": {
+          "probability": 0.1548839945125841,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        },
+        "1": {
+          "probability": 0.615314581278397,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        },
+        "2": {
+          "probability": 0.06335124324529984,
+          "topic_name": "2_export control reform_industry security_security mechanisms_export control classification"
+        },
+        "3": {
+          "probability": 0.1664501809637191,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        }
+      },
+      "has_mixed_topics": true
+    },
+    {
+      "document": "Cali SB 53",
+      "primary_topic": 3,
+      "primary_probability": 1.0,
+      "primary_topic_name": "3_government operations_federal law_federal_regulation",
+      "secondary_topics": [
+        {
+          "topic": 1,
+          "probability": 0.15271056224770596,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        }
+      ],
+      "topic_distribution": {
+        "0": {
+          "probability": 0.13123675173150673,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        },
+        "1": {
+          "probability": 0.15271056224770596,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        },
+        "2": {
+          "probability": 0.010166054854803899,
+          "topic_name": "2_export control reform_industry security_security mechanisms_export control classification"
+        },
+        "3": {
+          "probability": 0.7058866311659835,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        }
+      },
+      "has_mixed_topics": true
+    },
+    {
+      "document": "hr2683_119th_congress",
+      "primary_topic": 2,
+      "primary_probability": 1.0,
+      "primary_topic_name": "2_export control reform_industry security_security mechanisms_export control classification",
+      "secondary_topics": [],
+      "topic_distribution": {
+        "0": {
+          "probability": 0.024879437239458492,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        },
+        "1": {
+          "probability": 0.03706643627915794,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        },
+        "2": {
+          "probability": 0.9300550486273226,
+          "topic_name": "2_export control reform_industry security_security mechanisms_export control classification"
+        }
+      },
+      "has_mixed_topics": false
+    },
+    {
+      "document": "EU AI Act",
+      "primary_topic": 0,
+      "primary_probability": 1.0,
+      "primary_topic_name": "0_regulation_obligations_law_competent authorities",
+      "secondary_topics": [],
+      "topic_distribution": {
+        "0": {
+          "probability": 0.7397102052176858,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        },
+        "1": {
+          "probability": 0.1276540809846828,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        },
+        "2": {
+          "probability": 0.021649275996000413,
+          "topic_name": "2_export control reform_industry security_security mechanisms_export control classification"
+        },
+        "3": {
+          "probability": 0.11098643780163084,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        }
+      },
+      "has_mixed_topics": false
+    },
+    {
+      "document": "s2938_119th_congress",
+      "primary_topic": 1,
+      "primary_probability": 1.0,
+      "primary_topic_name": "1_oversight_technological_regulatory_agents",
+      "secondary_topics": [
+        {
+          "topic": 3,
+          "probability": 0.20203181785478727,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        },
+        {
+          "topic": 0,
+          "probability": 0.18915659351244873,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        }
+      ],
+      "topic_distribution": {
+        "0": {
+          "probability": 0.18915659351244873,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        },
+        "1": {
+          "probability": 0.5250448647062496,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        },
+        "2": {
+          "probability": 0.08376672392651435,
+          "topic_name": "2_export control reform_industry security_security mechanisms_export control classification"
+        },
+        "3": {
+          "probability": 0.20203181785478727,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        }
+      },
+      "has_mixed_topics": true
+    },
+    {
+      "document": "hr3447_119th_congress",
+      "primary_topic": 2,
+      "primary_probability": 0.8069308626253607,
+      "primary_topic_name": "2_export control reform_industry security_security mechanisms_export control classification",
+      "secondary_topics": [],
+      "topic_distribution": {
+        "0": {
+          "probability": 0.032019826692154064,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        },
+        "1": {
+          "probability": 0.09830579207762233,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        },
+        "2": {
+          "probability": 0.8546287567805728,
+          "topic_name": "2_export control reform_industry security_security mechanisms_export control classification"
+        },
+        "3": {
+          "probability": 0.015045624449650664,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        }
+      },
+      "has_mixed_topics": false
+    },
+    {
+      "document": "R-Street-Institute-AI-RFI-2025",
+      "primary_topic": 1,
+      "primary_probability": 1.0,
+      "primary_topic_name": "1_oversight_technological_regulatory_agents",
+      "secondary_topics": [
+        {
+          "topic": 0,
+          "probability": 0.1736362458940064,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        }
+      ],
+      "topic_distribution": {
+        "0": {
+          "probability": 0.1736362458940064,
+          "topic_name": "0_regulation_obligations_law_competent authorities"
+        },
+        "1": {
+          "probability": 0.6625258223009796,
+          "topic_name": "1_oversight_technological_regulatory_agents"
+        },
+        "2": {
+          "probability": 0.037922815478127606,
+          "topic_name": "2_export control reform_industry security_security mechanisms_export control classification"
+        },
+        "3": {
+          "probability": 0.12591511632688626,
+          "topic_name": "3_government operations_federal law_federal_regulation"
+        }
+      },
+      "has_mixed_topics": true
+    }
+  ]
+}

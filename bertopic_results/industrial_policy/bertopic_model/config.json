@@ -1,0 +1,69 @@
+{
+  "calculate_probabilities": false,
+  "language": null,
+  "low_memory": false,
+  "min_topic_size": 10,
+  "n_gram_range": [
+    1,
+    1
+  ],
+  "nr_topics": null,
+  "seed_topic_list": [
+    [
+      "research",
+      "development",
+      "innovation",
+      "funding",
+      "grant"
+    ],
+    [
+      "manufacturing",
+      "supply chain",
+      "domestic",
+      "production"
+    ],
+    [
+      "workforce",
+      "training",
+      "education",
+      "skills",
+      "retraining"
+    ],
+    [
+      "compute",
+      "infrastructure",
+      "capacity",
+      "resources",
+      "public"
+    ],
+    [
+      "small business",
+      "sme",
+      "startup",
+      "entrepreneur",
+      "access"
+    ],
+    [
+      "partnership",
+      "public-private",
+      "collaboration",
+      "industry"
+    ],
+    [
+      "competitiveness",
+      "leadership",
+      "global",
+      "international"
+    ],
+    [
+      "public private",
+      "incentives",
+      "spillovers",
+      "subsidy"
+    ]
+  ],
+  "top_n_words": 10,
+  "verbose": true,
+  "zeroshot_min_similarity": 0.7,
+  "zeroshot_topic_list": null
+}

@@ -1,0 +1,291 @@
+{
+  "policy_area": "national_security",
+  "num_topics": 5,
+  "num_documents": 8,
+  "vocabulary_size": 2854,
+  "coherence_score": 0.4191391289349756,
+  "topics": [
+    {
+      "topic_id": 0,
+      "words": [
+        {
+          "word": "recommendation",
+          "weight": 0.007
+        },
+        {
+          "word": "chip",
+          "weight": 0.007
+        },
+        {
+          "word": "learn",
+          "weight": 0.006
+        },
+        {
+          "word": "partner",
+          "weight": 0.006
+        },
+        {
+          "word": "ally",
+          "weight": 0.006
+        },
+        {
+          "word": "china",
+          "weight": 0.006
+        },
+        {
+          "word": "human",
+          "weight": 0.006
+        },
+        {
+          "word": "approach",
+          "weight": 0.006
+        },
+        {
+          "word": "lead",
+          "weight": 0.005
+        },
+        {
+          "word": "advantage",
+          "weight": 0.005
+        }
+      ],
+      "raw": "0.007*\"recommendation\" + 0.007*\"chip\" + 0.006*\"learn\" + 0.006*\"partner\" + 0.006*\"ally\" + 0.006*\"china\" + 0.006*\"human\" + 0.006*\"approach\" + 0.005*\"lead\" + 0.005*\"advantage\""
+    },
+    {
+      "topic_id": 1,
+      "words": [
+        {
+          "word": "committee",
+          "weight": 0.012
+        },
+        {
+          "word": "guard",
+          "weight": 0.009
+        },
+        {
+          "word": "follow",
+          "weight": 0.008
+        },
+        {
+          "word": "fiscal",
+          "weight": 0.008
+        },
+        {
+          "word": "housing",
+          "weight": 0.007
+        },
+        {
+          "word": "support",
+          "weight": 0.007
+        },
+        {
+          "word": "coast",
+          "weight": 0.007
+        },
+        {
+          "word": "later",
+          "weight": 0.007
+        },
+        {
+          "word": "nuclear",
+          "weight": 0.007
+        },
+        {
+          "word": "requirement",
+          "weight": 0.007
+        }
+      ],
+      "raw": "0.012*\"committee\" + 0.009*\"guard\" + 0.008*\"follow\" + 0.008*\"fiscal\" + 0.007*\"housing\" + 0.007*\"support\" + 0.007*\"coast\" + 0.007*\"later\" + 0.007*\"nuclear\" + 0.007*\"requirement\""
+    },
+    {
+      "topic_id": 2,
+      "words": [
+        {
+          "word": "financial",
+          "weight": 0.013
+        },
+        {
+          "word": "activity",
+          "weight": 0.012
+        },
+        {
+          "word": "code",
+          "weight": 0.012
+        },
+        {
+          "word": "institution",
+          "weight": 0.011
+        },
+        {
+          "word": "agency",
+          "weight": 0.01
+        },
+        {
+          "word": "follow",
+          "weight": 0.01
+        },
+        {
+          "word": "federal",
+          "weight": 0.009
+        },
+        {
+          "word": "terrorist",
+          "weight": 0.009
+        },
+        {
+          "word": "note",
+          "weight": 0.009
+        },
+        {
+          "word": "alien",
+          "weight": 0.008
+        }
+      ],
+      "raw": "0.013*\"financial\" + 0.012*\"activity\" + 0.012*\"code\" + 0.011*\"institution\" + 0.010*\"agency\" + 0.010*\"follow\" + 0.009*\"federal\" + 0.009*\"terrorist\" + 0.009*\"note\" + 0.008*\"alien\""
+    },
+    {
+      "topic_id": 3,
+      "words": [
+        {
+          "word": "fiscal",
+          "weight": 0.005
+        },
+        {
+          "word": "coast",
+          "weight": 0.004
+        },
+        {
+          "word": "follow",
+          "weight": 0.004
+        },
+        {
+          "word": "cyber",
+          "weight": 0.004
+        },
+        {
+          "word": "authorization",
+          "weight": 0.004
+        },
+        {
+          "word": "committee",
+          "weight": 0.004
+        },
+        {
+          "word": "later",
+          "weight": 0.004
+        },
+        {
+          "word": "housing",
+          "weight": 0.003
+        },
+        {
+          "word": "code",
+          "weight": 0.003
+        },
+        {
+          "word": "nuclear",
+          "weight": 0.003
+        }
+      ],
+      "raw": "0.005*\"fiscal\" + 0.004*\"coast\" + 0.004*\"follow\" + 0.004*\"cyber\" + 0.004*\"authorization\" + 0.004*\"committee\" + 0.004*\"later\" + 0.003*\"housing\" + 0.003*\"code\" + 0.003*\"nuclear\""
+    },
+    {
+      "topic_id": 4,
+      "words": [
+        {
+          "word": "follow",
+          "weight": 0.011
+        },
+        {
+          "word": "committee",
+          "weight": 0.009
+        },
+        {
+          "word": "fiscal",
+          "weight": 0.008
+        },
+        {
+          "word": "requirement",
+          "weight": 0.007
+        },
+        {
+          "word": "support",
+          "weight": 0.007
+        },
+        {
+          "word": "later",
+          "weight": 0.007
+        },
+        {
+          "word": "housing",
+          "weight": 0.007
+        },
+        {
+          "word": "agency",
+          "weight": 0.007
+        },
+        {
+          "word": "federal",
+          "weight": 0.006
+        },
+        {
+          "word": "facility",
+          "weight": 0.006
+        }
+      ],
+      "raw": "0.011*\"follow\" + 0.009*\"committee\" + 0.008*\"fiscal\" + 0.007*\"requirement\" + 0.007*\"support\" + 0.007*\"later\" + 0.007*\"housing\" + 0.007*\"agency\" + 0.006*\"federal\" + 0.006*\"facility\""
+    }
+  ],
+  "document_topic_distributions": [
+    {
+      "document": "CNAS-AI-RFI-2025",
+      "topic_distribution": {
+        "0": 0.9999373555183411
+      }
+    },
+    {
+      "document": "s2296_119th_congress",
+      "topic_distribution": {
+        "1": 0.9961059093475342
+      }
+    },
+    {
+      "document": "National Security Act 1947",
+      "topic_distribution": {
+        "1": 0.47998446226119995,
+        "2": 0.4402555227279663,
+        "4": 0.0797136127948761
+      }
+    },
+    {
+      "document": "CSET-AI-Triad-Report",
+      "topic_distribution": {
+        "0": 0.9999240040779114
+      }
+    },
+    {
+      "document": "hr1718_118th_congress",
+      "topic_distribution": {
+        "3": 0.9916175007820129
+      }
+    },
+    {
+      "document": "National-Strategy-for-CET (1)",
+      "topic_distribution": {
+        "0": 0.9998281002044678
+      }
+    },
+    {
+      "document": "Patriot Act 2001",
+      "topic_distribution": {
+        "2": 0.9999879598617554
+      }
+    },
+    {
+      "document": "Artificial Intelligence and National Security CSET",
+      "topic_distribution": {
+        "0": 0.9999127388000488
+      }
+    }
+  ]
+}

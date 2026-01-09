@@ -1,0 +1,168 @@
+================================================================================
+TF-IDF ANALYSIS RESULTS: NATIONAL_SECURITY
+================================================================================
+
+Number of Documents: 8
+Vocabulary Size: 1000
+Average Similarity: 0.3272
+
+--------------------------------------------------------------------------------
+TOP TERMS FOR EACH DOCUMENT
+--------------------------------------------------------------------------------
+
+CNAS-AI-RFI-2025:
+  recommendation                 (TF-IDF: 0.2326)
+  america                        (TF-IDF: 0.2170)
+  risk                           (TF-IDF: 0.2078)
+  government                     (TF-IDF: 0.1955)
+  capability                     (TF-IDF: 0.1894)
+  development                    (TF-IDF: 0.1833)
+  chip                           (TF-IDF: 0.1649)
+  china                          (TF-IDF: 0.1505)
+  advanced                       (TF-IDF: 0.1460)
+  lead                           (TF-IDF: 0.1437)
+
+s2296_119th_congress:
+  program                        (TF-IDF: 0.2083)
+  committee                      (TF-IDF: 0.2045)
+  coast                          (TF-IDF: 0.1897)
+  year                           (TF-IDF: 0.1861)
+  housing                        (TF-IDF: 0.1692)
+  guard                          (TF-IDF: 0.1684)
+  later                          (TF-IDF: 0.1586)
+  fiscal                         (TF-IDF: 0.1489)
+  nuclear                        (TF-IDF: 0.1316)
+  term                           (TF-IDF: 0.1275)
+
+National Security Act 1947:
+  community                      (TF-IDF: 0.3361)
+  activity                       (TF-IDF: 0.2962)
+  agency                         (TF-IDF: 0.2842)
+  office                         (TF-IDF: 0.2023)
+  year                           (TF-IDF: 0.1788)
+  president                      (TF-IDF: 0.1528)
+  committee                      (TF-IDF: 0.1484)
+  fiscal                         (TF-IDF: 0.1473)
+  information                    (TF-IDF: 0.1466)
+  individual                     (TF-IDF: 0.1439)
+
+CSET-AI-Triad-Report:
+  learn                          (TF-IDF: 0.4370)
+  compute                        (TF-IDF: 0.3220)
+  human                          (TF-IDF: 0.2199)
+  computer                       (TF-IDF: 0.1995)
+  power                          (TF-IDF: 0.1738)
+  chip                           (TF-IDF: 0.1610)
+  training                       (TF-IDF: 0.1520)
+  policy                         (TF-IDF: 0.1436)
+  sale                           (TF-IDF: 0.1395)
+  price                          (TF-IDF: 0.1277)
+
+hr1718_118th_congress:
+  cyber                          (TF-IDF: 0.5171)
+  procurement                    (TF-IDF: 0.3447)
+  wide                           (TF-IDF: 0.2717)
+  enterprise                     (TF-IDF: 0.2427)
+  service                        (TF-IDF: 0.2427)
+  product                        (TF-IDF: 0.1724)
+  fiscal                         (TF-IDF: 0.1724)
+  note                           (TF-IDF: 0.1724)
+  services                       (TF-IDF: 0.1724)
+  improvement                    (TF-IDF: 0.1724)
+
+National-Strategy-for-CET (1):
+  partner                        (TF-IDF: 0.3608)
+  ally                           (TF-IDF: 0.3316)
+  government                     (TF-IDF: 0.2149)
+  advantage                      (TF-IDF: 0.1968)
+  american                       (TF-IDF: 0.1965)
+  protect                        (TF-IDF: 0.1954)
+  area                           (TF-IDF: 0.1758)
+  promote                        (TF-IDF: 0.1640)
+  innovation                     (TF-IDF: 0.1640)
+  lead                           (TF-IDF: 0.1531)
+
+Patriot Act 2001:
+  financial                      (TF-IDF: 0.2354)
+  foreign                        (TF-IDF: 0.2200)
+  institution                    (TF-IDF: 0.1929)
+  code                           (TF-IDF: 0.1865)
+  alien                          (TF-IDF: 0.1794)
+  note                           (TF-IDF: 0.1706)
+  stat                           (TF-IDF: 0.1698)
+  terrorist                      (TF-IDF: 0.1645)
+  page                           (TF-IDF: 0.1617)
+  federal                        (TF-IDF: 0.1574)
+
+Artificial Intelligence and National Security CSET:
+  dod                            (TF-IDF: 0.2753)
+  chip                           (TF-IDF: 0.2414)
+  recommendation                 (TF-IDF: 0.2335)
+  develop                        (TF-IDF: 0.2008)
+  china                          (TF-IDF: 0.1816)
+  approach                       (TF-IDF: 0.1651)
+  research                       (TF-IDF: 0.1545)
+  autonomous                     (TF-IDF: 0.1360)
+  ally                           (TF-IDF: 0.1263)
+  control                        (TF-IDF: 0.1236)
+
+--------------------------------------------------------------------------------
+MOST SIMILAR DOCUMENTS
+--------------------------------------------------------------------------------
+
+CNAS-AI-RFI-2025:
+  1. Artificial Intelligence and National Security CSET           (similarity: 0.6721)
+  2. National-Strategy-for-CET (1)                                (similarity: 0.5523)
+  3. CSET-AI-Triad-Report                                         (similarity: 0.3691)
+  4. s2296_119th_congress                                         (similarity: 0.3654)
+  5. National Security Act 1947                                   (similarity: 0.2173)
+
+s2296_119th_congress:
+  1. National Security Act 1947                                   (similarity: 0.5958)
+  2. Patriot Act 2001                                             (similarity: 0.5027)
+  3. CNAS-AI-RFI-2025                                             (similarity: 0.3654)
+  4. Artificial Intelligence and National Security CSET           (similarity: 0.3584)
+  5. National-Strategy-for-CET (1)                                (similarity: 0.2520)
+
+National Security Act 1947:
+  1. s2296_119th_congress                                         (similarity: 0.5958)
+  2. Patriot Act 2001                                             (similarity: 0.4549)
+  3. CNAS-AI-RFI-2025                                             (similarity: 0.2173)
+  4. Artificial Intelligence and National Security CSET           (similarity: 0.2036)
+  5. CSET-AI-Triad-Report                                         (similarity: 0.1623)
+
+CSET-AI-Triad-Report:
+  1. Artificial Intelligence and National Security CSET           (similarity: 0.4410)
+  2. CNAS-AI-RFI-2025                                             (similarity: 0.3691)
+  3. s2296_119th_congress                                         (similarity: 0.2505)
+  4. National-Strategy-for-CET (1)                                (similarity: 0.2433)
+  5. National Security Act 1947                                   (similarity: 0.1623)
+
+hr1718_118th_congress:
+  1. s2296_119th_congress                                         (similarity: 0.1839)
+  2. National Security Act 1947                                   (similarity: 0.1087)
+  3. Patriot Act 2001                                             (similarity: 0.1014)
+  4. CNAS-AI-RFI-2025                                             (similarity: 0.0602)
+  5. Artificial Intelligence and National Security CSET           (similarity: 0.0390)
+
+National-Strategy-for-CET (1):
+  1. CNAS-AI-RFI-2025                                             (similarity: 0.5523)
+  2. Artificial Intelligence and National Security CSET           (similarity: 0.4657)
+  3. s2296_119th_congress                                         (similarity: 0.2520)
+  4. CSET-AI-Triad-Report                                         (similarity: 0.2433)
+  5. National Security Act 1947                                   (similarity: 0.1385)
+
+Patriot Act 2001:
+  1. s2296_119th_congress                                         (similarity: 0.5027)
+  2. National Security Act 1947                                   (similarity: 0.4549)
+  3. CNAS-AI-RFI-2025                                             (similarity: 0.2119)
+  4. Artificial Intelligence and National Security CSET           (similarity: 0.1825)
+  5. CSET-AI-Triad-Report                                         (similarity: 0.1598)
+
+Artificial Intelligence and National Security CSET:
+  1. CNAS-AI-RFI-2025                                             (similarity: 0.6721)
+  2. National-Strategy-for-CET (1)                                (similarity: 0.4657)
+  3. CSET-AI-Triad-Report                                         (similarity: 0.4410)
+  4. s2296_119th_congress                                         (similarity: 0.3584)
+  5. National Security Act 1947                                   (similarity: 0.2036)
+

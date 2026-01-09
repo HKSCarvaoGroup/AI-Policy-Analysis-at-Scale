@@ -1,0 +1,57 @@
+================================================================================
+BERTOPIC ANALYSIS RESULTS: NATIONAL_SECURITY
+================================================================================
+
+Embedding Model: all-MiniLM-L6-v2
+Number of Documents: 8
+Number of Topics: 2 (excluding outliers)
+Guided Topics: Yes
+Seed Topics Used: 5
+
+--------------------------------------------------------------------------------
+DISCOVERED TOPICS
+--------------------------------------------------------------------------------
+
+Topic 0: 0_national defense authorization_defense authorization_defense authorization fiscal_national defense
+  Documents: 4
+  Top words:
+    national defense authorization (score: 0.6129)
+    defense authorization (score: 0.5797)
+    defense authorization fiscal (score: 0.4999)
+    national defense     (score: 0.4862)
+    congressional defense (score: 0.4805)
+    congressional defense committees (score: 0.4535)
+    defense committees   (score: 0.4237)
+    united states code   (score: 0.3704)
+    armed services       (score: 0.3581)
+    armed forces         (score: 0.3128)
+
+Topic 1: 1_protecting technology_protecting technology advantage_technology areas united_trump administration
+  Documents: 4
+  Top words:
+    protecting technology (score: 0.4540)
+    protecting technology advantage (score: 0.3932)
+    technology areas united (score: 0.3527)
+    trump administration (score: 0.3446)
+    policy levers        (score: 0.3297)
+    capabilities based   (score: 0.3268)
+    sensitive technologies (score: 0.3214)
+    recommendation dod   (score: 0.3166)
+    capabilities based approach (score: 0.3131)
+    america advantage    (score: 0.3096)
+
+--------------------------------------------------------------------------------
+DOCUMENT-TOPIC ASSIGNMENTS
+--------------------------------------------------------------------------------
+
+Documents with mixed topics: 0/8
+(Secondary topic threshold: >0.15 probability)
+
+Patriot Act 2001                                             | Topic  0: 0_national defense authorization_defense authorization_defense authorization fiscal_national defense (prob: 1.0000)
+CSET-AI-Triad-Report                                         | Topic  1: 1_protecting technology_protecting technology advantage_technology areas united_trump administration (prob: 1.0000)
+hr1718_118th_congress                                        | Topic  0: 0_national defense authorization_defense authorization_defense authorization fiscal_national defense (prob: 0.9393)
+Artificial Intelligence and National Security CSET           | Topic  1: 1_protecting technology_protecting technology advantage_technology areas united_trump administration (prob: 0.9672)
+National-Strategy-for-CET (1)                                | Topic  1: 1_protecting technology_protecting technology advantage_technology areas united_trump administration (prob: 0.9615)
+CNAS-AI-RFI-2025                                             | Topic  1: 1_protecting technology_protecting technology advantage_technology areas united_trump administration (prob: 1.0000)
+s2296_119th_congress                                         | Topic  0: 0_national defense authorization_defense authorization_defense authorization fiscal_national defense (prob: 1.0000)
+National Security Act 1947                                   | Topic  0: 0_national defense authorization_defense authorization_defense authorization fiscal_national defense (prob: 0.8978)

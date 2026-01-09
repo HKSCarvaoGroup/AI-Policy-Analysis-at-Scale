@@ -1,0 +1,241 @@
+{
+  "policy_area": "national_security",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "num_documents": 8,
+  "num_topics": 2,
+  "guided": true,
+  "topics": [
+    {
+      "topic_id": 0,
+      "count": 4,
+      "name": "0_national defense authorization_defense authorization_defense authorization fiscal_national defense",
+      "words": [
+        {
+          "word": "national defense authorization",
+          "score": 0.6129021644592285
+        },
+        {
+          "word": "defense authorization",
+          "score": 0.5797343254089355
+        },
+        {
+          "word": "defense authorization fiscal",
+          "score": 0.49987590312957764
+        },
+        {
+          "word": "national defense",
+          "score": 0.4862302541732788
+        },
+        {
+          "word": "congressional defense",
+          "score": 0.4805119037628174
+        },
+        {
+          "word": "congressional defense committees",
+          "score": 0.4534875452518463
+        },
+        {
+          "word": "defense committees",
+          "score": 0.4237263798713684
+        },
+        {
+          "word": "united states code",
+          "score": 0.37039828300476074
+        },
+        {
+          "word": "armed services",
+          "score": 0.3581238389015198
+        },
+        {
+          "word": "armed forces",
+          "score": 0.3127761781215668
+        }
+      ],
+      "representation": [
+        "national defense authorization",
+        "defense authorization",
+        "defense authorization fiscal",
+        "national defense",
+        "congressional defense",
+        "congressional defense committees",
+        "defense committees",
+        "united states code",
+        "armed services",
+        "armed forces"
+      ]
+    },
+    {
+      "topic_id": 1,
+      "count": 4,
+      "name": "1_protecting technology_protecting technology advantage_technology areas united_trump administration",
+      "words": [
+        {
+          "word": "protecting technology",
+          "score": 0.4539710283279419
+        },
+        {
+          "word": "protecting technology advantage",
+          "score": 0.39319977164268494
+        },
+        {
+          "word": "technology areas united",
+          "score": 0.35265326499938965
+        },
+        {
+          "word": "trump administration",
+          "score": 0.3445519506931305
+        },
+        {
+          "word": "policy levers",
+          "score": 0.32974398136138916
+        },
+        {
+          "word": "capabilities based",
+          "score": 0.3267839550971985
+        },
+        {
+          "word": "sensitive technologies",
+          "score": 0.3213613033294678
+        },
+        {
+          "word": "recommendation dod",
+          "score": 0.31657078862190247
+        },
+        {
+          "word": "capabilities based approach",
+          "score": 0.313103049993515
+        },
+        {
+          "word": "america advantage",
+          "score": 0.30960673093795776
+        }
+      ],
+      "representation": [
+        "protecting technology",
+        "protecting technology advantage",
+        "technology areas united",
+        "trump administration",
+        "policy levers",
+        "capabilities based",
+        "sensitive technologies",
+        "recommendation dod",
+        "capabilities based approach",
+        "america advantage"
+      ]
+    }
+  ],
+  "document_topics": [
+    {
+      "document": "Patriot Act 2001",
+      "primary_topic": 0,
+      "primary_probability": 1.0,
+      "primary_topic_name": "0_national defense authorization_defense authorization_defense authorization fiscal_national defense",
+      "secondary_topics": [],
+      "topic_distribution": {
+        "0": {
+          "probability": 1.0,
+          "topic_name": "0_national defense authorization_defense authorization_defense authorization fiscal_national defense"
+        }
+      },
+      "has_mixed_topics": false
+    },
+    {
+      "document": "CSET-AI-Triad-Report",
+      "primary_topic": 1,
+      "primary_probability": 1.0,
+      "primary_topic_name": "1_protecting technology_protecting technology advantage_technology areas united_trump administration",
+      "secondary_topics": [],
+      "topic_distribution": {
+        "1": {
+          "probability": 1.0,
+          "topic_name": "1_protecting technology_protecting technology advantage_technology areas united_trump administration"
+        }
+      },
+      "has_mixed_topics": false
+    },
+    {
+      "document": "hr1718_118th_congress",
+      "primary_topic": 0,
+      "primary_probability": 0.9393359673550757,
+      "primary_topic_name": "0_national defense authorization_defense authorization_defense authorization fiscal_national defense",
+      "secondary_topics": [],
+      "topic_distribution": {
+        "0": {
+          "probability": 1.0,
+          "topic_name": "0_national defense authorization_defense authorization_defense authorization fiscal_national defense"
+        }
+      },
+      "has_mixed_topics": false
+    },
+    {
+      "document": "Artificial Intelligence and National Security CSET",
+      "primary_topic": 1,
+      "primary_probability": 0.9672402051157658,
+      "primary_topic_name": "1_protecting technology_protecting technology advantage_technology areas united_trump administration",
+      "secondary_topics": [],
+      "topic_distribution": {
+        "1": {
+          "probability": 1.0,
+          "topic_name": "1_protecting technology_protecting technology advantage_technology areas united_trump administration"
+        }
+      },
+      "has_mixed_topics": false
+    },
+    {
+      "document": "National-Strategy-for-CET (1)",
+      "primary_topic": 1,
+      "primary_probability": 0.9615491184782607,
+      "primary_topic_name": "1_protecting technology_protecting technology advantage_technology areas united_trump administration",
+      "secondary_topics": [],
+      "topic_distribution": {
+        "1": {
+          "probability": 1.0,
+          "topic_name": "1_protecting technology_protecting technology advantage_technology areas united_trump administration"
+        }
+      },
+      "has_mixed_topics": false
+    },
+    {
+      "document": "CNAS-AI-RFI-2025",
+      "primary_topic": 1,
+      "primary_probability": 1.0,
+      "primary_topic_name": "1_protecting technology_protecting technology advantage_technology areas united_trump administration",
+      "secondary_topics": [],
+      "topic_distribution": {
+        "1": {
+          "probability": 1.0,
+          "topic_name": "1_protecting technology_protecting technology advantage_technology areas united_trump administration"
+        }
+      },
+      "has_mixed_topics": false
+    },
+    {
+      "document": "s2296_119th_congress",
+      "primary_topic": 0,
+      "primary_probability": 1.0,
+      "primary_topic_name": "0_national defense authorization_defense authorization_defense authorization fiscal_national defense",
+      "secondary_topics": [],
+      "topic_distribution": {
+        "0": {
+          "probability": 1.0,
+          "topic_name": "0_national defense authorization_defense authorization_defense authorization fiscal_national defense"
+        }
+      },
+      "has_mixed_topics": false
+    },
+    {
+      "document": "National Security Act 1947",
+      "primary_topic": 0,
+      "primary_probability": 0.8977848756954685,
+      "primary_topic_name": "0_national defense authorization_defense authorization_defense authorization fiscal_national defense",
+      "secondary_topics": [],
+      "topic_distribution": {
+        "0": {
+          "probability": 1.0,
+          "topic_name": "0_national defense authorization_defense authorization_defense authorization fiscal_national defense"
+        }
+      },
+      "has_mixed_topics": false
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "topic_representations": {
+    "0": [
+      [
+        "national defense authorization",
+        0.6129021644592285
+      ],
+      [
+        "defense authorization",
+        0.5797343254089355
+      ],
+      [
+        "defense authorization fiscal",
+        0.49987590312957764
+      ],
+      [
+        "national defense",
+        0.4862302541732788
+      ],
+      [
+        "congressional defense",
+        0.4805119037628174
+      ],
+      [
+        "congressional defense committees",
+        0.4534875452518463
+      ],
+      [
+        "defense committees",
+        0.4237263798713684
+      ],
+      [
+        "united states code",
+        0.37039828300476074
+      ],
+      [
+        "armed services",
+        0.3581238389015198
+      ],
+      [
+        "armed forces",
+        0.3127761781215668
+      ]
+    ],
+    "1": [
+      [
+        "protecting technology",
+        0.4539710283279419
+      ],
+      [
+        "protecting technology advantage",
+        0.39319977164268494
+      ],
+      [
+        "technology areas united",
+        0.35265326499938965
+      ],
+      [
+        "trump administration",
+        0.3445519506931305
+      ],
+      [
+        "policy levers",
+        0.32974398136138916
+      ],
+      [
+        "capabilities based",
+        0.3267839550971985
+      ],
+      [
+        "sensitive technologies",
+        0.3213613033294678
+      ],
+      [
+        "recommendation dod",
+        0.31657078862190247
+      ],
+      [
+        "capabilities based approach",
+        0.313103049993515
+      ],
+      [
+        "america advantage",
+        0.30960673093795776
+      ]
+    ]
+  },
+  "topics": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+  ],
+  "topic_sizes": {
+    "0": 4,
+    "1": 4
+  },
+  "topic_mapper": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "topic_labels": {
+    "0": "0_national defense authorization_defense authorization_defense authorization fiscal_national defense",
+    "1": "1_protecting technology_protecting technology advantage_technology areas united_trump administration"
+  },
+  "custom_labels": null,
+  "_outliers": 0,
+  "topic_aspects": {}
+}

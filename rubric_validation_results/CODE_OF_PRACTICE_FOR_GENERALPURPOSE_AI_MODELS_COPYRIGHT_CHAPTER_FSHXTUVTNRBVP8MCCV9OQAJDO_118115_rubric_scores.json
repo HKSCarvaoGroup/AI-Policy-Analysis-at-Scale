@@ -1,0 +1,214 @@
+{
+  "bill_name": "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_COPYRIGHT_CHAPTER_FSHXTUVTNRBVP8MCCV9OQAJDO_118115",
+  "index_scores": {
+    "safety_security": {
+      "variables": {
+        "Testing & Evaluation Requirements": {
+          "similarity": 0.3215025739675176,
+          "weight": 0.2,
+          "weighted_score": 0.06430051479350352
+        },
+        "Incident Reporting & Transparency": {
+          "similarity": 0.42903577913496077,
+          "weight": 0.15,
+          "weighted_score": 0.06435536687024411
+        },
+        "Human Oversight & Accountability": {
+          "similarity": 0.36563784728405624,
+          "weight": 0.15,
+          "weighted_score": 0.05484567709260844
+        },
+        "Cybersecurity Provisions": {
+          "similarity": 0.3547343839933205,
+          "weight": 0.15,
+          "weighted_score": 0.053210157598998074
+        },
+        "Risk Categorization / Tiered Obligations": {
+          "similarity": 0.3310854059296016,
+          "weight": 0.1,
+          "weighted_score": 0.033108540592960166
+        },
+        "Third-Party Audits & Compliance": {
+          "similarity": 0.36700330028551165,
+          "weight": 0.15,
+          "weighted_score": 0.05505049504282675
+        },
+        "Public Safety Protections": {
+          "similarity": 0.3998357519527483,
+          "weight": 0.1,
+          "weighted_score": 0.03998357519527483
+        }
+      },
+      "weighted_score": 0.36485432718641586,
+      "max_possible": 1.0,
+      "normalized_score": 0.36485432718641586
+    },
+    "national_security": {
+      "variables": {
+        "Defense & Military Applications": {
+          "similarity": 0.3092138457410388,
+          "weight": 0.2,
+          "weighted_score": 0.06184276914820776
+        },
+        "Critical Infrastructure Protection": {
+          "similarity": 0.2804172218544536,
+          "weight": 0.2,
+          "weighted_score": 0.056083444370890724
+        },
+        "Export Controls & Tech Sovereignty": {
+          "similarity": 0.2971044364170139,
+          "weight": 0.15,
+          "weighted_score": 0.044565665462552084
+        },
+        "Foreign Influence & Espionage": {
+          "similarity": 0.334907265401432,
+          "weight": 0.15,
+          "weighted_score": 0.0502360898102148
+        },
+        "Cyber Defense & Resilience": {
+          "similarity": 0.30695288767615897,
+          "weight": 0.15,
+          "weighted_score": 0.04604293315142385
+        },
+        "Interagency & International Coordination": {
+          "similarity": 0.3137534522917393,
+          "weight": 0.15,
+          "weighted_score": 0.04706301784376089
+        }
+      },
+      "weighted_score": 0.3058339197870501,
+      "max_possible": 1.0,
+      "normalized_score": 0.3058339197870501
+    },
+    "antitrust": {
+      "variables": {
+        "Market Concentration & Dominance": {
+          "similarity": 0.33841075258254494,
+          "weight": 0.25,
+          "weighted_score": 0.08460268814563623
+        },
+        "Interoperability & Open Standards": {
+          "similarity": 0.3030710188333054,
+          "weight": 0.2,
+          "weighted_score": 0.06061420376666108
+        },
+        "Merger & Acquisition Scrutiny": {
+          "similarity": 0.2932141940047481,
+          "weight": 0.2,
+          "weighted_score": 0.058642838800949615
+        },
+        "Data Access & Sharing Provisions": {
+          "similarity": 0.3898034461383079,
+          "weight": 0.15,
+          "weighted_score": 0.05847051692074619
+        },
+        "Competition Enforcement Resources": {
+          "similarity": 0.36565478725140516,
+          "weight": 0.2,
+          "weighted_score": 0.07313095745028103
+        }
+      },
+      "weighted_score": 0.33546120508427413,
+      "max_possible": 1.0,
+      "normalized_score": 0.33546120508427413
+    },
+    "public_interest": {
+      "variables": {
+        "Consumer Protection": {
+          "similarity": 0.3994728353323934,
+          "weight": 0.2,
+          "weighted_score": 0.07989456706647868
+        },
+        "Privacy & Data Rights": {
+          "similarity": 0.3267357736325437,
+          "weight": 0.2,
+          "weighted_score": 0.06534715472650875
+        },
+        "Bias & Fairness": {
+          "similarity": 0.32600637355027706,
+          "weight": 0.2,
+          "weighted_score": 0.06520127471005542
+        },
+        "Accessibility & Inclusion": {
+          "similarity": 0.33130819614144014,
+          "weight": 0.15,
+          "weighted_score": 0.04969622942121602
+        },
+        "Transparency & Explainability": {
+          "similarity": 0.3635927101960454,
+          "weight": 0.15,
+          "weighted_score": 0.05453890652940681
+        },
+        "Civil Liberties & Human Rights": {
+          "similarity": 0.4202516457913768,
+          "weight": 0.1,
+          "weighted_score": 0.042025164579137686
+        }
+      },
+      "weighted_score": 0.3567032970328034,
+      "max_possible": 1.0,
+      "normalized_score": 0.3567032970328034
+    },
+    "industrial_policy": {
+      "variables": {
+        "R&D Investment & Incentives": {
+          "similarity": 0.28344298937278717,
+          "weight": 0.2,
+          "weighted_score": 0.056688597874557434
+        },
+        "Domestic Manufacturing & Supply Chains": {
+          "similarity": 0.2408787505441918,
+          "weight": 0.2,
+          "weighted_score": 0.048175750108838365
+        },
+        "Workforce Development": {
+          "similarity": 0.3107229473199797,
+          "weight": 0.2,
+          "weighted_score": 0.06214458946399594
+        },
+        "Infrastructure & Compute Capacity": {
+          "similarity": 0.2953765724604304,
+          "weight": 0.15,
+          "weighted_score": 0.04430648586906456
+        },
+        "Global Competitiveness": {
+          "similarity": 0.2896351799507738,
+          "weight": 0.15,
+          "weighted_score": 0.04344527699261607
+        },
+        "SME & Startup Support": {
+          "similarity": 0.2914300096915491,
+          "weight": 0.1,
+          "weighted_score": 0.02914300096915491
+        }
+      },
+      "weighted_score": 0.2839037012782273,
+      "max_possible": 1.0,
+      "normalized_score": 0.2839037012782273
+    }
+  },
+  "sorted_indices": [
+    [
+      "safety_security",
+      0.36485432718641586
+    ],
+    [
+      "public_interest",
+      0.3567032970328034
+    ],
+    [
+      "antitrust",
+      0.33546120508427413
+    ],
+    [
+      "national_security",
+      0.3058339197870501
+    ],
+    [
+      "industrial_policy",
+      0.2839037012782273
+    ]
+  ],
+  "top_index": "safety_security",
+  "top_score": 0.36485432718641586
+}

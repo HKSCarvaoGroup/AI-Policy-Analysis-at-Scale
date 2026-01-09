@@ -1,0 +1,317 @@
+{
+  "policy_area": "public_interest",
+  "num_topics": 5,
+  "num_documents": 12,
+  "vocabulary_size": 1364,
+  "coherence_score": 0.43631778549478123,
+  "topics": [
+    {
+      "topic_id": 0,
+      "words": [
+        {
+          "word": "education",
+          "weight": 0.01
+        },
+        {
+          "word": "plan",
+          "weight": 0.009
+        },
+        {
+          "word": "development",
+          "weight": 0.008
+        },
+        {
+          "word": "american",
+          "weight": 0.007
+        },
+        {
+          "word": "ostp",
+          "weight": 0.007
+        },
+        {
+          "word": "safety",
+          "weight": 0.007
+        },
+        {
+          "word": "risk",
+          "weight": 0.006
+        },
+        {
+          "word": "executive",
+          "weight": 0.006
+        },
+        {
+          "word": "task",
+          "weight": 0.006
+        },
+        {
+          "word": "human",
+          "weight": 0.006
+        }
+      ],
+      "raw": "0.010*\"education\" + 0.009*\"plan\" + 0.008*\"development\" + 0.007*\"american\" + 0.007*\"ostp\" + 0.007*\"safety\" + 0.006*\"risk\" + 0.006*\"executive\" + 0.006*\"task\" + 0.006*\"human\""
+    },
+    {
+      "topic_id": 1,
+      "words": [
+        {
+          "word": "employment",
+          "weight": 0.065
+        },
+        {
+          "word": "audit",
+          "weight": 0.045
+        },
+        {
+          "word": "bias",
+          "weight": 0.044
+        },
+        {
+          "word": "employer",
+          "weight": 0.038
+        },
+        {
+          "word": "candidate",
+          "weight": 0.027
+        },
+        {
+          "word": "category",
+          "weight": 0.024
+        },
+        {
+          "word": "selection",
+          "weight": 0.014
+        },
+        {
+          "word": "conduct",
+          "weight": 0.014
+        },
+        {
+          "word": "historical",
+          "weight": 0.014
+        },
+        {
+          "word": "city",
+          "weight": 0.014
+        }
+      ],
+      "raw": "0.065*\"employment\" + 0.045*\"audit\" + 0.044*\"bias\" + 0.038*\"employer\" + 0.027*\"candidate\" + 0.024*\"category\" + 0.014*\"selection\" + 0.014*\"conduct\" + 0.014*\"historical\" + 0.014*\"city\""
+    },
+    {
+      "topic_id": 2,
+      "words": [
+        {
+          "word": "audit",
+          "weight": 0.003
+        },
+        {
+          "word": "employment",
+          "weight": 0.003
+        },
+        {
+          "word": "bias",
+          "weight": 0.002
+        },
+        {
+          "word": "security",
+          "weight": 0.002
+        },
+        {
+          "word": "risk",
+          "weight": 0.002
+        },
+        {
+          "word": "employer",
+          "weight": 0.002
+        },
+        {
+          "word": "candidate",
+          "weight": 0.002
+        },
+        {
+          "word": "relate",
+          "weight": 0.002
+        },
+        {
+          "word": "national",
+          "weight": 0.001
+        },
+        {
+          "word": "development",
+          "weight": 0.001
+        }
+      ],
+      "raw": "0.003*\"audit\" + 0.003*\"employment\" + 0.002*\"bias\" + 0.002*\"security\" + 0.002*\"risk\" + 0.002*\"employer\" + 0.002*\"candidate\" + 0.002*\"relate\" + 0.001*\"national\" + 0.001*\"development\""
+    },
+    {
+      "topic_id": 3,
+      "words": [
+        {
+          "word": "security",
+          "weight": 0.016
+        },
+        {
+          "word": "risk",
+          "weight": 0.015
+        },
+        {
+          "word": "national",
+          "weight": 0.011
+        },
+        {
+          "word": "development",
+          "weight": 0.01
+        },
+        {
+          "word": "relate",
+          "weight": 0.009
+        },
+        {
+          "word": "program",
+          "weight": 0.008
+        },
+        {
+          "word": "critical",
+          "weight": 0.007
+        },
+        {
+          "word": "support",
+          "weight": 0.007
+        },
+        {
+          "word": "address",
+          "weight": 0.007
+        },
+        {
+          "word": "potential",
+          "weight": 0.006
+        }
+      ],
+      "raw": "0.016*\"security\" + 0.015*\"risk\" + 0.011*\"national\" + 0.010*\"development\" + 0.009*\"relate\" + 0.008*\"program\" + 0.007*\"critical\" + 0.007*\"support\" + 0.007*\"address\" + 0.006*\"potential\""
+    },
+    {
+      "topic_id": 4,
+      "words": [
+        {
+          "word": "risk",
+          "weight": 0.024
+        },
+        {
+          "word": "process",
+          "weight": 0.02
+        },
+        {
+          "word": "high",
+          "weight": 0.019
+        },
+        {
+          "word": "consumer",
+          "weight": 0.016
+        },
+        {
+          "word": "entity",
+          "weight": 0.016
+        },
+        {
+          "word": "critical",
+          "weight": 0.015
+        },
+        {
+          "word": "impact",
+          "weight": 0.013
+        },
+        {
+          "word": "developer",
+          "weight": 0.01
+        },
+        {
+          "word": "automate",
+          "weight": 0.008
+        },
+        {
+          "word": "general",
+          "weight": 0.008
+        }
+      ],
+      "raw": "0.024*\"risk\" + 0.020*\"process\" + 0.019*\"high\" + 0.016*\"consumer\" + 0.016*\"entity\" + 0.015*\"critical\" + 0.013*\"impact\" + 0.010*\"developer\" + 0.008*\"automate\" + 0.008*\"general\""
+    }
+  ],
+  "document_topic_distributions": [
+    {
+      "document": "TRUMP EO - Preventing Woke AI in the Federal Government – The White House",
+      "topic_distribution": {
+        "0": 0.9991942048072815
+      }
+    },
+    {
+      "document": "CAIDP-AI-RFI-2025",
+      "topic_distribution": {
+        "0": 0.9334313273429871,
+        "3": 0.06643982231616974
+      }
+    },
+    {
+      "document": "s2164_119th_congress",
+      "topic_distribution": {
+        "4": 0.9998889565467834
+      }
+    },
+    {
+      "document": "Electronic-Frontier-Foundation-RFI-2025",
+      "topic_distribution": {
+        "0": 0.9995574951171875
+      }
+    },
+    {
+      "document": "GETTING-Plurality-AI-RFI-2025",
+      "topic_distribution": {
+        "0": 0.06882640719413757,
+        "3": 0.9310029745101929
+      }
+    },
+    {
+      "document": "2020-federal-data-strategy-framework",
+      "topic_distribution": {
+        "3": 0.4979077875614166,
+        "4": 0.5019227266311646
+      }
+    },
+    {
+      "document": "Colorado AI Act",
+      "topic_distribution": {
+        "4": 0.9998548030853271
+      }
+    },
+    {
+      "document": "TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House",
+      "topic_distribution": {
+        "0": 0.9996434450149536
+      }
+    },
+    {
+      "document": "Biden 14110 EO",
+      "topic_distribution": {
+        "3": 0.9999610185623169
+      }
+    },
+    {
+      "document": "City+of+NY+-+Local+Law+144+of+2021",
+      "topic_distribution": {
+        "1": 0.9999188780784607
+      }
+    },
+    {
+      "document": "ELVIS-Act-TEXT-HB2091",
+      "topic_distribution": {
+        "1": 0.11454654484987259,
+        "4": 0.8843657374382019
+      }
+    },
+    {
+      "document": "hr6881_118th_congress",
+      "topic_distribution": {
+        "4": 0.999555230140686
+      }
+    }
+  ]
+}

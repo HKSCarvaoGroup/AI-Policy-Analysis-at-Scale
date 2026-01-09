@@ -1,0 +1,206 @@
+================================================================================
+TF-IDF ANALYSIS RESULTS: ANTITRUST
+================================================================================
+
+Number of Documents: 10
+Vocabulary Size: 1000
+Average Similarity: 0.2952
+
+--------------------------------------------------------------------------------
+TOP TERMS FOR EACH DOCUMENT
+--------------------------------------------------------------------------------
+
+s2710_117th_congress:
+  app                            (TF-IDF: 0.8226)
+  store                          (TF-IDF: 0.2813)
+  developer                      (TF-IDF: 0.2290)
+  company                        (TF-IDF: 0.1984)
+  term                           (TF-IDF: 0.1176)
+  business                       (TF-IDF: 0.0891)
+  federal                        (TF-IDF: 0.0858)
+  covered                        (TF-IDF: 0.0756)
+  court                          (TF-IDF: 0.0713)
+  damage                         (TF-IDF: 0.0679)
+
+CELEX_32022R1925_EN_TXT:
+  gatekeeper                     (TF-IDF: 0.6738)
+  service                        (TF-IDF: 0.3930)
+  platform                       (TF-IDF: 0.2642)
+  obligation                     (TF-IDF: 0.1886)
+  business                       (TF-IDF: 0.1459)
+  measure                        (TF-IDF: 0.1083)
+  online                         (TF-IDF: 0.1038)
+  number                         (TF-IDF: 0.0892)
+  market                         (TF-IDF: 0.0851)
+  information                    (TF-IDF: 0.0832)
+
+hr3826_117th_congress:
+  platform                       (TF-IDF: 0.6127)
+  designation                    (TF-IDF: 0.1694)
+  foreign                        (TF-IDF: 0.1532)
+  online                         (TF-IDF: 0.1525)
+  court                          (TF-IDF: 0.1387)
+  term                           (TF-IDF: 0.1387)
+  attorney                       (TF-IDF: 0.1379)
+  operator                       (TF-IDF: 0.1379)
+  service                        (TF-IDF: 0.1271)
+  sale                           (TF-IDF: 0.1252)
+
+Competition and Antitrust Concerns Related to Generative AI _ Congress.gov _ Library of Congress:
+  resource                       (TF-IDF: 0.3885)
+  develop                        (TF-IDF: 0.2971)
+  foundation                     (TF-IDF: 0.2971)
+  company                        (TF-IDF: 0.2164)
+  competition                    (TF-IDF: 0.2148)
+  cloud                          (TF-IDF: 0.1828)
+  developer                      (TF-IDF: 0.1799)
+  development                    (TF-IDF: 0.1777)
+  antitrust                      (TF-IDF: 0.1732)
+  computing                      (TF-IDF: 0.1600)
+
+090166e5f4f41bd6:
+  information                    (TF-IDF: 0.5180)
+  limit                          (TF-IDF: 0.1965)
+  secret                         (TF-IDF: 0.1896)
+  set                            (TF-IDF: 0.1875)
+  access                         (TF-IDF: 0.1860)
+  hear                           (TF-IDF: 0.1804)
+  refer                          (TF-IDF: 0.1776)
+  right                          (TF-IDF: 0.1664)
+  contain                        (TF-IDF: 0.1571)
+  disclosure                     (TF-IDF: 0.1312)
+
+Clayton Act:
+  court                          (TF-IDF: 0.2996)
+  board                          (TF-IDF: 0.2350)
+  action                         (TF-IDF: 0.1795)
+  major                          (TF-IDF: 0.1755)
+  attorney                       (TF-IDF: 0.1662)
+  federal                        (TF-IDF: 0.1593)
+  district                       (TF-IDF: 0.1478)
+  professional                   (TF-IDF: 0.1471)
+  petition                       (TF-IDF: 0.1430)
+  antitrust                      (TF-IDF: 0.1385)
+
+hr3825_117th_congress:
+  platform                       (TF-IDF: 0.7470)
+  online                         (TF-IDF: 0.2066)
+  business                       (TF-IDF: 0.2059)
+  term                           (TF-IDF: 0.1625)
+  designation                    (TF-IDF: 0.1430)
+  control                        (TF-IDF: 0.1425)
+  service                        (TF-IDF: 0.1409)
+  percent                        (TF-IDF: 0.1393)
+  covered                        (TF-IDF: 0.1239)
+  conflict                       (TF-IDF: 0.1194)
+
+UK DMCCA:
+  cma                            (TF-IDF: 0.4883)
+  information                    (TF-IDF: 0.2973)
+  consumer                       (TF-IDF: 0.2269)
+  relation                       (TF-IDF: 0.2230)
+  reference                      (TF-IDF: 0.2073)
+  contract                       (TF-IDF: 0.1613)
+  enforcer                       (TF-IDF: 0.1400)
+  relevant                       (TF-IDF: 0.1370)
+  respondent                     (TF-IDF: 0.1352)
+  purpose                        (TF-IDF: 0.1300)
+
+s2992_117th_congress:
+  platform                       (TF-IDF: 0.6979)
+  business                       (TF-IDF: 0.2528)
+  operator                       (TF-IDF: 0.1837)
+  violation                      (TF-IDF: 0.1745)
+  attorney                       (TF-IDF: 0.1515)
+  service                        (TF-IDF: 0.1351)
+  product                        (TF-IDF: 0.1334)
+  online                         (TF-IDF: 0.1321)
+  designation                    (TF-IDF: 0.1270)
+  term                           (TF-IDF: 0.1212)
+
+Sherman Act:
+  nation                         (TF-IDF: 0.3751)
+  district                       (TF-IDF: 0.3158)
+  foreign                        (TF-IDF: 0.2895)
+  commerce                       (TF-IDF: 0.2629)
+  court                          (TF-IDF: 0.2581)
+  trade                          (TF-IDF: 0.2184)
+  exceed                         (TF-IDF: 0.2105)
+  columbia                       (TF-IDF: 0.1747)
+  territory                      (TF-IDF: 0.1747)
+  guilty                         (TF-IDF: 0.1667)
+
+--------------------------------------------------------------------------------
+MOST SIMILAR DOCUMENTS
+--------------------------------------------------------------------------------
+
+s2710_117th_congress:
+  1. Clayton Act                                                  (similarity: 0.1966)
+  2. hr3826_117th_congress                                        (similarity: 0.1894)
+  3. s2992_117th_congress                                         (similarity: 0.1678)
+  4. Competition and Antitrust Concerns Related to Generative AI _ Congress.gov _ Library of Congress (similarity: 0.1522)
+  5. hr3825_117th_congress                                        (similarity: 0.1257)
+
+CELEX_32022R1925_EN_TXT:
+  1. s2992_117th_congress                                         (similarity: 0.3877)
+  2. hr3825_117th_congress                                        (similarity: 0.3763)
+  3. hr3826_117th_congress                                        (similarity: 0.3427)
+  4. 090166e5f4f41bd6                                             (similarity: 0.2989)
+  5. UK DMCCA                                                     (similarity: 0.2430)
+
+hr3826_117th_congress:
+  1. hr3825_117th_congress                                        (similarity: 0.8320)
+  2. s2992_117th_congress                                         (similarity: 0.8313)
+  3. Clayton Act                                                  (similarity: 0.4169)
+  4. CELEX_32022R1925_EN_TXT                                      (similarity: 0.3427)
+  5. Sherman Act                                                  (similarity: 0.1954)
+
+Competition and Antitrust Concerns Related to Generative AI _ Congress.gov _ Library of Congress:
+  1. Clayton Act                                                  (similarity: 0.1809)
+  2. UK DMCCA                                                     (similarity: 0.1582)
+  3. CELEX_32022R1925_EN_TXT                                      (similarity: 0.1560)
+  4. s2710_117th_congress                                         (similarity: 0.1522)
+  5. hr3826_117th_congress                                        (similarity: 0.1446)
+
+090166e5f4f41bd6:
+  1. UK DMCCA                                                     (similarity: 0.3396)
+  2. CELEX_32022R1925_EN_TXT                                      (similarity: 0.2989)
+  3. s2992_117th_congress                                         (similarity: 0.1932)
+  4. Clayton Act                                                  (similarity: 0.1808)
+  5. hr3825_117th_congress                                        (similarity: 0.1761)
+
+Clayton Act:
+  1. hr3826_117th_congress                                        (similarity: 0.4169)
+  2. Sherman Act                                                  (similarity: 0.3749)
+  3. s2992_117th_congress                                         (similarity: 0.3023)
+  4. UK DMCCA                                                     (similarity: 0.2556)
+  5. hr3825_117th_congress                                        (similarity: 0.1995)
+
+hr3825_117th_congress:
+  1. s2992_117th_congress                                         (similarity: 0.8779)
+  2. hr3826_117th_congress                                        (similarity: 0.8320)
+  3. CELEX_32022R1925_EN_TXT                                      (similarity: 0.3763)
+  4. Clayton Act                                                  (similarity: 0.1995)
+  5. 090166e5f4f41bd6                                             (similarity: 0.1761)
+
+UK DMCCA:
+  1. 090166e5f4f41bd6                                             (similarity: 0.3396)
+  2. Clayton Act                                                  (similarity: 0.2556)
+  3. CELEX_32022R1925_EN_TXT                                      (similarity: 0.2430)
+  4. hr3826_117th_congress                                        (similarity: 0.1732)
+  5. Competition and Antitrust Concerns Related to Generative AI _ Congress.gov _ Library of Congress (similarity: 0.1582)
+
+s2992_117th_congress:
+  1. hr3825_117th_congress                                        (similarity: 0.8779)
+  2. hr3826_117th_congress                                        (similarity: 0.8313)
+  3. CELEX_32022R1925_EN_TXT                                      (similarity: 0.3877)
+  4. Clayton Act                                                  (similarity: 0.3023)
+  5. 090166e5f4f41bd6                                             (similarity: 0.1932)
+
+Sherman Act:
+  1. Clayton Act                                                  (similarity: 0.3749)
+  2. hr3826_117th_congress                                        (similarity: 0.1954)
+  3. UK DMCCA                                                     (similarity: 0.1211)
+  4. s2992_117th_congress                                         (similarity: 0.1124)
+  5. s2710_117th_congress                                         (similarity: 0.0698)
+

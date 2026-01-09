@@ -1,0 +1,52 @@
+================================================================================
+RUBRIC SCORING RESULTS
+================================================================================
+
+Bill: 090166E5F4F41BD6
+Top Index: antitrust
+Top Score: 0.2870
+
+--------------------------------------------------------------------------------
+INDEX SCORES (Sorted by Score)
+--------------------------------------------------------------------------------
+
+ANTITRUST INDEX: 0.2870
+  Market Concentration & Dominance                   | Similarity: 0.2906 | Weight: 0.25 | Weighted: 0.0726
+  Competition Enforcement Resources                  | Similarity: 0.3286 | Weight: 0.20 | Weighted: 0.0657
+  Merger & Acquisition Scrutiny                      | Similarity: 0.2753 | Weight: 0.20 | Weighted: 0.0551
+  Data Access & Sharing Provisions                   | Similarity: 0.3234 | Weight: 0.15 | Weighted: 0.0485
+  Interoperability & Open Standards                  | Similarity: 0.2252 | Weight: 0.20 | Weighted: 0.0450
+
+PUBLIC_INTEREST INDEX: 0.2606
+  Privacy & Data Rights                              | Similarity: 0.2870 | Weight: 0.20 | Weighted: 0.0574
+  Consumer Protection                                | Similarity: 0.2833 | Weight: 0.20 | Weighted: 0.0567
+  Bias & Fairness                                    | Similarity: 0.2103 | Weight: 0.20 | Weighted: 0.0421
+  Transparency & Explainability                      | Similarity: 0.2691 | Weight: 0.15 | Weighted: 0.0404
+  Accessibility & Inclusion                          | Similarity: 0.2534 | Weight: 0.15 | Weighted: 0.0380
+  Civil Liberties & Human Rights                     | Similarity: 0.2611 | Weight: 0.10 | Weighted: 0.0261
+
+SAFETY_SECURITY INDEX: 0.2575
+  Incident Reporting & Transparency                  | Similarity: 0.3321 | Weight: 0.15 | Weighted: 0.0498
+  Testing & Evaluation Requirements                  | Similarity: 0.2101 | Weight: 0.20 | Weighted: 0.0420
+  Third-Party Audits & Compliance                    | Similarity: 0.2674 | Weight: 0.15 | Weighted: 0.0401
+  Cybersecurity Provisions                           | Similarity: 0.2525 | Weight: 0.15 | Weighted: 0.0379
+  Human Oversight & Accountability                   | Similarity: 0.2438 | Weight: 0.15 | Weighted: 0.0366
+  Public Safety Protections                          | Similarity: 0.2585 | Weight: 0.10 | Weighted: 0.0259
+  Risk Categorization / Tiered Obligations           | Similarity: 0.2527 | Weight: 0.10 | Weighted: 0.0253
+
+NATIONAL_SECURITY INDEX: 0.2229
+  Defense & Military Applications                    | Similarity: 0.2145 | Weight: 0.20 | Weighted: 0.0429
+  Critical Infrastructure Protection                 | Similarity: 0.2010 | Weight: 0.20 | Weighted: 0.0402
+  Foreign Influence & Espionage                      | Similarity: 0.2626 | Weight: 0.15 | Weighted: 0.0394
+  Interagency & International Coordination           | Similarity: 0.2557 | Weight: 0.15 | Weighted: 0.0384
+  Export Controls & Tech Sovereignty                 | Similarity: 0.2276 | Weight: 0.15 | Weighted: 0.0341
+  Cyber Defense & Resilience                         | Similarity: 0.1860 | Weight: 0.15 | Weighted: 0.0279
+
+INDUSTRIAL_POLICY INDEX: 0.1996
+  R&D Investment & Incentives                        | Similarity: 0.2128 | Weight: 0.20 | Weighted: 0.0426
+  Domestic Manufacturing & Supply Chains             | Similarity: 0.1943 | Weight: 0.20 | Weighted: 0.0389
+  Infrastructure & Compute Capacity                  | Similarity: 0.2203 | Weight: 0.15 | Weighted: 0.0330
+  Workforce Development                              | Similarity: 0.1642 | Weight: 0.20 | Weighted: 0.0328
+  Global Competitiveness                             | Similarity: 0.1969 | Weight: 0.15 | Weighted: 0.0295
+  SME & Startup Support                              | Similarity: 0.2275 | Weight: 0.10 | Weighted: 0.0228
+

@@ -1,0 +1,117 @@
+================================================================================
+LDA TOPIC MODELING RESULTS: PUBLIC_INTEREST
+================================================================================
+
+Number of Topics: 5
+Number of Documents: 12
+Vocabulary Size: 1364
+Coherence Score: 0.4363
+
+--------------------------------------------------------------------------------
+TOPICS
+--------------------------------------------------------------------------------
+
+Topic 0:
+  education            (weight: 0.0100)
+  plan                 (weight: 0.0090)
+  development          (weight: 0.0080)
+  american             (weight: 0.0070)
+  ostp                 (weight: 0.0070)
+  safety               (weight: 0.0070)
+  risk                 (weight: 0.0060)
+  executive            (weight: 0.0060)
+  task                 (weight: 0.0060)
+  human                (weight: 0.0060)
+
+Topic 1:
+  employment           (weight: 0.0650)
+  audit                (weight: 0.0450)
+  bias                 (weight: 0.0440)
+  employer             (weight: 0.0380)
+  candidate            (weight: 0.0270)
+  category             (weight: 0.0240)
+  selection            (weight: 0.0140)
+  conduct              (weight: 0.0140)
+  historical           (weight: 0.0140)
+  city                 (weight: 0.0140)
+
+Topic 2:
+  audit                (weight: 0.0030)
+  employment           (weight: 0.0030)
+  bias                 (weight: 0.0020)
+  security             (weight: 0.0020)
+  risk                 (weight: 0.0020)
+  employer             (weight: 0.0020)
+  candidate            (weight: 0.0020)
+  relate               (weight: 0.0020)
+  national             (weight: 0.0010)
+  development          (weight: 0.0010)
+
+Topic 3:
+  security             (weight: 0.0160)
+  risk                 (weight: 0.0150)
+  national             (weight: 0.0110)
+  development          (weight: 0.0100)
+  relate               (weight: 0.0090)
+  program              (weight: 0.0080)
+  critical             (weight: 0.0070)
+  support              (weight: 0.0070)
+  address              (weight: 0.0070)
+  potential            (weight: 0.0060)
+
+Topic 4:
+  risk                 (weight: 0.0240)
+  process              (weight: 0.0200)
+  high                 (weight: 0.0190)
+  consumer             (weight: 0.0160)
+  entity               (weight: 0.0160)
+  critical             (weight: 0.0150)
+  impact               (weight: 0.0130)
+  developer            (weight: 0.0100)
+  automate             (weight: 0.0080)
+  general              (weight: 0.0080)
+
+--------------------------------------------------------------------------------
+DOCUMENT-TOPIC DISTRIBUTIONS
+--------------------------------------------------------------------------------
+
+TRUMP EO - Preventing Woke AI in the Federal Government – The White House:
+  Topic 0: 0.9992
+
+CAIDP-AI-RFI-2025:
+  Topic 0: 0.9334
+  Topic 3: 0.0664
+
+s2164_119th_congress:
+  Topic 4: 0.9999
+
+Electronic-Frontier-Foundation-RFI-2025:
+  Topic 0: 0.9996
+
+GETTING-Plurality-AI-RFI-2025:
+  Topic 3: 0.9310
+  Topic 0: 0.0688
+
+2020-federal-data-strategy-framework:
+  Topic 4: 0.5019
+  Topic 3: 0.4979
+
+Colorado AI Act:
+  Topic 4: 0.9999
+
+TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House:
+  Topic 0: 0.9996
+
+Biden 14110 EO:
+  Topic 3: 1.0000
+
+City+of+NY+-+Local+Law+144+of+2021:
+  Topic 1: 0.9999
+
+ELVIS-Act-TEXT-HB2091:
+  Topic 4: 0.8844
+  Topic 1: 0.1145
+
+hr6881_118th_congress:
+  Topic 4: 0.9996
+

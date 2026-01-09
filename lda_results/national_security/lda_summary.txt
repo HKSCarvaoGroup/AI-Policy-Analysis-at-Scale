@@ -1,0 +1,103 @@
+================================================================================
+LDA TOPIC MODELING RESULTS: NATIONAL_SECURITY
+================================================================================
+
+Number of Topics: 5
+Number of Documents: 8
+Vocabulary Size: 2854
+Coherence Score: 0.4191
+
+--------------------------------------------------------------------------------
+TOPICS
+--------------------------------------------------------------------------------
+
+Topic 0:
+  recommendation       (weight: 0.0070)
+  chip                 (weight: 0.0070)
+  learn                (weight: 0.0060)
+  partner              (weight: 0.0060)
+  ally                 (weight: 0.0060)
+  china                (weight: 0.0060)
+  human                (weight: 0.0060)
+  approach             (weight: 0.0060)
+  lead                 (weight: 0.0050)
+  advantage            (weight: 0.0050)
+
+Topic 1:
+  committee            (weight: 0.0120)
+  guard                (weight: 0.0090)
+  follow               (weight: 0.0080)
+  fiscal               (weight: 0.0080)
+  housing              (weight: 0.0070)
+  support              (weight: 0.0070)
+  coast                (weight: 0.0070)
+  later                (weight: 0.0070)
+  nuclear              (weight: 0.0070)
+  requirement          (weight: 0.0070)
+
+Topic 2:
+  financial            (weight: 0.0130)
+  activity             (weight: 0.0120)
+  code                 (weight: 0.0120)
+  institution          (weight: 0.0110)
+  agency               (weight: 0.0100)
+  follow               (weight: 0.0100)
+  federal              (weight: 0.0090)
+  terrorist            (weight: 0.0090)
+  note                 (weight: 0.0090)
+  alien                (weight: 0.0080)
+
+Topic 3:
+  fiscal               (weight: 0.0050)
+  coast                (weight: 0.0040)
+  follow               (weight: 0.0040)
+  cyber                (weight: 0.0040)
+  authorization        (weight: 0.0040)
+  committee            (weight: 0.0040)
+  later                (weight: 0.0040)
+  housing              (weight: 0.0030)
+  code                 (weight: 0.0030)
+  nuclear              (weight: 0.0030)
+
+Topic 4:
+  follow               (weight: 0.0110)
+  committee            (weight: 0.0090)
+  fiscal               (weight: 0.0080)
+  requirement          (weight: 0.0070)
+  support              (weight: 0.0070)
+  later                (weight: 0.0070)
+  housing              (weight: 0.0070)
+  agency               (weight: 0.0070)
+  federal              (weight: 0.0060)
+  facility             (weight: 0.0060)
+
+--------------------------------------------------------------------------------
+DOCUMENT-TOPIC DISTRIBUTIONS
+--------------------------------------------------------------------------------
+
+CNAS-AI-RFI-2025:
+  Topic 0: 0.9999
+
+s2296_119th_congress:
+  Topic 1: 0.9961
+
+National Security Act 1947:
+  Topic 1: 0.4800
+  Topic 2: 0.4403
+  Topic 4: 0.0797
+
+CSET-AI-Triad-Report:
+  Topic 0: 0.9999
+
+hr1718_118th_congress:
+  Topic 3: 0.9916
+
+National-Strategy-for-CET (1):
+  Topic 0: 0.9998
+
+Patriot Act 2001:
+  Topic 2: 1.0000
+
+Artificial Intelligence and National Security CSET:
+  Topic 0: 0.9999
+

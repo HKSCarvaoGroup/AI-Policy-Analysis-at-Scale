@@ -1,0 +1,321 @@
+{
+  "policy_area": "industrial_policy",
+  "num_topics": 5,
+  "num_documents": 13,
+  "vocabulary_size": 1424,
+  "coherence_score": 0.4156713899055354,
+  "topics": [
+    {
+      "topic_id": 0,
+      "words": [
+        {
+          "word": "country",
+          "weight": 0.015
+        },
+        {
+          "word": "chip",
+          "weight": 0.013
+        },
+        {
+          "word": "tier",
+          "weight": 0.012
+        },
+        {
+          "word": "company",
+          "weight": 0.009
+        },
+        {
+          "word": "america",
+          "weight": 0.008
+        },
+        {
+          "word": "scale",
+          "weight": 0.008
+        },
+        {
+          "word": "democratic",
+          "weight": 0.008
+        },
+        {
+          "word": "infrastructure",
+          "weight": 0.008
+        },
+        {
+          "word": "access",
+          "weight": 0.008
+        },
+        {
+          "word": "freedom",
+          "weight": 0.008
+        }
+      ],
+      "raw": "0.015*\"country\" + 0.013*\"chip\" + 0.012*\"tier\" + 0.009*\"company\" + 0.008*\"america\" + 0.008*\"scale\" + 0.008*\"democratic\" + 0.008*\"infrastructure\" + 0.008*\"access\" + 0.008*\"freedom\""
+    },
+    {
+      "topic_id": 1,
+      "words": [
+        {
+          "word": "infrastructure",
+          "weight": 0.024
+        },
+        {
+          "word": "site",
+          "weight": 0.018
+        },
+        {
+          "word": "nairr",
+          "weight": 0.016
+        },
+        {
+          "word": "center",
+          "weight": 0.014
+        },
+        {
+          "word": "transmission",
+          "weight": 0.012
+        },
+        {
+          "word": "entity",
+          "weight": 0.01
+        },
+        {
+          "word": "describe",
+          "weight": 0.009
+        },
+        {
+          "word": "program",
+          "weight": 0.009
+        },
+        {
+          "word": "term",
+          "weight": 0.009
+        },
+        {
+          "word": "consistent",
+          "weight": 0.009
+        }
+      ],
+      "raw": "0.024*\"infrastructure\" + 0.018*\"site\" + 0.016*\"nairr\" + 0.014*\"center\" + 0.012*\"transmission\" + 0.010*\"entity\" + 0.009*\"describe\" + 0.009*\"program\" + 0.009*\"term\" + 0.009*\"consistent\""
+    },
+    {
+      "topic_id": 2,
+      "words": [
+        {
+          "word": "lead",
+          "weight": 0.018
+        },
+        {
+          "word": "infrastructure",
+          "weight": 0.01
+        },
+        {
+          "word": "recommend",
+          "weight": 0.009
+        },
+        {
+          "word": "actions",
+          "weight": 0.009
+        },
+        {
+          "word": "research",
+          "weight": 0.008
+        },
+        {
+          "word": "build",
+          "weight": 0.008
+        },
+        {
+          "word": "program",
+          "weight": 0.007
+        },
+        {
+          "word": "america",
+          "weight": 0.007
+        },
+        {
+          "word": "adoption",
+          "weight": 0.007
+        },
+        {
+          "word": "power",
+          "weight": 0.006
+        }
+      ],
+      "raw": "0.018*\"lead\" + 0.010*\"infrastructure\" + 0.009*\"recommend\" + 0.009*\"actions\" + 0.008*\"research\" + 0.008*\"build\" + 0.007*\"program\" + 0.007*\"america\" + 0.007*\"adoption\" + 0.006*\"power\""
+    },
+    {
+      "topic_id": 3,
+      "words": [
+        {
+          "word": "program",
+          "weight": 0.009
+        },
+        {
+          "word": "regulatory",
+          "weight": 0.009
+        },
+        {
+          "word": "administration",
+          "weight": 0.008
+        },
+        {
+          "word": "export",
+          "weight": 0.007
+        },
+        {
+          "word": "commerce",
+          "weight": 0.007
+        },
+        {
+          "word": "economic",
+          "weight": 0.006
+        },
+        {
+          "word": "issue",
+          "weight": 0.006
+        },
+        {
+          "word": "action",
+          "weight": 0.006
+        },
+        {
+          "word": "priority",
+          "weight": 0.006
+        },
+        {
+          "word": "promote",
+          "weight": 0.006
+        }
+      ],
+      "raw": "0.009*\"program\" + 0.009*\"regulatory\" + 0.008*\"administration\" + 0.007*\"export\" + 0.007*\"commerce\" + 0.006*\"economic\" + 0.006*\"issue\" + 0.006*\"action\" + 0.006*\"priority\" + 0.006*\"promote\""
+    },
+    {
+      "topic_id": 4,
+      "words": [
+        {
+          "word": "project",
+          "weight": 0.018
+        },
+        {
+          "word": "ally",
+          "weight": 0.016
+        },
+        {
+          "word": "partner",
+          "weight": 0.015
+        },
+        {
+          "word": "protect",
+          "weight": 0.012
+        },
+        {
+          "word": "area",
+          "weight": 0.011
+        },
+        {
+          "word": "advantage",
+          "weight": 0.011
+        },
+        {
+          "word": "lead",
+          "weight": 0.01
+        },
+        {
+          "word": "priority",
+          "weight": 0.009
+        },
+        {
+          "word": "promote",
+          "weight": 0.009
+        },
+        {
+          "word": "private",
+          "weight": 0.009
+        }
+      ],
+      "raw": "0.018*\"project\" + 0.016*\"ally\" + 0.015*\"partner\" + 0.012*\"protect\" + 0.011*\"area\" + 0.011*\"advantage\" + 0.010*\"lead\" + 0.009*\"priority\" + 0.009*\"promote\" + 0.009*\"private\""
+    }
+  ],
+  "document_topic_distributions": [
+    {
+      "document": "OpenAI-RFI-2025",
+      "topic_distribution": {
+        "0": 0.9999266862869263
+      }
+    },
+    {
+      "document": "hr2385_119th_congress",
+      "topic_distribution": {
+        "1": 0.9998753070831299
+      }
+    },
+    {
+      "document": "RStreet-RFI-2025",
+      "topic_distribution": {
+        "3": 0.9999286532402039
+      }
+    },
+    {
+      "document": "EO 14320 American AI Tech Stack",
+      "topic_distribution": {
+        "3": 0.9996482133865356
+      }
+    },
+    {
+      "document": "TRUMP EO - Promoting The Export of the American AI Technology Stack – The White House",
+      "topic_distribution": {
+        "3": 0.9996514320373535
+      }
+    },
+    {
+      "document": "National-Strategy-for-CET",
+      "topic_distribution": {
+        "4": 0.9998437762260437
+      }
+    },
+    {
+      "document": "CIS-AI-RFI-2025",
+      "topic_distribution": {
+        "0": 0.9997204542160034
+      }
+    },
+    {
+      "document": "s4236_118th_congress",
+      "topic_distribution": {
+        "1": 0.999637246131897
+      }
+    },
+    {
+      "document": "Maintaining American Leadership in AI Biden 2019 EO",
+      "topic_distribution": {
+        "3": 0.9998632073402405
+      }
+    },
+    {
+      "document": "Biden 2025 - Executive Order on Advancing United States Leadership in Artificial Intelligence Infrastructure _ The White House",
+      "topic_distribution": {
+        "1": 0.9999664425849915
+      }
+    },
+    {
+      "document": "TRUMP EO - Accelerating Federal Permitting of Data Center Infrastructure – The White House",
+      "topic_distribution": {
+        "1": 0.4054928421974182,
+        "4": 0.5943017601966858
+      }
+    },
+    {
+      "document": "TRUMP EO - Restoring Common Sense to Federal Procurement – The White House",
+      "topic_distribution": {
+        "3": 0.9995964169502258
+      }
+    },
+    {
+      "document": "Americas-AI-Action-Plan (1)",
+      "topic_distribution": {
+        "2": 0.9317864179611206,
+        "3": 0.06818144023418427
+      }
+    }
+  ]
+}

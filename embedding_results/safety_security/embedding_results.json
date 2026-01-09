@@ -1,0 +1,317 @@
+{
+  "policy_area": "safety_security",
+  "model": "text-embedding-3-large",
+  "embedding_dimension": 3072,
+  "num_documents": 14,
+  "average_similarity": 0.6782560661262392,
+  "document_similarities": {
+    "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_COPYRIGHT_CHAPTER_FSHXTUVTNRBVP8MCCV9OQAJDO_118115": [
+      {
+        "document": "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_TRANSPARENCY_CHAPTER_PRBOVKWAFZP1CSTPD8DEUWCWQQ_118120",
+        "similarity": 0.7515933715325144
+      },
+      {
+        "document": "EU AI ACT",
+        "similarity": 0.7351711092878837
+      },
+      {
+        "document": "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_SAFETY_AND_SECURITY_CHAPTER_HCHDFNMRZSPIUU5PNH77HCXHU0C_118119",
+        "similarity": 0.7000334418114442
+      },
+      {
+        "document": "CALI SB 53",
+        "similarity": 0.5651783161355042
+      },
+      {
+        "document": "CALIFORNIA-2025-SB53-ENROLLED",
+        "similarity": 0.5332105341769834
+      }
+    ],
+    "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_TRANSPARENCY_CHAPTER_PRBOVKWAFZP1CSTPD8DEUWCWQQ_118120": [
+      {
+        "document": "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_SAFETY_AND_SECURITY_CHAPTER_HCHDFNMRZSPIUU5PNH77HCXHU0C_118119",
+        "similarity": 0.7682895674829978
+      },
+      {
+        "document": "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_COPYRIGHT_CHAPTER_FSHXTUVTNRBVP8MCCV9OQAJDO_118115",
+        "similarity": 0.7515933715325144
+      },
+      {
+        "document": "EU AI ACT",
+        "similarity": 0.742053611322202
+      },
+      {
+        "document": "CALI SB 53",
+        "similarity": 0.5506718312278032
+      },
+      {
+        "document": "CALIFORNIA-2025-SB53-ENROLLED",
+        "similarity": 0.5110885765658902
+      }
+    ],
+    "CAIP-RFI-2025": [
+      {
+        "document": "ANTHROPIC-AI-RFI-2025",
+        "similarity": 0.8491686943016188
+      },
+      {
+        "document": "R-STREET-INSTITUTE-AI-RFI-2025",
+        "similarity": 0.8128902910915153
+      },
+      {
+        "document": "S. 2938",
+        "similarity": 0.6859021177317218
+      },
+      {
+        "document": "CALI SB 53",
+        "similarity": 0.6098419826882973
+      },
+      {
+        "document": "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_SAFETY_AND_SECURITY_CHAPTER_HCHDFNMRZSPIUU5PNH77HCXHU0C_118119",
+        "similarity": 0.5891307927306898
+      }
+    ],
+    "H.R. 5885": [
+      {
+        "document": "H.R. 3447",
+        "similarity": 0.750455390076926
+      },
+      {
+        "document": "S. 2938",
+        "similarity": 0.692287335141566
+      },
+      {
+        "document": "H.R. 2683",
+        "similarity": 0.6195723710182621
+      },
+      {
+        "document": "NY RAISE ACT",
+        "similarity": 0.5973247330582099
+      },
+      {
+        "document": "CAIP-RFI-2025",
+        "similarity": 0.5827496267831178
+      }
+    ],
+    "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_SAFETY_AND_SECURITY_CHAPTER_HCHDFNMRZSPIUU5PNH77HCXHU0C_118119": [
+      {
+        "document": "EU AI ACT",
+        "similarity": 0.8149885455583962
+      },
+      {
+        "document": "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_TRANSPARENCY_CHAPTER_PRBOVKWAFZP1CSTPD8DEUWCWQQ_118120",
+        "similarity": 0.7682895674829978
+      },
+      {
+        "document": "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_COPYRIGHT_CHAPTER_FSHXTUVTNRBVP8MCCV9OQAJDO_118115",
+        "similarity": 0.7000334418114442
+      },
+      {
+        "document": "CALI SB 53",
+        "similarity": 0.6756814108003476
+      },
+      {
+        "document": "CALIFORNIA-2025-SB53-ENROLLED",
+        "similarity": 0.6176536161973519
+      }
+    ],
+    "CALIFORNIA-2025-SB53-ENROLLED": [
+      {
+        "document": "CALI SB 53",
+        "similarity": 0.9696375830385935
+      },
+      {
+        "document": "NY RAISE ACT",
+        "similarity": 0.7273938134438467
+      },
+      {
+        "document": "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_SAFETY_AND_SECURITY_CHAPTER_HCHDFNMRZSPIUU5PNH77HCXHU0C_118119",
+        "similarity": 0.6176536161973519
+      },
+      {
+        "document": "S. 2938",
+        "similarity": 0.6132003527296002
+      },
+      {
+        "document": "EU AI ACT",
+        "similarity": 0.6019166645768251
+      }
+    ],
+    "CALI SB 53": [
+      {
+        "document": "CALIFORNIA-2025-SB53-ENROLLED",
+        "similarity": 0.9696375830385935
+      },
+      {
+        "document": "NY RAISE ACT",
+        "similarity": 0.7303795083454192
+      },
+      {
+        "document": "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_SAFETY_AND_SECURITY_CHAPTER_HCHDFNMRZSPIUU5PNH77HCXHU0C_118119",
+        "similarity": 0.6756814108003476
+      },
+      {
+        "document": "EU AI ACT",
+        "similarity": 0.6601232433801986
+      },
+      {
+        "document": "S. 2938",
+        "similarity": 0.6373106303316802
+      }
+    ],
+    "ANTHROPIC-AI-RFI-2025": [
+      {
+        "document": "R-STREET-INSTITUTE-AI-RFI-2025",
+        "similarity": 0.8547080852053713
+      },
+      {
+        "document": "CAIP-RFI-2025",
+        "similarity": 0.8491686943016188
+      },
+      {
+        "document": "S. 2938",
+        "similarity": 0.6891305811007455
+      },
+      {
+        "document": "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_SAFETY_AND_SECURITY_CHAPTER_HCHDFNMRZSPIUU5PNH77HCXHU0C_118119",
+        "similarity": 0.5825450634130561
+      },
+      {
+        "document": "CALI SB 53",
+        "similarity": 0.5739171406489307
+      }
+    ],
+    "NY RAISE ACT": [
+      {
+        "document": "CALI SB 53",
+        "similarity": 0.7303795083454192
+      },
+      {
+        "document": "CALIFORNIA-2025-SB53-ENROLLED",
+        "similarity": 0.7273938134438467
+      },
+      {
+        "document": "S. 2938",
+        "similarity": 0.701725489804422
+      },
+      {
+        "document": "H.R. 5885",
+        "similarity": 0.5973247330582099
+      },
+      {
+        "document": "EU AI ACT",
+        "similarity": 0.5954192611092436
+      }
+    ],
+    "EU AI ACT": [
+      {
+        "document": "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_SAFETY_AND_SECURITY_CHAPTER_HCHDFNMRZSPIUU5PNH77HCXHU0C_118119",
+        "similarity": 0.8149885455583962
+      },
+      {
+        "document": "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_TRANSPARENCY_CHAPTER_PRBOVKWAFZP1CSTPD8DEUWCWQQ_118120",
+        "similarity": 0.742053611322202
+      },
+      {
+        "document": "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_COPYRIGHT_CHAPTER_FSHXTUVTNRBVP8MCCV9OQAJDO_118115",
+        "similarity": 0.7351711092878837
+      },
+      {
+        "document": "CALI SB 53",
+        "similarity": 0.6601232433801986
+      },
+      {
+        "document": "S. 2938",
+        "similarity": 0.6255479002340881
+      }
+    ],
+    "H.R. 2683": [
+      {
+        "document": "H.R. 3447",
+        "similarity": 0.6212319306749899
+      },
+      {
+        "document": "H.R. 5885",
+        "similarity": 0.6195723710182621
+      },
+      {
+        "document": "S. 2938",
+        "similarity": 0.524613484137273
+      },
+      {
+        "document": "CAIP-RFI-2025",
+        "similarity": 0.47553918365799297
+      },
+      {
+        "document": "CALIFORNIA-2025-SB53-ENROLLED",
+        "similarity": 0.4696359356360136
+      }
+    ],
+    "S. 2938": [
+      {
+        "document": "NY RAISE ACT",
+        "similarity": 0.701725489804422
+      },
+      {
+        "document": "H.R. 5885",
+        "similarity": 0.692287335141566
+      },
+      {
+        "document": "ANTHROPIC-AI-RFI-2025",
+        "similarity": 0.6891305811007455
+      },
+      {
+        "document": "CAIP-RFI-2025",
+        "similarity": 0.6859021177317218
+      },
+      {
+        "document": "H.R. 3447",
+        "similarity": 0.6629647156645032
+      }
+    ],
+    "H.R. 3447": [
+      {
+        "document": "H.R. 5885",
+        "similarity": 0.750455390076926
+      },
+      {
+        "document": "S. 2938",
+        "similarity": 0.6629647156645032
+      },
+      {
+        "document": "H.R. 2683",
+        "similarity": 0.6212319306749899
+      },
+      {
+        "document": "CAIP-RFI-2025",
+        "similarity": 0.5640385530523871
+      },
+      {
+        "document": "CALI SB 53",
+        "similarity": 0.5625280769731368
+      }
+    ],
+    "R-STREET-INSTITUTE-AI-RFI-2025": [
+      {
+        "document": "ANTHROPIC-AI-RFI-2025",
+        "similarity": 0.8547080852053713
+      },
+      {
+        "document": "CAIP-RFI-2025",
+        "similarity": 0.8128902910915153
+      },
+      {
+        "document": "S. 2938",
+        "similarity": 0.6542562216216288
+      },
+      {
+        "document": "CODE_OF_PRACTICE_FOR_GENERALPURPOSE_AI_MODELS_SAFETY_AND_SECURITY_CHAPTER_HCHDFNMRZSPIUU5PNH77HCXHU0C_118119",
+        "similarity": 0.6042416898723302
+      },
+      {
+        "document": "CALI SB 53",
+        "similarity": 0.5906216963921748
+      }
+    ]
+  }
+}

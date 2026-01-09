@@ -1,0 +1,8 @@
+TF-IDF Matrix Information
+================================================================================
+
+Policy Area: public_interest
+Number of Documents: 12
+Vocabulary Size: 1000
+Matrix Shape: (12, 1000)
+Average Similarity: 0.2645

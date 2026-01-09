@@ -1,0 +1,52 @@
+================================================================================
+RUBRIC SCORING RESULTS
+================================================================================
+
+Bill: 2020-FEDERAL-DATA-STRATEGY-FRAMEWORK
+Top Index: antitrust
+Top Score: 0.3432
+
+--------------------------------------------------------------------------------
+INDEX SCORES (Sorted by Score)
+--------------------------------------------------------------------------------
+
+ANTITRUST INDEX: 0.3432
+  Market Concentration & Dominance                   | Similarity: 0.3045 | Weight: 0.25 | Weighted: 0.0761
+  Interoperability & Open Standards                  | Similarity: 0.3649 | Weight: 0.20 | Weighted: 0.0730
+  Data Access & Sharing Provisions                   | Similarity: 0.4523 | Weight: 0.15 | Weighted: 0.0678
+  Competition Enforcement Resources                  | Similarity: 0.3369 | Weight: 0.20 | Weighted: 0.0674
+  Merger & Acquisition Scrutiny                      | Similarity: 0.2944 | Weight: 0.20 | Weighted: 0.0589
+
+INDUSTRIAL_POLICY INDEX: 0.3318
+  Domestic Manufacturing & Supply Chains             | Similarity: 0.3383 | Weight: 0.20 | Weighted: 0.0677
+  R&D Investment & Incentives                        | Similarity: 0.3280 | Weight: 0.20 | Weighted: 0.0656
+  Workforce Development                              | Similarity: 0.3220 | Weight: 0.20 | Weighted: 0.0644
+  Global Competitiveness                             | Similarity: 0.3509 | Weight: 0.15 | Weighted: 0.0526
+  Infrastructure & Compute Capacity                  | Similarity: 0.3399 | Weight: 0.15 | Weighted: 0.0510
+  SME & Startup Support                              | Similarity: 0.3050 | Weight: 0.10 | Weighted: 0.0305
+
+NATIONAL_SECURITY INDEX: 0.3155
+  Defense & Military Applications                    | Similarity: 0.3161 | Weight: 0.20 | Weighted: 0.0632
+  Critical Infrastructure Protection                 | Similarity: 0.3070 | Weight: 0.20 | Weighted: 0.0614
+  Interagency & International Coordination           | Similarity: 0.3451 | Weight: 0.15 | Weighted: 0.0518
+  Export Controls & Tech Sovereignty                 | Similarity: 0.3377 | Weight: 0.15 | Weighted: 0.0507
+  Foreign Influence & Espionage                      | Similarity: 0.3012 | Weight: 0.15 | Weighted: 0.0452
+  Cyber Defense & Resilience                         | Similarity: 0.2887 | Weight: 0.15 | Weighted: 0.0433
+
+PUBLIC_INTEREST INDEX: 0.3056
+  Privacy & Data Rights                              | Similarity: 0.3266 | Weight: 0.20 | Weighted: 0.0653
+  Consumer Protection                                | Similarity: 0.3151 | Weight: 0.20 | Weighted: 0.0630
+  Bias & Fairness                                    | Similarity: 0.2781 | Weight: 0.20 | Weighted: 0.0556
+  Accessibility & Inclusion                          | Similarity: 0.3105 | Weight: 0.15 | Weighted: 0.0466
+  Transparency & Explainability                      | Similarity: 0.3027 | Weight: 0.15 | Weighted: 0.0454
+  Civil Liberties & Human Rights                     | Similarity: 0.2970 | Weight: 0.10 | Weighted: 0.0297
+
+SAFETY_SECURITY INDEX: 0.3007
+  Testing & Evaluation Requirements                  | Similarity: 0.3389 | Weight: 0.20 | Weighted: 0.0678
+  Incident Reporting & Transparency                  | Similarity: 0.3303 | Weight: 0.15 | Weighted: 0.0495
+  Cybersecurity Provisions                           | Similarity: 0.2982 | Weight: 0.15 | Weighted: 0.0447
+  Human Oversight & Accountability                   | Similarity: 0.2684 | Weight: 0.15 | Weighted: 0.0403
+  Third-Party Audits & Compliance                    | Similarity: 0.2681 | Weight: 0.15 | Weighted: 0.0402
+  Public Safety Protections                          | Similarity: 0.3077 | Weight: 0.10 | Weighted: 0.0308
+  Risk Categorization / Tiered Obligations           | Similarity: 0.2739 | Weight: 0.10 | Weighted: 0.0274
+

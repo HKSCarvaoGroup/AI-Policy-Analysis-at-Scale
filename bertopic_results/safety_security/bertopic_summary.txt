@@ -1,0 +1,104 @@
+================================================================================
+BERTOPIC ANALYSIS RESULTS: SAFETY_SECURITY
+================================================================================
+
+Embedding Model: all-MiniLM-L6-v2
+Number of Documents: 14
+Number of Topics: 4 (excluding outliers)
+Guided Topics: Yes
+Seed Topics Used: 9
+
+--------------------------------------------------------------------------------
+DISCOVERED TOPICS
+--------------------------------------------------------------------------------
+
+Topic 0: 0_regulation_obligations_law_competent authorities
+  Documents: 4
+  Top words:
+    regulation           (score: 0.3483)
+    obligations          (score: 0.3361)
+    law                  (score: 0.3051)
+    competent authorities (score: 0.3014)
+    purpose models       (score: 0.3005)
+    general purpose models (score: 0.2909)
+    protection           (score: 0.2767)
+    fundamental rights   (score: 0.2549)
+    high risk systems    (score: 0.2507)
+    safety               (score: 0.2447)
+
+Topic 1: 1_oversight_technological_regulatory_agents
+  Documents: 4
+  Top words:
+    oversight            (score: 0.3507)
+    technological        (score: 0.3271)
+    regulatory           (score: 0.3264)
+    agents               (score: 0.3222)
+    action plan          (score: 0.3217)
+    federal government   (score: 0.3164)
+    agencies             (score: 0.3118)
+    safety               (score: 0.3104)
+    government           (score: 0.3088)
+    critical infrastructure (score: 0.2964)
+
+Topic 2: 2_export control reform_industry security_security mechanisms_export control classification
+  Documents: 3
+  Top words:
+    export control reform (score: 0.4068)
+    industry security    (score: 0.3902)
+    security mechanisms  (score: 0.3770)
+    export control classification (score: 0.3665)
+    export control       (score: 0.3418)
+    control reform       (score: 0.3179)
+    remote access        (score: 0.3160)
+    remote access items  (score: 0.3075)
+    integrated           (score: 0.2961)
+    advanced integrated  (score: 0.2944)
+
+Topic 3: 3_government operations_federal law_federal_regulation
+  Documents: 3
+  Top words:
+    government operations (score: 0.3276)
+    federal law          (score: 0.3267)
+    federal              (score: 0.3123)
+    regulation           (score: 0.2933)
+    government           (score: 0.2892)
+    critical safety      (score: 0.2810)
+    safety               (score: 0.2568)
+    covered employees    (score: 0.2397)
+    consortium           (score: 0.2351)
+    agency               (score: 0.2337)
+
+--------------------------------------------------------------------------------
+DOCUMENT-TOPIC ASSIGNMENTS
+--------------------------------------------------------------------------------
+
+Documents with mixed topics: 9/14
+(Secondary topic threshold: >0.15 probability)
+
+Code_of_Practice_for_GeneralPurpose_AI_Models_Copyright_Chapter_fshXtuvTnRbVP8mccv9oQAjdo_118115 | Topic  0: 0_regulation_obligations_law_competent authorities (prob: 1.0000)
+CAIP-RFI-2025                                                | Topic  1: 1_oversight_technological_regulatory_agents (prob: 1.0000)
+                                                             |   + Topic  3: 3_government operations_federal law_federal_regulation (prob: 0.2075)
+Code_of_Practice_for_GeneralPurpose_AI_Models_Transparency_Chapter_PRBovKWAFZP1cstpd8DEuwCWQQ_118120 | Topic  0: 0_regulation_obligations_law_competent authorities (prob: 1.0000)
+                                                             |   + Topic  3: 3_government operations_federal law_federal_regulation (prob: 0.1887)
+hr5885_119th_congress                                        | Topic  2: 2_export control reform_industry security_security mechanisms_export control classification (prob: 1.0000)
+Code_of_Practice_for_GeneralPurpose_AI_Models_Safety_and_Security_Chapter_hchDfNmrzSPiuU5PNh77HCxHu0c_118119 | Topic  0: 0_regulation_obligations_law_competent authorities (prob: 1.0000)
+                                                             |   + Topic  3: 3_government operations_federal law_federal_regulation (prob: 0.2317)
+                                                             |   + Topic  1: 1_oversight_technological_regulatory_agents (prob: 0.1737)
+NY Raise Act                                                 | Topic  3: 3_government operations_federal law_federal_regulation (prob: 0.9747)
+                                                             |   + Topic  0: 0_regulation_obligations_law_competent authorities (prob: 0.2173)
+                                                             |   + Topic  1: 1_oversight_technological_regulatory_agents (prob: 0.1566)
+California-2025-SB53-Enrolled                                | Topic  3: 3_government operations_federal law_federal_regulation (prob: 1.0000)
+                                                             |   + Topic  1: 1_oversight_technological_regulatory_agents (prob: 0.1531)
+Anthropic-AI-RFI-2025                                        | Topic  1: 1_oversight_technological_regulatory_agents (prob: 1.0000)
+                                                             |   + Topic  3: 3_government operations_federal law_federal_regulation (prob: 0.1665)
+                                                             |   + Topic  0: 0_regulation_obligations_law_competent authorities (prob: 0.1549)
+Cali SB 53                                                   | Topic  3: 3_government operations_federal law_federal_regulation (prob: 1.0000)
+                                                             |   + Topic  1: 1_oversight_technological_regulatory_agents (prob: 0.1527)
+hr2683_119th_congress                                        | Topic  2: 2_export control reform_industry security_security mechanisms_export control classification (prob: 1.0000)
+EU AI Act                                                    | Topic  0: 0_regulation_obligations_law_competent authorities (prob: 1.0000)
+s2938_119th_congress                                         | Topic  1: 1_oversight_technological_regulatory_agents (prob: 1.0000)
+                                                             |   + Topic  3: 3_government operations_federal law_federal_regulation (prob: 0.2020)
+                                                             |   + Topic  0: 0_regulation_obligations_law_competent authorities (prob: 0.1892)
+hr3447_119th_congress                                        | Topic  2: 2_export control reform_industry security_security mechanisms_export control classification (prob: 0.8069)
+R-Street-Institute-AI-RFI-2025                               | Topic  1: 1_oversight_technological_regulatory_agents (prob: 1.0000)
+                                                             |   + Topic  0: 0_regulation_obligations_law_competent authorities (prob: 0.1736)

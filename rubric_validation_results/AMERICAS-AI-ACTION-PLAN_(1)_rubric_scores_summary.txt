@@ -1,0 +1,52 @@
+================================================================================
+RUBRIC SCORING RESULTS
+================================================================================
+
+Bill: AMERICAS-AI-ACTION-PLAN (1)
+Top Index: national_security
+Top Score: 0.4848
+
+--------------------------------------------------------------------------------
+INDEX SCORES (Sorted by Score)
+--------------------------------------------------------------------------------
+
+NATIONAL_SECURITY INDEX: 0.4848
+  Defense & Military Applications                    | Similarity: 0.4897 | Weight: 0.20 | Weighted: 0.0979
+  Critical Infrastructure Protection                 | Similarity: 0.4496 | Weight: 0.20 | Weighted: 0.0899
+  Export Controls & Tech Sovereignty                 | Similarity: 0.5234 | Weight: 0.15 | Weighted: 0.0785
+  Cyber Defense & Resilience                         | Similarity: 0.4908 | Weight: 0.15 | Weighted: 0.0736
+  Foreign Influence & Espionage                      | Similarity: 0.4905 | Weight: 0.15 | Weighted: 0.0736
+  Interagency & International Coordination           | Similarity: 0.4747 | Weight: 0.15 | Weighted: 0.0712
+
+INDUSTRIAL_POLICY INDEX: 0.4590
+  Domestic Manufacturing & Supply Chains             | Similarity: 0.4701 | Weight: 0.20 | Weighted: 0.0940
+  R&D Investment & Incentives                        | Similarity: 0.4528 | Weight: 0.20 | Weighted: 0.0906
+  Workforce Development                              | Similarity: 0.4419 | Weight: 0.20 | Weighted: 0.0884
+  Global Competitiveness                             | Similarity: 0.5159 | Weight: 0.15 | Weighted: 0.0774
+  Infrastructure & Compute Capacity                  | Similarity: 0.4728 | Weight: 0.15 | Weighted: 0.0709
+  SME & Startup Support                              | Similarity: 0.3771 | Weight: 0.10 | Weighted: 0.0377
+
+ANTITRUST INDEX: 0.4260
+  Market Concentration & Dominance                   | Similarity: 0.4396 | Weight: 0.25 | Weighted: 0.1099
+  Merger & Acquisition Scrutiny                      | Similarity: 0.4608 | Weight: 0.20 | Weighted: 0.0922
+  Competition Enforcement Resources                  | Similarity: 0.4419 | Weight: 0.20 | Weighted: 0.0884
+  Interoperability & Open Standards                  | Similarity: 0.3734 | Weight: 0.20 | Weighted: 0.0747
+  Data Access & Sharing Provisions                   | Similarity: 0.4061 | Weight: 0.15 | Weighted: 0.0609
+
+SAFETY_SECURITY INDEX: 0.4145
+  Testing & Evaluation Requirements                  | Similarity: 0.4453 | Weight: 0.20 | Weighted: 0.0891
+  Cybersecurity Provisions                           | Similarity: 0.4369 | Weight: 0.15 | Weighted: 0.0655
+  Human Oversight & Accountability                   | Similarity: 0.4040 | Weight: 0.15 | Weighted: 0.0606
+  Incident Reporting & Transparency                  | Similarity: 0.4009 | Weight: 0.15 | Weighted: 0.0601
+  Third-Party Audits & Compliance                    | Similarity: 0.3889 | Weight: 0.15 | Weighted: 0.0583
+  Public Safety Protections                          | Similarity: 0.4387 | Weight: 0.10 | Weighted: 0.0439
+  Risk Categorization / Tiered Obligations           | Similarity: 0.3695 | Weight: 0.10 | Weighted: 0.0370
+
+PUBLIC_INTEREST INDEX: 0.3827
+  Consumer Protection                                | Similarity: 0.4539 | Weight: 0.20 | Weighted: 0.0908
+  Bias & Fairness                                    | Similarity: 0.3791 | Weight: 0.20 | Weighted: 0.0758
+  Accessibility & Inclusion                          | Similarity: 0.4226 | Weight: 0.15 | Weighted: 0.0634
+  Transparency & Explainability                      | Similarity: 0.3828 | Weight: 0.15 | Weighted: 0.0574
+  Privacy & Data Rights                              | Similarity: 0.2579 | Weight: 0.20 | Weighted: 0.0516
+  Civil Liberties & Human Rights                     | Similarity: 0.4377 | Weight: 0.10 | Weighted: 0.0438
+

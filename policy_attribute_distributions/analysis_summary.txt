@@ -1,0 +1,93 @@
+================================================================================
+POLICY ATTRIBUTE DISTRIBUTION ANALYSIS SUMMARY
+================================================================================
+
+Total Documents: 57
+Policy Attributes: 5
+Embedding Model: all-MiniLM-L6-v2
+Method: Cosine similarity + Softmax normalization
+
+--------------------------------------------------------------------------------
+PRIMARY ATTRIBUTE DISTRIBUTION
+--------------------------------------------------------------------------------
+
+
+Antitrust (9 documents):
+  • 090166e5f4f41bd6 (prob: 0.2255)
+  • CELEX_32022R1925_EN_TXT (prob: 0.2286)
+  • Clayton Act (prob: 0.2518)
+  • Sherman Act (prob: 0.2266)
+  • UK DMCCA (prob: 0.2614)
+  • hr3825_117th_congress (prob: 0.2619)
+  • hr3826_117th_congress (prob: 0.2776)
+  • s2710_117th_congress (prob: 0.2400)
+  • s2992_117th_congress (prob: 0.2692)
+
+Industrial Policy (1 documents):
+  • TRUMP EO - Accelerating Federal Permitting of Data Center Infrastructure – The White House (prob: 0.2132)
+
+National Security (7 documents):
+  • National Security Act 1947 (prob: 0.2533)
+  • National-Strategy-for-CET (prob: 0.2221)
+  • National-Strategy-for-CET (1) (prob: 0.2221)
+  • Patriot Act 2001 (prob: 0.2327)
+  • hr2683_119th_congress (prob: 0.2194)
+  • hr3447_119th_congress (prob: 0.2210)
+  • s2296_119th_congress (prob: 0.2475)
+
+Public Interest (3 documents):
+  • 2020-federal-data-strategy-framework (prob: 0.2252)
+  • ELVIS-Act-TEXT-HB2091 (prob: 0.2100)
+  • TRUMP EO - Restoring Common Sense to Federal Procurement – The White House (prob: 0.2035)
+
+Safety Security (37 documents):
+  • Americas-AI-Action-Plan (1) (prob: 0.2413)
+  • Anthropic-AI-RFI-2025 (prob: 0.2569)
+  • Artificial Intelligence and National Security CSET (prob: 0.2442)
+  • Biden 14110 EO (prob: 0.2658)
+  • Biden 2025 - Executive Order on Advancing United States Leadership in Artificial Intelligence Infrastructure _ The White House (prob: 0.2386)
+  • CAIDP-AI-RFI-2025 (prob: 0.2414)
+  • CAIP-RFI-2025 (prob: 0.2538)
+  • CIS-AI-RFI-2025 (prob: 0.2278)
+  • CNAS-AI-RFI-2025 (prob: 0.2494)
+  • CSET-AI-Triad-Report (prob: 0.2498)
+  • Cali SB 53 (prob: 0.2363)
+  • California-2025-SB53-Enrolled (prob: 0.2389)
+  • City+of+NY+-+Local+Law+144+of+2021 (prob: 0.2216)
+  • Code_of_Practice_for_GeneralPurpose_AI_Models_Copyright_Chapter_fshXtuvTnRbVP8mccv9oQAjdo_118115 (prob: 0.2690)
+  • Code_of_Practice_for_GeneralPurpose_AI_Models_Safety_and_Security_Chapter_hchDfNmrzSPiuU5PNh77HCxHu0c_118119 (prob: 0.2788)
+  • Code_of_Practice_for_GeneralPurpose_AI_Models_Transparency_Chapter_PRBovKWAFZP1cstpd8DEuwCWQQ_118120 (prob: 0.2661)
+  • Colorado AI Act (prob: 0.2421)
+  • Competition and Antitrust Concerns Related to Generative AI _ Congress.gov _ Library of Congress (prob: 0.2161)
+  • EO 14320 American AI Tech Stack (prob: 0.2365)
+  • EU AI Act (prob: 0.2585)
+  • Electronic-Frontier-Foundation-RFI-2025 (prob: 0.2405)
+  • GETTING-Plurality-AI-RFI-2025 (prob: 0.2382)
+  • Maintaining American Leadership in AI Biden 2019 EO (prob: 0.2431)
+  • NY Raise Act (prob: 0.2322)
+  • OpenAI-RFI-2025 (prob: 0.2314)
+  • R-Street-Institute-AI-RFI-2025 (prob: 0.2495)
+  • RStreet-RFI-2025 (prob: 0.2383)
+  • TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House (prob: 0.2455)
+  • TRUMP EO - Preventing Woke AI in the Federal Government – The White House (prob: 0.2496)
+  • TRUMP EO - Promoting The Export of the American AI Technology Stack – The White House (prob: 0.2356)
+  • hr1718_118th_congress (prob: 0.2284)
+  • hr2385_119th_congress (prob: 0.2321)
+  • hr5885_119th_congress (prob: 0.2169)
+  • hr6881_118th_congress (prob: 0.2373)
+  • s2164_119th_congress (prob: 0.2157)
+  • s2938_119th_congress (prob: 0.2487)
+  • s4236_118th_congress (prob: 0.2308)
+
+================================================================================
+INTERPRETATION
+================================================================================
+
+Probabilities sum to 1.0 for each document (via softmax).
+Higher probability = stronger semantic alignment with that attribute.
+
+Each document has:
+  • Probability scores for all 5 policy attributes
+  • Raw cosine similarity scores (0-1 range)
+  • Primary attribute classification
+

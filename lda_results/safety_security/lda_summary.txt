@@ -1,0 +1,125 @@
+================================================================================
+LDA TOPIC MODELING RESULTS: SAFETY_SECURITY
+================================================================================
+
+Number of Topics: 5
+Number of Documents: 14
+Vocabulary Size: 1892
+Coherence Score: 0.5197
+
+--------------------------------------------------------------------------------
+TOPICS
+--------------------------------------------------------------------------------
+
+Topic 0:
+  frontier             (weight: 0.0580)
+  developer            (weight: 0.0370)
+  large                (weight: 0.0170)
+  risk                 (weight: 0.0160)
+  employee             (weight: 0.0150)
+  safety               (weight: 0.0150)
+  incident             (weight: 0.0110)
+  catastrophic         (weight: 0.0100)
+  use                  (weight: 0.0100)
+  critical             (weight: 0.0090)
+
+Topic 1:
+  country              (weight: 0.0320)
+  advanced             (weight: 0.0290)
+  circuit              (weight: 0.0270)
+  transfer             (weight: 0.0250)
+  product              (weight: 0.0230)
+  export               (weight: 0.0200)
+  remote               (weight: 0.0120)
+  mechanism            (weight: 0.0120)
+  foreign              (weight: 0.0110)
+  chip                 (weight: 0.0100)
+
+Topic 2:
+  provider             (weight: 0.0210)
+  signatory            (weight: 0.0200)
+  right                (weight: 0.0190)
+  general              (weight: 0.0150)
+  copyright            (weight: 0.0150)
+  obligation           (weight: 0.0130)
+  directive            (weight: 0.0120)
+  measure              (weight: 0.0110)
+  code                 (weight: 0.0100)
+  comply               (weight: 0.0100)
+
+Topic 3:
+  risk                 (weight: 0.0280)
+  high                 (weight: 0.0190)
+  authority            (weight: 0.0180)
+  provider             (weight: 0.0180)
+  market               (weight: 0.0140)
+  use                  (weight: 0.0110)
+  refer                (weight: 0.0100)
+  relevant             (weight: 0.0100)
+  requirement          (weight: 0.0090)
+  body                 (weight: 0.0090)
+
+Topic 4:
+  risk                 (weight: 0.0370)
+  systemic             (weight: 0.0270)
+  signatory            (weight: 0.0160)
+  measure              (weight: 0.0160)
+  mitigation           (weight: 0.0100)
+  evaluation           (weight: 0.0090)
+  capability           (weight: 0.0090)
+  incident             (weight: 0.0060)
+  framework            (weight: 0.0060)
+  safety               (weight: 0.0060)
+
+--------------------------------------------------------------------------------
+DOCUMENT-TOPIC DISTRIBUTIONS
+--------------------------------------------------------------------------------
+
+R-Street-Institute-AI-RFI-2025:
+  Topic 4: 0.9999
+
+Code_of_Practice_for_GeneralPurpose_AI_Models_Copyright_Chapter_fshXtuvTnRbVP8mccv9oQAjdo_118115:
+  Topic 2: 0.9997
+
+Anthropic-AI-RFI-2025:
+  Topic 4: 0.9391
+  Topic 0: 0.0394
+  Topic 1: 0.0215
+
+hr3447_119th_congress:
+  Topic 1: 0.9996
+
+CAIP-RFI-2025:
+  Topic 4: 0.9149
+  Topic 0: 0.0850
+
+California-2025-SB53-Enrolled:
+  Topic 0: 0.9999
+
+Cali SB 53:
+  Topic 0: 0.9999
+
+EU AI Act:
+  Topic 3: 1.0000
+
+Code_of_Practice_for_GeneralPurpose_AI_Models_Transparency_Chapter_PRBovKWAFZP1cstpd8DEuwCWQQ_118120:
+  Topic 2: 0.9994
+
+s2938_119th_congress:
+  Topic 1: 0.7389
+  Topic 4: 0.2609
+
+NY Raise Act:
+  Topic 0: 0.9854
+  Topic 3: 0.0145
+
+hr5885_119th_congress:
+  Topic 1: 0.9997
+
+Code_of_Practice_for_GeneralPurpose_AI_Models_Safety_and_Security_Chapter_hchDfNmrzSPiuU5PNh77HCxHu0c_118119:
+  Topic 4: 0.9407
+  Topic 3: 0.0593
+
+hr2683_119th_congress:
+  Topic 1: 0.9990
+

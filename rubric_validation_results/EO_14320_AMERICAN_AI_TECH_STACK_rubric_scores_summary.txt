@@ -1,0 +1,52 @@
+================================================================================
+RUBRIC SCORING RESULTS
+================================================================================
+
+Bill: EO 14320 AMERICAN AI TECH STACK
+Top Index: industrial_policy
+Top Score: 0.5184
+
+--------------------------------------------------------------------------------
+INDEX SCORES (Sorted by Score)
+--------------------------------------------------------------------------------
+
+INDUSTRIAL_POLICY INDEX: 0.5184
+  Domestic Manufacturing & Supply Chains             | Similarity: 0.5536 | Weight: 0.20 | Weighted: 0.1107
+  R&D Investment & Incentives                        | Similarity: 0.4913 | Weight: 0.20 | Weighted: 0.0983
+  Workforce Development                              | Similarity: 0.4643 | Weight: 0.20 | Weighted: 0.0929
+  Infrastructure & Compute Capacity                  | Similarity: 0.5847 | Weight: 0.15 | Weighted: 0.0877
+  Global Competitiveness                             | Similarity: 0.5122 | Weight: 0.15 | Weighted: 0.0768
+  SME & Startup Support                              | Similarity: 0.5209 | Weight: 0.10 | Weighted: 0.0521
+
+NATIONAL_SECURITY INDEX: 0.4781
+  Defense & Military Applications                    | Similarity: 0.5170 | Weight: 0.20 | Weighted: 0.1034
+  Critical Infrastructure Protection                 | Similarity: 0.4340 | Weight: 0.20 | Weighted: 0.0868
+  Export Controls & Tech Sovereignty                 | Similarity: 0.5689 | Weight: 0.15 | Weighted: 0.0853
+  Cyber Defense & Resilience                         | Similarity: 0.4911 | Weight: 0.15 | Weighted: 0.0737
+  Foreign Influence & Espionage                      | Similarity: 0.4363 | Weight: 0.15 | Weighted: 0.0654
+  Interagency & International Coordination           | Similarity: 0.4228 | Weight: 0.15 | Weighted: 0.0634
+
+ANTITRUST INDEX: 0.4248
+  Market Concentration & Dominance                   | Similarity: 0.4345 | Weight: 0.25 | Weighted: 0.1086
+  Merger & Acquisition Scrutiny                      | Similarity: 0.4985 | Weight: 0.20 | Weighted: 0.0997
+  Competition Enforcement Resources                  | Similarity: 0.4513 | Weight: 0.20 | Weighted: 0.0903
+  Interoperability & Open Standards                  | Similarity: 0.3742 | Weight: 0.20 | Weighted: 0.0748
+  Data Access & Sharing Provisions                   | Similarity: 0.3422 | Weight: 0.15 | Weighted: 0.0513
+
+SAFETY_SECURITY INDEX: 0.3800
+  Testing & Evaluation Requirements                  | Similarity: 0.4010 | Weight: 0.20 | Weighted: 0.0802
+  Cybersecurity Provisions                           | Similarity: 0.4049 | Weight: 0.15 | Weighted: 0.0607
+  Third-Party Audits & Compliance                    | Similarity: 0.3655 | Weight: 0.15 | Weighted: 0.0548
+  Incident Reporting & Transparency                  | Similarity: 0.3619 | Weight: 0.15 | Weighted: 0.0543
+  Human Oversight & Accountability                   | Similarity: 0.3619 | Weight: 0.15 | Weighted: 0.0543
+  Public Safety Protections                          | Similarity: 0.3959 | Weight: 0.10 | Weighted: 0.0396
+  Risk Categorization / Tiered Obligations           | Similarity: 0.3605 | Weight: 0.10 | Weighted: 0.0361
+
+PUBLIC_INTEREST INDEX: 0.3675
+  Consumer Protection                                | Similarity: 0.3983 | Weight: 0.20 | Weighted: 0.0797
+  Bias & Fairness                                    | Similarity: 0.3767 | Weight: 0.20 | Weighted: 0.0753
+  Accessibility & Inclusion                          | Similarity: 0.4495 | Weight: 0.15 | Weighted: 0.0674
+  Transparency & Explainability                      | Similarity: 0.3931 | Weight: 0.15 | Weighted: 0.0590
+  Privacy & Data Rights                              | Similarity: 0.2322 | Weight: 0.20 | Weighted: 0.0464
+  Civil Liberties & Human Rights                     | Similarity: 0.3965 | Weight: 0.10 | Weighted: 0.0397
+

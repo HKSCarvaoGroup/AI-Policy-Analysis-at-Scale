@@ -1,0 +1,52 @@
+================================================================================
+RUBRIC SCORING RESULTS
+================================================================================
+
+Bill: COLORADO AI ACT
+Top Index: safety_security
+Top Score: 0.5445
+
+--------------------------------------------------------------------------------
+INDEX SCORES (Sorted by Score)
+--------------------------------------------------------------------------------
+
+SAFETY_SECURITY INDEX: 0.5445
+  Testing & Evaluation Requirements                  | Similarity: 0.5976 | Weight: 0.20 | Weighted: 0.1195
+  Incident Reporting & Transparency                  | Similarity: 0.5638 | Weight: 0.15 | Weighted: 0.0846
+  Human Oversight & Accountability                   | Similarity: 0.5625 | Weight: 0.15 | Weighted: 0.0844
+  Third-Party Audits & Compliance                    | Similarity: 0.4899 | Weight: 0.15 | Weighted: 0.0735
+  Cybersecurity Provisions                           | Similarity: 0.4694 | Weight: 0.15 | Weighted: 0.0704
+  Public Safety Protections                          | Similarity: 0.5795 | Weight: 0.10 | Weighted: 0.0580
+  Risk Categorization / Tiered Obligations           | Similarity: 0.5417 | Weight: 0.10 | Weighted: 0.0542
+
+PUBLIC_INTEREST INDEX: 0.4978
+  Bias & Fairness                                    | Similarity: 0.5669 | Weight: 0.20 | Weighted: 0.1134
+  Consumer Protection                                | Similarity: 0.5545 | Weight: 0.20 | Weighted: 0.1109
+  Transparency & Explainability                      | Similarity: 0.5357 | Weight: 0.15 | Weighted: 0.0804
+  Privacy & Data Rights                              | Similarity: 0.3800 | Weight: 0.20 | Weighted: 0.0760
+  Accessibility & Inclusion                          | Similarity: 0.4216 | Weight: 0.15 | Weighted: 0.0632
+  Civil Liberties & Human Rights                     | Similarity: 0.5396 | Weight: 0.10 | Weighted: 0.0540
+
+NATIONAL_SECURITY INDEX: 0.4579
+  Defense & Military Applications                    | Similarity: 0.5141 | Weight: 0.20 | Weighted: 0.1028
+  Critical Infrastructure Protection                 | Similarity: 0.4301 | Weight: 0.20 | Weighted: 0.0860
+  Foreign Influence & Espionage                      | Similarity: 0.4686 | Weight: 0.15 | Weighted: 0.0703
+  Cyber Defense & Resilience                         | Similarity: 0.4464 | Weight: 0.15 | Weighted: 0.0670
+  Interagency & International Coordination           | Similarity: 0.4454 | Weight: 0.15 | Weighted: 0.0668
+  Export Controls & Tech Sovereignty                 | Similarity: 0.4331 | Weight: 0.15 | Weighted: 0.0650
+
+ANTITRUST INDEX: 0.4200
+  Market Concentration & Dominance                   | Similarity: 0.4315 | Weight: 0.25 | Weighted: 0.1079
+  Competition Enforcement Resources                  | Similarity: 0.4349 | Weight: 0.20 | Weighted: 0.0870
+  Merger & Acquisition Scrutiny                      | Similarity: 0.4289 | Weight: 0.20 | Weighted: 0.0858
+  Interoperability & Open Standards                  | Similarity: 0.3897 | Weight: 0.20 | Weighted: 0.0779
+  Data Access & Sharing Provisions                   | Similarity: 0.4094 | Weight: 0.15 | Weighted: 0.0614
+
+INDUSTRIAL_POLICY INDEX: 0.3985
+  R&D Investment & Incentives                        | Similarity: 0.4495 | Weight: 0.20 | Weighted: 0.0899
+  Workforce Development                              | Similarity: 0.4109 | Weight: 0.20 | Weighted: 0.0822
+  Domestic Manufacturing & Supply Chains             | Similarity: 0.3443 | Weight: 0.20 | Weighted: 0.0689
+  Global Competitiveness                             | Similarity: 0.4186 | Weight: 0.15 | Weighted: 0.0628
+  Infrastructure & Compute Capacity                  | Similarity: 0.3827 | Weight: 0.15 | Weighted: 0.0574
+  SME & Startup Support                              | Similarity: 0.3741 | Weight: 0.10 | Weighted: 0.0374
+

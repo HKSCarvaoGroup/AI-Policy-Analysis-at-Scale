@@ -1,0 +1,1401 @@
+{
+  "policy_area": "industrial_policy",
+  "num_documents": 13,
+  "vocabulary_size": 1000,
+  "document_top_terms": [
+    {
+      "document": "OpenAI-RFI-2025",
+      "top_terms": [
+        {
+          "term": "tier",
+          "tfidf_score": 0.36310912467452144
+        },
+        {
+          "term": "country",
+          "tfidf_score": 0.2819256042994264
+        },
+        {
+          "term": "democratic",
+          "tfidf_score": 0.24563264316217628
+        },
+        {
+          "term": "american",
+          "tfidf_score": 0.2077084731132924
+        },
+        {
+          "term": "freedom",
+          "tfidf_score": 0.18770927463219975
+        },
+        {
+          "term": "prc",
+          "tfidf_score": 0.1799357841973021
+        },
+        {
+          "term": "copyright",
+          "tfidf_score": 0.1708748821997748
+        },
+        {
+          "term": "america",
+          "tfidf_score": 0.16370840955822044
+        },
+        {
+          "term": "company",
+          "tfidf_score": 0.13768459744855707
+        },
+        {
+          "term": "chip",
+          "tfidf_score": 0.12425256173377945
+        },
+        {
+          "term": "propose",
+          "tfidf_score": 0.11091911682811803
+        },
+        {
+          "term": "export",
+          "tfidf_score": 0.10910278413513862
+        },
+        {
+          "term": "control",
+          "tfidf_score": 0.10674158174320311
+        },
+        {
+          "term": "scale",
+          "tfidf_score": 0.10490255043699587
+        },
+        {
+          "term": "access",
+          "tfidf_score": 0.10435347785084603
+        },
+        {
+          "term": "create",
+          "tfidf_score": 0.1038542365566462
+        },
+        {
+          "term": "work",
+          "tfidf_score": 0.10113020508391862
+        },
+        {
+          "term": "build",
+          "tfidf_score": 0.10113020508391862
+        },
+        {
+          "term": "infrastructure",
+          "tfidf_score": 0.09913580395830372
+        },
+        {
+          "term": "use",
+          "tfidf_score": 0.0921859115054936
+        }
+      ]
+    },
+    {
+      "document": "hr2385_119th_congress",
+      "top_terms": [
+        {
+          "term": "nairr",
+          "tfidf_score": 0.7751469640517605
+        },
+        {
+          "term": "resource",
+          "tfidf_score": 0.24094976635123205
+        },
+        {
+          "term": "operating",
+          "tfidf_score": 0.2366238100789585
+        },
+        {
+          "term": "subcommittee",
+          "tfidf_score": 0.20398604317151595
+        },
+        {
+          "term": "steering",
+          "tfidf_score": 0.18812195682626404
+        },
+        {
+          "term": "entity",
+          "tfidf_score": 0.15546897618539915
+        },
+        {
+          "term": "research",
+          "tfidf_score": 0.15023759638485576
+        },
+        {
+          "term": "program",
+          "tfidf_score": 0.11560513613786091
+        },
+        {
+          "term": "office",
+          "tfidf_score": 0.11384462240834334
+        },
+        {
+          "term": "management",
+          "tfidf_score": 0.10349511128031212
+        },
+        {
+          "term": "advisory",
+          "tfidf_score": 0.09778145814180025
+        },
+        {
+          "term": "establish",
+          "tfidf_score": 0.09267298705816618
+        },
+        {
+          "term": "access",
+          "tfidf_score": 0.07574129609032267
+        },
+        {
+          "term": "science",
+          "tfidf_score": 0.07413838964653294
+        },
+        {
+          "term": "term",
+          "tfidf_score": 0.07409442130006486
+        },
+        {
+          "term": "committee",
+          "tfidf_score": 0.06525692403702586
+        },
+        {
+          "term": "computational",
+          "tfidf_score": 0.06518763876120018
+        },
+        {
+          "term": "describe",
+          "tfidf_score": 0.06020171730630269
+        },
+        {
+          "term": "funding",
+          "tfidf_score": 0.05339862544134278
+        },
+        {
+          "term": "oversee",
+          "tfidf_score": 0.048956650361163825
+        }
+      ]
+    },
+    {
+      "document": "RStreet-RFI-2025",
+      "top_terms": [
+        {
+          "term": "digital",
+          "tfidf_score": 0.2160034276168472
+        },
+        {
+          "term": "copyright",
+          "tfidf_score": 0.19791482100209318
+        },
+        {
+          "term": "administration",
+          "tfidf_score": 0.18594892017720666
+        },
+        {
+          "term": "regulatory",
+          "tfidf_score": 0.17107300656303012
+        },
+        {
+          "term": "america",
+          "tfidf_score": 0.16234535083156978
+        },
+        {
+          "term": "important",
+          "tfidf_score": 0.15811865920312124
+        },
+        {
+          "term": "speech",
+          "tfidf_score": 0.1522421700016101
+        },
+        {
+          "term": "opportunity",
+          "tfidf_score": 0.14019549021745562
+        },
+        {
+          "term": "innovation",
+          "tfidf_score": 0.13833041154098386
+        },
+        {
+          "term": "agenda",
+          "tfidf_score": 0.1350021422605295
+        },
+        {
+          "term": "open",
+          "tfidf_score": 0.13084912420295858
+        },
+        {
+          "term": "framework",
+          "tfidf_score": 0.13084912420295858
+        },
+        {
+          "term": "help",
+          "tfidf_score": 0.13084912420295858
+        },
+        {
+          "term": "nation",
+          "tfidf_score": 0.12175901312367733
+        },
+        {
+          "term": "approach",
+          "tfidf_score": 0.12175901312367733
+        },
+        {
+          "term": "source",
+          "tfidf_score": 0.11232680356504433
+        },
+        {
+          "term": "china",
+          "tfidf_score": 0.11070368788605103
+        },
+        {
+          "term": "flexible",
+          "tfidf_score": 0.10656951900112709
+        },
+        {
+          "term": "need",
+          "tfidf_score": 0.10411863245289439
+        },
+        {
+          "term": "issue",
+          "tfidf_score": 0.10411863245289439
+        }
+      ]
+    },
+    {
+      "document": "EO 14320 American AI Tech Stack",
+      "top_terms": [
+        {
+          "term": "export",
+          "tfidf_score": 0.3199898663244833
+        },
+        {
+          "term": "package",
+          "tfidf_score": 0.28664297479387985
+        },
+        {
+          "term": "american",
+          "tfidf_score": 0.2383797051941389
+        },
+        {
+          "term": "commerce",
+          "tfidf_score": 0.21571412390581682
+        },
+        {
+          "term": "edag",
+          "tfidf_score": 0.20502104769652232
+        },
+        {
+          "term": "proposal",
+          "tfidf_score": 0.20033052567427123
+        },
+        {
+          "term": "program",
+          "tfidf_score": 0.20033052567427123
+        },
+        {
+          "term": "stack",
+          "tfidf_score": 0.18180429671513473
+        },
+        {
+          "term": "law",
+          "tfidf_score": 0.16300060071633377
+        },
+        {
+          "term": "ment",
+          "tfidf_score": 0.15376578577239175
+        },
+        {
+          "term": "priority",
+          "tfidf_score": 0.1454499392384015
+        },
+        {
+          "term": "ostp",
+          "tfidf_score": 0.13664173137687435
+        },
+        {
+          "term": "financing",
+          "tfidf_score": 0.13635322253635104
+        },
+        {
+          "term": "business",
+          "tfidf_score": 0.1348213274411355
+        },
+        {
+          "term": "inclusion",
+          "tfidf_score": 0.12284698919737708
+        },
+        {
+          "term": "deployment",
+          "tfidf_score": 0.1163599513907212
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.10835441145188131
+        },
+        {
+          "term": "cabda",
+          "tfidf_score": 0.10251052384826116
+        },
+        {
+          "term": "exports",
+          "tfidf_score": 0.10251052384826116
+        },
+        {
+          "term": "mobilization",
+          "tfidf_score": 0.10251052384826116
+        }
+      ]
+    },
+    {
+      "document": "TRUMP EO - Promoting The Export of the American AI Technology Stack – The White House",
+      "top_terms": [
+        {
+          "term": "export",
+          "tfidf_score": 0.3205154175272518
+        },
+        {
+          "term": "package",
+          "tfidf_score": 0.2871137570780142
+        },
+        {
+          "term": "american",
+          "tfidf_score": 0.2387712199074622
+        },
+        {
+          "term": "commerce",
+          "tfidf_score": 0.21606841267931787
+        },
+        {
+          "term": "edag",
+          "tfidf_score": 0.20535777416679282
+        },
+        {
+          "term": "proposal",
+          "tfidf_score": 0.20065954843342515
+        },
+        {
+          "term": "program",
+          "tfidf_score": 0.20065954843342515
+        },
+        {
+          "term": "stack",
+          "tfidf_score": 0.1821028920047438
+        },
+        {
+          "term": "law",
+          "tfidf_score": 0.16326831282466536
+        },
+        {
+          "term": "deployment",
+          "tfidf_score": 0.14568882614875084
+        },
+        {
+          "term": "priority",
+          "tfidf_score": 0.14568882614875084
+        },
+        {
+          "term": "ostp",
+          "tfidf_score": 0.13686615169086225
+        },
+        {
+          "term": "financing",
+          "tfidf_score": 0.13657716900355785
+        },
+        {
+          "term": "business",
+          "tfidf_score": 0.13504275792457365
+        },
+        {
+          "term": "inclusion",
+          "tfidf_score": 0.12304875303343465
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.10853237268521009
+        },
+        {
+          "term": "investment",
+          "tfidf_score": 0.10803420633965893
+        },
+        {
+          "term": "cabda",
+          "tfidf_score": 0.10267888708339641
+        },
+        {
+          "term": "mobilization",
+          "tfidf_score": 0.10267888708339641
+        },
+        {
+          "term": "exports",
+          "tfidf_score": 0.10267888708339641
+        }
+      ]
+    },
+    {
+      "document": "National-Strategy-for-CET",
+      "top_terms": [
+        {
+          "term": "ally",
+          "tfidf_score": 0.31312863721532386
+        },
+        {
+          "term": "advantage",
+          "tfidf_score": 0.2716617631444541
+        },
+        {
+          "term": "partner",
+          "tfidf_score": 0.2583893980083621
+        },
+        {
+          "term": "area",
+          "tfidf_score": 0.22662541777058742
+        },
+        {
+          "term": "protect",
+          "tfidf_score": 0.19876107539104776
+        },
+        {
+          "term": "priority",
+          "tfidf_score": 0.16082277311360235
+        },
+        {
+          "term": "democratic",
+          "tfidf_score": 0.15112669742757157
+        },
+        {
+          "term": "worldwide",
+          "tfidf_score": 0.15092320174691898
+        },
+        {
+          "term": "promote",
+          "tfidf_score": 0.14907080654328583
+        },
+        {
+          "term": "private",
+          "tfidf_score": 0.13913275277373346
+        },
+        {
+          "term": "lead",
+          "tfidf_score": 0.12921053567099713
+        },
+        {
+          "term": "innovation",
+          "tfidf_score": 0.1287345655225115
+        },
+        {
+          "term": "american",
+          "tfidf_score": 0.12779366441377388
+        },
+        {
+          "term": "military",
+          "tfidf_score": 0.12590300987254857
+        },
+        {
+          "term": "development",
+          "tfidf_score": 0.11980656038791301
+        },
+        {
+          "term": "world",
+          "tfidf_score": 0.11793670028330841
+        },
+        {
+          "term": "sector",
+          "tfidf_score": 0.11793670028330841
+        },
+        {
+          "term": "leadership",
+          "tfidf_score": 0.11156995678617664
+        },
+        {
+          "term": "strategy",
+          "tfidf_score": 0.10931859146507628
+        },
+        {
+          "term": "advanced",
+          "tfidf_score": 0.10437621240510794
+        }
+      ]
+    },
+    {
+      "document": "CIS-AI-RFI-2025",
+      "top_terms": [
+        {
+          "term": "chip",
+          "tfidf_score": 0.47693857353401503
+        },
+        {
+          "term": "lab",
+          "tfidf_score": 0.273396871342831
+        },
+        {
+          "term": "autonomous",
+          "tfidf_score": 0.20504765350712326
+        },
+        {
+          "term": "power",
+          "tfidf_score": 0.1925785858503832
+        },
+        {
+          "term": "grid",
+          "tfidf_score": 0.18662813746983198
+        },
+        {
+          "term": "design",
+          "tfidf_score": 0.17803494592359195
+        },
+        {
+          "term": "doe",
+          "tfidf_score": 0.17110343942658662
+        },
+        {
+          "term": "key",
+          "tfidf_score": 0.16184995083962903
+        },
+        {
+          "term": "drive",
+          "tfidf_score": 0.1400571533457332
+        },
+        {
+          "term": "help",
+          "tfidf_score": 0.1400571533457332
+        },
+        {
+          "term": "self",
+          "tfidf_score": 0.12643962176888768
+        },
+        {
+          "term": "experimentation",
+          "tfidf_score": 0.12643962176888768
+        },
+        {
+          "term": "accelerate",
+          "tfidf_score": 0.12255000917751656
+        },
+        {
+          "term": "scientific",
+          "tfidf_score": 0.12255000917751656
+        },
+        {
+          "term": "scale",
+          "tfidf_score": 0.12255000917751656
+        },
+        {
+          "term": "bottleneck",
+          "tfidf_score": 0.11406895961772441
+        },
+        {
+          "term": "semiconductor",
+          "tfidf_score": 0.11391536305951293
+        },
+        {
+          "term": "world",
+          "tfidf_score": 0.11329496558774034
+        },
+        {
+          "term": "load",
+          "tfidf_score": 0.10115169741511014
+        },
+        {
+          "term": "trump",
+          "tfidf_score": 0.09113229044761034
+        }
+      ]
+    },
+    {
+      "document": "s4236_118th_congress",
+      "top_terms": [
+        {
+          "term": "challenges",
+          "tfidf_score": 0.46493335191223023
+        },
+        {
+          "term": "award",
+          "tfidf_score": 0.38651617425457685
+        },
+        {
+          "term": "competition",
+          "tfidf_score": 0.32110793869936244
+        },
+        {
+          "term": "challenge",
+          "tfidf_score": 0.309867200923578
+        },
+        {
+          "term": "program",
+          "tfidf_score": 0.21295148071047124
+        },
+        {
+          "term": "science",
+          "tfidf_score": 0.17161955784205518
+        },
+        {
+          "term": "committee",
+          "tfidf_score": 0.154933600461789
+        },
+        {
+          "term": "participant",
+          "tfidf_score": 0.14529167247257194
+        },
+        {
+          "term": "stevenson",
+          "tfidf_score": 0.14529167247257194
+        },
+        {
+          "term": "wydler",
+          "tfidf_score": 0.1288387247515256
+        },
+        {
+          "term": "website",
+          "tfidf_score": 0.11623333797805756
+        },
+        {
+          "term": "research",
+          "tfidf_score": 0.10700865268836669
+        },
+        {
+          "term": "development",
+          "tfidf_score": 0.09828762515226315
+        },
+        {
+          "term": "foundation",
+          "tfidf_score": 0.09683350028861812
+        },
+        {
+          "term": "later",
+          "tfidf_score": 0.0928614616264606
+        },
+        {
+          "term": "solve",
+          "tfidf_score": 0.0928614616264606
+        },
+        {
+          "term": "carry",
+          "tfidf_score": 0.0928614616264606
+        },
+        {
+          "term": "establish",
+          "tfidf_score": 0.09241053114572201
+        },
+        {
+          "term": "innovation",
+          "tfidf_score": 0.09241053114572201
+        },
+        {
+          "term": "requirement",
+          "tfidf_score": 0.0917217023043143
+        }
+      ]
+    },
+    {
+      "document": "Maintaining American Leadership in AI Biden 2019 EO",
+      "top_terms": [
+        {
+          "term": "omb",
+          "tfidf_score": 0.2864817404337659
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.24391660182542085
+        },
+        {
+          "term": "american",
+          "tfidf_score": 0.23415993775240404
+        },
+        {
+          "term": "committee",
+          "tfidf_score": 0.18455651046449661
+        },
+        {
+          "term": "privacy",
+          "tfidf_score": 0.16917680125912188
+        },
+        {
+          "term": "program",
+          "tfidf_score": 0.15783740729489257
+        },
+        {
+          "term": "protect",
+          "tfidf_score": 0.15781806198053824
+        },
+        {
+          "term": "plan",
+          "tfidf_score": 0.15716272305756546
+        },
+        {
+          "term": "select",
+          "tfidf_score": 0.15583453891402457
+        },
+        {
+          "term": "priority",
+          "tfidf_score": 0.144065829469435
+        },
+        {
+          "term": "development",
+          "tfidf_score": 0.1365932970222357
+        },
+        {
+          "term": "access",
+          "tfidf_score": 0.12401510573170133
+        },
+        {
+          "term": "economic",
+          "tfidf_score": 0.12401510573170133
+        },
+        {
+          "term": "liberty",
+          "tfidf_score": 0.12277788875732823
+        },
+        {
+          "term": "consistent",
+          "tfidf_score": 0.12139850921579866
+        },
+        {
+          "term": "president",
+          "tfidf_score": 0.11745956266689805
+        },
+        {
+          "term": "law",
+          "tfidf_score": 0.11532105562119119
+        },
+        {
+          "term": "advantage",
+          "tfidf_score": 0.11061633669733949
+        },
+        {
+          "term": "implement",
+          "tfidf_score": 0.1092586582942188
+        },
+        {
+          "term": "promote",
+          "tfidf_score": 0.1092586582942188
+        }
+      ]
+    },
+    {
+      "document": "Biden 2025 - Executive Order on Advancing United States Leadership in Artificial Intelligence Infrastructure _ The White House",
+      "top_terms": [
+        {
+          "term": "site",
+          "tfidf_score": 0.43319892859110926
+        },
+        {
+          "term": "infrastructure",
+          "tfidf_score": 0.3058701332572246
+        },
+        {
+          "term": "energy",
+          "tfidf_score": 0.24564165440680302
+        },
+        {
+          "term": "transmission",
+          "tfidf_score": 0.23452032673793854
+        },
+        {
+          "term": "clean",
+          "tfidf_score": 0.20187911235313832
+        },
+        {
+          "term": "center",
+          "tfidf_score": 0.19381261162122124
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.17847303016511584
+        },
+        {
+          "term": "operation",
+          "tfidf_score": 0.14020095884437603
+        },
+        {
+          "term": "power",
+          "tfidf_score": 0.12229299015169204
+        },
+        {
+          "term": "frontier",
+          "tfidf_score": 0.1164695144301829
+        },
+        {
+          "term": "generation",
+          "tfidf_score": 0.1164695144301829
+        },
+        {
+          "term": "interior",
+          "tfidf_score": 0.11367645311706165
+        },
+        {
+          "term": "construction",
+          "tfidf_score": 0.1098872380131596
+        },
+        {
+          "term": "consistent",
+          "tfidf_score": 0.1023006630826161
+        },
+        {
+          "term": "development",
+          "tfidf_score": 0.10026574728377294
+        },
+        {
+          "term": "electricity",
+          "tfidf_score": 0.09851959270145344
+        },
+        {
+          "term": "interconnection",
+          "tfidf_score": 0.09473037759755139
+        },
+        {
+          "term": "describe",
+          "tfidf_score": 0.09421446398253809
+        },
+        {
+          "term": "resource",
+          "tfidf_score": 0.09265430824116253
+        },
+        {
+          "term": "geothermal",
+          "tfidf_score": 0.09252792649518839
+        }
+      ]
+    },
+    {
+      "document": "TRUMP EO - Accelerating Federal Permitting of Data Center Infrastructure – The White House",
+      "top_terms": [
+        {
+          "term": "project",
+          "tfidf_score": 0.5499492203284472
+        },
+        {
+          "term": "projects",
+          "tfidf_score": 0.2730631985738417
+        },
+        {
+          "term": "environmental",
+          "tfidf_score": 0.20355975368523274
+        },
+        {
+          "term": "center",
+          "tfidf_score": 0.19065628312764035
+        },
+        {
+          "term": "site",
+          "tfidf_score": 0.17376749000153563
+        },
+        {
+          "term": "component",
+          "tfidf_score": 0.15655525091372907
+        },
+        {
+          "term": "interior",
+          "tfidf_score": 0.15655525091372907
+        },
+        {
+          "term": "relevant",
+          "tfidf_score": 0.13254319653305308
+        },
+        {
+          "term": "protection",
+          "tfidf_score": 0.13060137257386895
+        },
+        {
+          "term": "seq",
+          "tfidf_score": 0.12411963571538259
+        },
+        {
+          "term": "et",
+          "tfidf_score": 0.12411963571538259
+        },
+        {
+          "term": "infrastructure",
+          "tfidf_score": 0.12309091196832278
+        },
+        {
+          "term": "financial",
+          "tfidf_score": 0.12213585221113965
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.11835944756474044
+        },
+        {
+          "term": "executive",
+          "tfidf_score": 0.11781617469604717
+        },
+        {
+          "term": "energy",
+          "tfidf_score": 0.11446165224639658
+        },
+        {
+          "term": "sites",
+          "tfidf_score": 0.11197595750534325
+        },
+        {
+          "term": "permitting",
+          "tfidf_score": 0.11182517922409221
+        },
+        {
+          "term": "equipment",
+          "tfidf_score": 0.11182517922409221
+        },
+        {
+          "term": "commerce",
+          "tfidf_score": 0.10308915285904129
+        }
+      ]
+    },
+    {
+      "document": "TRUMP EO - Restoring Common Sense to Federal Procurement – The White House",
+      "top_terms": [
+        {
+          "term": "acquisition",
+          "tfidf_score": 0.42469888851983256
+        },
+        {
+          "term": "procurement",
+          "tfidf_score": 0.35429190300267716
+        },
+        {
+          "term": "administrator",
+          "tfidf_score": 0.2898751933658268
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.24519014822315793
+        },
+        {
+          "term": "reform",
+          "tfidf_score": 0.21426899517120493
+        },
+        {
+          "term": "council",
+          "tfidf_score": 0.20338726601586815
+        },
+        {
+          "term": "objective",
+          "tfidf_score": 0.161041774092126
+        },
+        {
+          "term": "statute",
+          "tfidf_score": 0.1544359594617573
+        },
+        {
+          "term": "executive",
+          "tfidf_score": 0.1525404495119011
+        },
+        {
+          "term": "supplemental",
+          "tfidf_score": 0.14497892956088035
+        },
+        {
+          "term": "effective",
+          "tfidf_score": 0.14056291296068393
+        },
+        {
+          "term": "final",
+          "tfidf_score": 0.12856139710272296
+        },
+        {
+          "term": "law",
+          "tfidf_score": 0.10977573313357586
+        },
+        {
+          "term": "promulgate",
+          "tfidf_score": 0.10542218472051294
+        },
+        {
+          "term": "alignment",
+          "tfidf_score": 0.09665261970725357
+        },
+        {
+          "term": "prudent",
+          "tfidf_score": 0.09665261970725357
+        },
+        {
+          "term": "rule",
+          "tfidf_score": 0.09662506445527559
+        },
+        {
+          "term": "accordance",
+          "tfidf_score": 0.09662506445527559
+        },
+        {
+          "term": "regulatory",
+          "tfidf_score": 0.09444137726976397
+        },
+        {
+          "term": "year",
+          "tfidf_score": 0.09444137726976397
+        }
+      ]
+    },
+    {
+      "document": "Americas-AI-Action-Plan (1)",
+      "top_terms": [
+        {
+          "term": "actions",
+          "tfidf_score": 0.24888020445629078
+        },
+        {
+          "term": "lead",
+          "tfidf_score": 0.24723936620802273
+        },
+        {
+          "term": "recommend",
+          "tfidf_score": 0.19883606508888577
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.17187128190849227
+        },
+        {
+          "term": "america",
+          "tfidf_score": 0.14375645542006263
+        },
+        {
+          "term": "infrastructure",
+          "tfidf_score": 0.1378055483782422
+        },
+        {
+          "term": "american",
+          "tfidf_score": 0.12627277854501473
+        },
+        {
+          "term": "doe",
+          "tfidf_score": 0.12444010222814539
+        },
+        {
+          "term": "development",
+          "tfidf_score": 0.1192576241814028
+        },
+        {
+          "term": "research",
+          "tfidf_score": 0.11783735933086345
+        },
+        {
+          "term": "program",
+          "tfidf_score": 0.1134869221938465
+        },
+        {
+          "term": "build",
+          "tfidf_score": 0.11347301268897962
+        },
+        {
+          "term": "use",
+          "tfidf_score": 0.11306887279154915
+        },
+        {
+          "term": "adoption",
+          "tfidf_score": 0.11204683665265783
+        },
+        {
+          "term": "grid",
+          "tfidf_score": 0.10858472317435197
+        },
+        {
+          "term": "power",
+          "tfidf_score": 0.10695379862299155
+        },
+        {
+          "term": "nist",
+          "tfidf_score": 0.10604590138073908
+        },
+        {
+          "term": "manufacturing",
+          "tfidf_score": 0.10255223855355465
+        },
+        {
+          "term": "skill",
+          "tfidf_score": 0.0995520817825163
+        },
+        {
+          "term": "expand",
+          "tfidf_score": 0.09941803254444288
+        }
+      ]
+    }
+  ],
+  "most_similar_documents": {
+    "OpenAI-RFI-2025": [
+      {
+        "document": "Americas-AI-Action-Plan (1)",
+        "similarity": 0.480213980595422
+      },
+      {
+        "document": "RStreet-RFI-2025",
+        "similarity": 0.4344465948960739
+      },
+      {
+        "document": "National-Strategy-for-CET",
+        "similarity": 0.39343862838122606
+      },
+      {
+        "document": "CIS-AI-RFI-2025",
+        "similarity": 0.3149794138863073
+      },
+      {
+        "document": "Maintaining American Leadership in AI Biden 2019 EO",
+        "similarity": 0.28389879926035044
+      }
+    ],
+    "hr2385_119th_congress": [
+      {
+        "document": "Maintaining American Leadership in AI Biden 2019 EO",
+        "similarity": 0.19089001892799443
+      },
+      {
+        "document": "Americas-AI-Action-Plan (1)",
+        "similarity": 0.17427292490489885
+      },
+      {
+        "document": "s4236_118th_congress",
+        "similarity": 0.1442128772996991
+      },
+      {
+        "document": "Biden 2025 - Executive Order on Advancing United States Leadership in Artificial Intelligence Infrastructure _ The White House",
+        "similarity": 0.13336765633832576
+      },
+      {
+        "document": "TRUMP EO - Promoting The Export of the American AI Technology Stack – The White House",
+        "similarity": 0.12229833619627399
+      }
+    ],
+    "RStreet-RFI-2025": [
+      {
+        "document": "Americas-AI-Action-Plan (1)",
+        "similarity": 0.4537539158592275
+      },
+      {
+        "document": "OpenAI-RFI-2025",
+        "similarity": 0.4344465948960739
+      },
+      {
+        "document": "Maintaining American Leadership in AI Biden 2019 EO",
+        "similarity": 0.3135295024339392
+      },
+      {
+        "document": "National-Strategy-for-CET",
+        "similarity": 0.2886700711010131
+      },
+      {
+        "document": "Biden 2025 - Executive Order on Advancing United States Leadership in Artificial Intelligence Infrastructure _ The White House",
+        "similarity": 0.25491059339994965
+      }
+    ],
+    "EO 14320 American AI Tech Stack": [
+      {
+        "document": "TRUMP EO - Promoting The Export of the American AI Technology Stack – The White House",
+        "similarity": 0.9841032935093128
+      },
+      {
+        "document": "Maintaining American Leadership in AI Biden 2019 EO",
+        "similarity": 0.3626570361500947
+      },
+      {
+        "document": "Americas-AI-Action-Plan (1)",
+        "similarity": 0.32524164058328037
+      },
+      {
+        "document": "OpenAI-RFI-2025",
+        "similarity": 0.27889111603941374
+      },
+      {
+        "document": "Biden 2025 - Executive Order on Advancing United States Leadership in Artificial Intelligence Infrastructure _ The White House",
+        "similarity": 0.23114058639400883
+      }
+    ],
+    "TRUMP EO - Promoting The Export of the American AI Technology Stack – The White House": [
+      {
+        "document": "EO 14320 American AI Tech Stack",
+        "similarity": 0.9841032935093128
+      },
+      {
+        "document": "Maintaining American Leadership in AI Biden 2019 EO",
+        "similarity": 0.3644058691387691
+      },
+      {
+        "document": "Americas-AI-Action-Plan (1)",
+        "similarity": 0.3279421841865816
+      },
+      {
+        "document": "OpenAI-RFI-2025",
+        "similarity": 0.28126721032808233
+      },
+      {
+        "document": "Biden 2025 - Executive Order on Advancing United States Leadership in Artificial Intelligence Infrastructure _ The White House",
+        "similarity": 0.23631467103706846
+      }
+    ],
+    "National-Strategy-for-CET": [
+      {
+        "document": "Americas-AI-Action-Plan (1)",
+        "similarity": 0.4356033129515869
+      },
+      {
+        "document": "OpenAI-RFI-2025",
+        "similarity": 0.39343862838122606
+      },
+      {
+        "document": "Maintaining American Leadership in AI Biden 2019 EO",
+        "similarity": 0.39143491779143086
+      },
+      {
+        "document": "RStreet-RFI-2025",
+        "similarity": 0.2886700711010131
+      },
+      {
+        "document": "TRUMP EO - Promoting The Export of the American AI Technology Stack – The White House",
+        "similarity": 0.2134711787506162
+      }
+    ],
+    "CIS-AI-RFI-2025": [
+      {
+        "document": "Americas-AI-Action-Plan (1)",
+        "similarity": 0.37001006688907917
+      },
+      {
+        "document": "OpenAI-RFI-2025",
+        "similarity": 0.3149794138863073
+      },
+      {
+        "document": "RStreet-RFI-2025",
+        "similarity": 0.24663092932423014
+      },
+      {
+        "document": "Biden 2025 - Executive Order on Advancing United States Leadership in Artificial Intelligence Infrastructure _ The White House",
+        "similarity": 0.21530256206272833
+      },
+      {
+        "document": "National-Strategy-for-CET",
+        "similarity": 0.17362437497984543
+      }
+    ],
+    "s4236_118th_congress": [
+      {
+        "document": "Maintaining American Leadership in AI Biden 2019 EO",
+        "similarity": 0.2051697246467154
+      },
+      {
+        "document": "Americas-AI-Action-Plan (1)",
+        "similarity": 0.1767969508548713
+      },
+      {
+        "document": "hr2385_119th_congress",
+        "similarity": 0.1442128772996991
+      },
+      {
+        "document": "RStreet-RFI-2025",
+        "similarity": 0.1235022693707254
+      },
+      {
+        "document": "TRUMP EO - Promoting The Export of the American AI Technology Stack – The White House",
+        "similarity": 0.1174338159213172
+      }
+    ],
+    "Maintaining American Leadership in AI Biden 2019 EO": [
+      {
+        "document": "Americas-AI-Action-Plan (1)",
+        "similarity": 0.46773958981328206
+      },
+      {
+        "document": "National-Strategy-for-CET",
+        "similarity": 0.39143491779143086
+      },
+      {
+        "document": "TRUMP EO - Promoting The Export of the American AI Technology Stack – The White House",
+        "similarity": 0.3644058691387691
+      },
+      {
+        "document": "EO 14320 American AI Tech Stack",
+        "similarity": 0.3626570361500947
+      },
+      {
+        "document": "RStreet-RFI-2025",
+        "similarity": 0.3135295024339392
+      }
+    ],
+    "Biden 2025 - Executive Order on Advancing United States Leadership in Artificial Intelligence Infrastructure _ The White House": [
+      {
+        "document": "TRUMP EO - Accelerating Federal Permitting of Data Center Infrastructure – The White House",
+        "similarity": 0.5125382357874796
+      },
+      {
+        "document": "Americas-AI-Action-Plan (1)",
+        "similarity": 0.4000701266701966
+      },
+      {
+        "document": "Maintaining American Leadership in AI Biden 2019 EO",
+        "similarity": 0.28591269760420207
+      },
+      {
+        "document": "OpenAI-RFI-2025",
+        "similarity": 0.26991640836018305
+      },
+      {
+        "document": "RStreet-RFI-2025",
+        "similarity": 0.25491059339994965
+      }
+    ],
+    "TRUMP EO - Accelerating Federal Permitting of Data Center Infrastructure – The White House": [
+      {
+        "document": "Biden 2025 - Executive Order on Advancing United States Leadership in Artificial Intelligence Infrastructure _ The White House",
+        "similarity": 0.5125382357874796
+      },
+      {
+        "document": "Americas-AI-Action-Plan (1)",
+        "similarity": 0.2568123510202112
+      },
+      {
+        "document": "TRUMP EO - Promoting The Export of the American AI Technology Stack – The White House",
+        "similarity": 0.2208196881640277
+      },
+      {
+        "document": "EO 14320 American AI Tech Stack",
+        "similarity": 0.22011512442810724
+      },
+      {
+        "document": "Maintaining American Leadership in AI Biden 2019 EO",
+        "similarity": 0.19419290259176117
+      }
+    ],
+    "TRUMP EO - Restoring Common Sense to Federal Procurement – The White House": [
+      {
+        "document": "Maintaining American Leadership in AI Biden 2019 EO",
+        "similarity": 0.25869045265225205
+      },
+      {
+        "document": "TRUMP EO - Promoting The Export of the American AI Technology Stack – The White House",
+        "similarity": 0.18253172369969167
+      },
+      {
+        "document": "EO 14320 American AI Tech Stack",
+        "similarity": 0.18113217391018163
+      },
+      {
+        "document": "Americas-AI-Action-Plan (1)",
+        "similarity": 0.17768920753340284
+      },
+      {
+        "document": "RStreet-RFI-2025",
+        "similarity": 0.1733955976888711
+      }
+    ],
+    "Americas-AI-Action-Plan (1)": [
+      {
+        "document": "OpenAI-RFI-2025",
+        "similarity": 0.480213980595422
+      },
+      {
+        "document": "Maintaining American Leadership in AI Biden 2019 EO",
+        "similarity": 0.46773958981328206
+      },
+      {
+        "document": "RStreet-RFI-2025",
+        "similarity": 0.4537539158592275
+      },
+      {
+        "document": "National-Strategy-for-CET",
+        "similarity": 0.4356033129515869
+      },
+      {
+        "document": "Biden 2025 - Executive Order on Advancing United States Leadership in Artificial Intelligence Infrastructure _ The White House",
+        "similarity": 0.4000701266701966
+      }
+    ]
+  },
+  "average_similarity": 0.2788554159781993
+}

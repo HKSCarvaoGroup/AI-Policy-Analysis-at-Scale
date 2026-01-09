@@ -1,0 +1,229 @@
+{
+  "policy_area": "antitrust",
+  "model": "text-embedding-3-large",
+  "embedding_dimension": 3072,
+  "num_documents": 10,
+  "average_similarity": 0.673555247573214,
+  "document_similarities": {
+    "SHERMAN ACT": [
+      {
+        "document": "CLAYTON ACT",
+        "similarity": 0.7098300188671565
+      },
+      {
+        "document": "H.R. 3826",
+        "similarity": 0.5979287529228484
+      },
+      {
+        "document": "H.R. 3825",
+        "similarity": 0.5516696254287696
+      },
+      {
+        "document": "S. 2992",
+        "similarity": 0.5358079317751235
+      },
+      {
+        "document": "S. 2710",
+        "similarity": 0.5149018581666707
+      }
+    ],
+    "CELEX_32022R1925_EN_TXT": [
+      {
+        "document": "090166E5F4F41BD6",
+        "similarity": 0.7572333561664631
+      },
+      {
+        "document": "UK DMCCA",
+        "similarity": 0.7079876086344807
+      },
+      {
+        "document": "S. 2992",
+        "similarity": 0.686714052599538
+      },
+      {
+        "document": "H.R. 3826",
+        "similarity": 0.6063800368506127
+      },
+      {
+        "document": "S. 2710",
+        "similarity": 0.5795410942819227
+      }
+    ],
+    "CLAYTON ACT": [
+      {
+        "document": "H.R. 3826",
+        "similarity": 0.7244517602530457
+      },
+      {
+        "document": "SHERMAN ACT",
+        "similarity": 0.7098300188671565
+      },
+      {
+        "document": "S. 2992",
+        "similarity": 0.7063311524968189
+      },
+      {
+        "document": "UK DMCCA",
+        "similarity": 0.6361187601693971
+      },
+      {
+        "document": "S. 2710",
+        "similarity": 0.632182208772462
+      }
+    ],
+    "COMPETITION AND ANTITRUST CONCERNS RELATED TO GENERATIVE AI _ CONGRESS.GOV _ LIBRARY OF CONGRESS": [
+      {
+        "document": "S. 2710",
+        "similarity": 0.6147546460377231
+      },
+      {
+        "document": "S. 2992",
+        "similarity": 0.5954387924964271
+      },
+      {
+        "document": "H.R. 3826",
+        "similarity": 0.5733407270201714
+      },
+      {
+        "document": "H.R. 3825",
+        "similarity": 0.5621595092177876
+      },
+      {
+        "document": "CLAYTON ACT",
+        "similarity": 0.5030273976239955
+      }
+    ],
+    "090166E5F4F41BD6": [
+      {
+        "document": "CELEX_32022R1925_EN_TXT",
+        "similarity": 0.7572333561664631
+      },
+      {
+        "document": "UK DMCCA",
+        "similarity": 0.6436432284175689
+      },
+      {
+        "document": "S. 2992",
+        "similarity": 0.5560194500267986
+      },
+      {
+        "document": "H.R. 3826",
+        "similarity": 0.5045327517255823
+      },
+      {
+        "document": "CLAYTON ACT",
+        "similarity": 0.5014397296305684
+      }
+    ],
+    "H.R. 3825": [
+      {
+        "document": "H.R. 3826",
+        "similarity": 0.8829553612622812
+      },
+      {
+        "document": "S. 2992",
+        "similarity": 0.8250361038350349
+      },
+      {
+        "document": "S. 2710",
+        "similarity": 0.7685631634059815
+      },
+      {
+        "document": "CLAYTON ACT",
+        "similarity": 0.6262064950303153
+      },
+      {
+        "document": "CELEX_32022R1925_EN_TXT",
+        "similarity": 0.5680283792230184
+      }
+    ],
+    "S. 2710": [
+      {
+        "document": "S. 2992",
+        "similarity": 0.7966000374207322
+      },
+      {
+        "document": "H.R. 3826",
+        "similarity": 0.7864716750991367
+      },
+      {
+        "document": "H.R. 3825",
+        "similarity": 0.7685631634059815
+      },
+      {
+        "document": "CLAYTON ACT",
+        "similarity": 0.632182208772462
+      },
+      {
+        "document": "COMPETITION AND ANTITRUST CONCERNS RELATED TO GENERATIVE AI _ CONGRESS.GOV _ LIBRARY OF CONGRESS",
+        "similarity": 0.6147546460377231
+      }
+    ],
+    "H.R. 3826": [
+      {
+        "document": "H.R. 3825",
+        "similarity": 0.8829553612622812
+      },
+      {
+        "document": "S. 2992",
+        "similarity": 0.8763689829157908
+      },
+      {
+        "document": "S. 2710",
+        "similarity": 0.7864716750991367
+      },
+      {
+        "document": "CLAYTON ACT",
+        "similarity": 0.7244517602530457
+      },
+      {
+        "document": "CELEX_32022R1925_EN_TXT",
+        "similarity": 0.6063800368506127
+      }
+    ],
+    "UK DMCCA": [
+      {
+        "document": "CELEX_32022R1925_EN_TXT",
+        "similarity": 0.7079876086344807
+      },
+      {
+        "document": "090166E5F4F41BD6",
+        "similarity": 0.6436432284175689
+      },
+      {
+        "document": "CLAYTON ACT",
+        "similarity": 0.6361187601693971
+      },
+      {
+        "document": "S. 2992",
+        "similarity": 0.6188670416370049
+      },
+      {
+        "document": "H.R. 3826",
+        "similarity": 0.565608536045247
+      }
+    ],
+    "S. 2992": [
+      {
+        "document": "H.R. 3826",
+        "similarity": 0.8763689829157908
+      },
+      {
+        "document": "H.R. 3825",
+        "similarity": 0.8250361038350349
+      },
+      {
+        "document": "S. 2710",
+        "similarity": 0.7966000374207322
+      },
+      {
+        "document": "CLAYTON ACT",
+        "similarity": 0.7063311524968189
+      },
+      {
+        "document": "CELEX_32022R1925_EN_TXT",
+        "similarity": 0.686714052599538
+      }
+    ]
+  }
+}

@@ -1,0 +1,1294 @@
+{
+  "policy_area": "public_interest",
+  "num_documents": 12,
+  "vocabulary_size": 1000,
+  "document_top_terms": [
+    {
+      "document": "TRUMP EO - Preventing Woke AI in the Federal Government – The White House",
+      "top_terms": [
+        {
+          "term": "agency",
+          "tfidf_score": 0.28198467457303805
+        },
+        {
+          "term": "ideological",
+          "tfidf_score": 0.26320430570603537
+        },
+        {
+          "term": "prompt",
+          "tfidf_score": 0.24829942361949342
+        },
+        {
+          "term": "comply",
+          "tfidf_score": 0.19559686663329975
+        },
+        {
+          "term": "term",
+          "tfidf_score": 0.19277469832535796
+        },
+        {
+          "term": "race",
+          "tfidf_score": 0.17851656725561876
+        },
+        {
+          "term": "principle",
+          "tfidf_score": 0.16299738886108314
+        },
+        {
+          "term": "vendor",
+          "tfidf_score": 0.1574974875333404
+        },
+        {
+          "term": "procure",
+          "tfidf_score": 0.14897965417169606
+        },
+        {
+          "term": "administrator",
+          "tfidf_score": 0.13160215285301768
+        },
+        {
+          "term": "reliable",
+          "tfidf_score": 0.13160215285301768
+        },
+        {
+          "term": "judgment",
+          "tfidf_score": 0.13160215285301768
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.13048045307009293
+        },
+        {
+          "term": "accuracy",
+          "tfidf_score": 0.1303979110888665
+        },
+        {
+          "term": "contract",
+          "tfidf_score": 0.11964325204625718
+        },
+        {
+          "term": "output",
+          "tfidf_score": 0.11964325204625718
+        },
+        {
+          "term": "omb",
+          "tfidf_score": 0.11812311565000529
+        },
+        {
+          "term": "sex",
+          "tfidf_score": 0.11812311565000529
+        },
+        {
+          "term": "guidance",
+          "tfidf_score": 0.11749361440543254
+        },
+        {
+          "term": "law",
+          "tfidf_score": 0.1087337108917441
+        }
+      ]
+    },
+    {
+      "document": "CAIDP-AI-RFI-2025",
+      "top_terms": [
+        {
+          "term": "ostp",
+          "tfidf_score": 0.3501050308909827
+        },
+        {
+          "term": "safety",
+          "tfidf_score": 0.23652364877520926
+        },
+        {
+          "term": "american",
+          "tfidf_score": 0.22018684855493645
+        },
+        {
+          "term": "plan",
+          "tfidf_score": 0.1953145756715732
+        },
+        {
+          "term": "executive",
+          "tfidf_score": 0.16556655414264648
+        },
+        {
+          "term": "human",
+          "tfidf_score": 0.16276214639297767
+        },
+        {
+          "term": "action",
+          "tfidf_score": 0.16196895945439096
+        },
+        {
+          "term": "advanced",
+          "tfidf_score": 0.1441217827441796
+        },
+        {
+          "term": "risk",
+          "tfidf_score": 0.13986658117055342
+        },
+        {
+          "term": "bias",
+          "tfidf_score": 0.12987611108694247
+        },
+        {
+          "term": "policy",
+          "tfidf_score": 0.1262257964974035
+        },
+        {
+          "term": "government",
+          "tfidf_score": 0.11934554907165651
+        },
+        {
+          "term": "safe",
+          "tfidf_score": 0.11427140239670389
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.11044757193522806
+        },
+        {
+          "term": "public",
+          "tfidf_score": 0.11044757193522806
+        },
+        {
+          "term": "fairness",
+          "tfidf_score": 0.0999874770971159
+        },
+        {
+          "term": "national",
+          "tfidf_score": 0.09220870018620622
+        },
+        {
+          "term": "development",
+          "tfidf_score": 0.09220870018620622
+        },
+        {
+          "term": "americans",
+          "tfidf_score": 0.0906651729343856
+        },
+        {
+          "term": "trump",
+          "tfidf_score": 0.09007611421511226
+        }
+      ]
+    },
+    {
+      "document": "s2164_119th_congress",
+      "top_terms": [
+        {
+          "term": "process",
+          "tfidf_score": 0.3804897090486521
+        },
+        {
+          "term": "critical",
+          "tfidf_score": 0.37153515504654383
+        },
+        {
+          "term": "entity",
+          "tfidf_score": 0.3426349586027768
+        },
+        {
+          "term": "consumer",
+          "tfidf_score": 0.259571938335437
+        },
+        {
+          "term": "information",
+          "tfidf_score": 0.23201338594120802
+        },
+        {
+          "term": "automate",
+          "tfidf_score": 0.2232318669684758
+        },
+        {
+          "term": "impact",
+          "tfidf_score": 0.19834038024876544
+        },
+        {
+          "term": "summary",
+          "tfidf_score": 0.15368854989334252
+        },
+        {
+          "term": "term",
+          "tfidf_score": 0.10525441620730747
+        },
+        {
+          "term": "describe",
+          "tfidf_score": 0.10479196680799956
+        },
+        {
+          "term": "corporation",
+          "tfidf_score": 0.10234299467047131
+        },
+        {
+          "term": "partnership",
+          "tfidf_score": 0.09344589780075731
+        },
+        {
+          "term": "deploy",
+          "tfidf_score": 0.09050215315236323
+        },
+        {
+          "term": "require",
+          "tfidf_score": 0.090041899160528
+        },
+        {
+          "term": "perform",
+          "tfidf_score": 0.08528582889205943
+        },
+        {
+          "term": "stakeholder",
+          "tfidf_score": 0.08528582889205943
+        },
+        {
+          "term": "civil",
+          "tfidf_score": 0.08500302010661376
+        },
+        {
+          "term": "repository",
+          "tfidf_score": 0.08151435266837696
+        },
+        {
+          "term": "iii",
+          "tfidf_score": 0.08097561071527237
+        },
+        {
+          "term": "material",
+          "tfidf_score": 0.07960010696592214
+        }
+      ]
+    },
+    {
+      "document": "Electronic-Frontier-Foundation-RFI-2025",
+      "top_terms": [
+        {
+          "term": "tool",
+          "tfidf_score": 0.26978063483231035
+        },
+        {
+          "term": "artist",
+          "tfidf_score": 0.23475850671485018
+        },
+        {
+          "term": "licensing",
+          "tfidf_score": 0.23475850671485018
+        },
+        {
+          "term": "harm",
+          "tfidf_score": 0.21272631501397257
+        },
+        {
+          "term": "work",
+          "tfidf_score": 0.1817976723821581
+        },
+        {
+          "term": "creator",
+          "tfidf_score": 0.17775039756365474
+        },
+        {
+          "term": "comment",
+          "tfidf_score": 0.17775039756365474
+        },
+        {
+          "term": "copyright",
+          "tfidf_score": 0.17775039756365474
+        },
+        {
+          "term": "company",
+          "tfidf_score": 0.1761238705829016
+        },
+        {
+          "term": "generative",
+          "tfidf_score": 0.1687812325211538
+        },
+        {
+          "term": "government",
+          "tfidf_score": 0.14282504197004664
+        },
+        {
+          "term": "music",
+          "tfidf_score": 0.13414771812277154
+        },
+        {
+          "term": "innovator",
+          "tfidf_score": 0.13414771812277154
+        },
+        {
+          "term": "transparency",
+          "tfidf_score": 0.13018700121804372
+        },
+        {
+          "term": "question",
+          "tfidf_score": 0.12055802322939556
+        },
+        {
+          "term": "development",
+          "tfidf_score": 0.12015825144352961
+        },
+        {
+          "term": "risk",
+          "tfidf_score": 0.11158885818689464
+        },
+        {
+          "term": "action",
+          "tfidf_score": 0.11108614375448074
+        },
+        {
+          "term": "plan",
+          "tfidf_score": 0.10099870687897675
+        },
+        {
+          "term": "eligibility",
+          "tfidf_score": 0.10061078859207866
+        }
+      ]
+    },
+    {
+      "document": "GETTING-Plurality-AI-RFI-2025",
+      "top_terms": [
+        {
+          "term": "american",
+          "tfidf_score": 0.2353178776535355
+        },
+        {
+          "term": "government",
+          "tfidf_score": 0.21019202054653377
+        },
+        {
+          "term": "security",
+          "tfidf_score": 0.20342543545364952
+        },
+        {
+          "term": "development",
+          "tfidf_score": 0.19145923336814075
+        },
+        {
+          "term": "national",
+          "tfidf_score": 0.19145923336814075
+        },
+        {
+          "term": "public",
+          "tfidf_score": 0.1740449760035851
+        },
+        {
+          "term": "risk",
+          "tfidf_score": 0.16854415995539965
+        },
+        {
+          "term": "threat",
+          "tfidf_score": 0.16808419832395394
+        },
+        {
+          "term": "democratic",
+          "tfidf_score": 0.1636522992991181
+        },
+        {
+          "term": "global",
+          "tfidf_score": 0.14829345722389933
+        },
+        {
+          "term": "sector",
+          "tfidf_score": 0.1381247537476136
+        },
+        {
+          "term": "private",
+          "tfidf_score": 0.13162822294059676
+        },
+        {
+          "term": "research",
+          "tfidf_score": 0.12673281794514818
+        },
+        {
+          "term": "drive",
+          "tfidf_score": 0.12277755888676764
+        },
+        {
+          "term": "adversarial",
+          "tfidf_score": 0.11765893882676776
+        },
+        {
+          "term": "actor",
+          "tfidf_score": 0.11765893882676776
+        },
+        {
+          "term": "safety",
+          "tfidf_score": 0.1074303640259217
+        },
+        {
+          "term": "invest",
+          "tfidf_score": 0.10325952141803099
+        },
+        {
+          "term": "scale",
+          "tfidf_score": 0.10325952141803099
+        },
+        {
+          "term": "continue",
+          "tfidf_score": 0.09856996951289304
+        }
+      ]
+    },
+    {
+      "document": "2020-federal-data-strategy-framework",
+      "top_terms": [
+        {
+          "term": "federal",
+          "tfidf_score": 0.355366655806186
+        },
+        {
+          "term": "mission",
+          "tfidf_score": 0.23894775478310454
+        },
+        {
+          "term": "agency",
+          "tfidf_score": 0.2102835378218777
+        },
+        {
+          "term": "need",
+          "tfidf_score": 0.19783827584735672
+        },
+        {
+          "term": "public",
+          "tfidf_score": 0.1946055496081495
+        },
+        {
+          "term": "leverage",
+          "tfidf_score": 0.19321413116812125
+        },
+        {
+          "term": "asset",
+          "tfidf_score": 0.19321413116812125
+        },
+        {
+          "term": "stakeholder",
+          "tfidf_score": 0.152803881831372
+        },
+        {
+          "term": "access",
+          "tfidf_score": 0.13965054765695767
+        },
+        {
+          "term": "resource",
+          "tfidf_score": 0.1395200127878731
+        },
+        {
+          "term": "value",
+          "tfidf_score": 0.1389126198467018
+        },
+        {
+          "term": "practice",
+          "tfidf_score": 0.13845198400822456
+        },
+        {
+          "term": "strategy",
+          "tfidf_score": 0.12502135786203164
+        },
+        {
+          "term": "meet",
+          "tfidf_score": 0.12255662849040672
+        },
+        {
+          "term": "promote",
+          "tfidf_score": 0.11867312914990676
+        },
+        {
+          "term": "support",
+          "tfidf_score": 0.11867312914990676
+        },
+        {
+          "term": "privacy",
+          "tfidf_score": 0.11786309919030474
+        },
+        {
+          "term": "quality",
+          "tfidf_score": 0.11415273773553253
+        },
+        {
+          "term": "inform",
+          "tfidf_score": 0.11113009587736146
+        },
+        {
+          "term": "identify",
+          "tfidf_score": 0.10878370172074787
+        }
+      ]
+    },
+    {
+      "document": "Colorado AI Act",
+      "top_terms": [
+        {
+          "term": "risk",
+          "tfidf_score": 0.5503639158365522
+        },
+        {
+          "term": "high",
+          "tfidf_score": 0.4198078527842206
+        },
+        {
+          "term": "developer",
+          "tfidf_score": 0.2667685125087908
+        },
+        {
+          "term": "attorney",
+          "tfidf_score": 0.21735797702360118
+        },
+        {
+          "term": "consumer",
+          "tfidf_score": 0.18306366359317575
+        },
+        {
+          "term": "discrimination",
+          "tfidf_score": 0.16908285652900798
+        },
+        {
+          "term": "reasonably",
+          "tfidf_score": 0.14490531801573414
+        },
+        {
+          "term": "statement",
+          "tfidf_score": 0.13656692258112182
+        },
+        {
+          "term": "general",
+          "tfidf_score": 0.1259423558352662
+        },
+        {
+          "term": "consequential",
+          "tfidf_score": 0.12316952031337403
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.11852793961252742
+        },
+        {
+          "term": "credit",
+          "tfidf_score": 0.11592425441258732
+        },
+        {
+          "term": "substantial",
+          "tfidf_score": 0.11592425441258732
+        },
+        {
+          "term": "information",
+          "tfidf_score": 0.10090906849994238
+        },
+        {
+          "term": "bank",
+          "tfidf_score": 0.09842366723165057
+        },
+        {
+          "term": "impact",
+          "tfidf_score": 0.09655580614037074
+        },
+        {
+          "term": "complete",
+          "tfidf_score": 0.08694319080944049
+        },
+        {
+          "term": "management",
+          "tfidf_score": 0.08187231805833009
+        },
+        {
+          "term": "requirement",
+          "tfidf_score": 0.0797634920290019
+        },
+        {
+          "term": "disclose",
+          "tfidf_score": 0.07803824147492676
+        }
+      ]
+    },
+    {
+      "document": "TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House",
+      "top_terms": [
+        {
+          "term": "education",
+          "tfidf_score": 0.38385715273223997
+        },
+        {
+          "term": "task",
+          "tfidf_score": 0.2781895631638273
+        },
+        {
+          "term": "student",
+          "tfidf_score": 0.22116571957911604
+        },
+        {
+          "term": "program",
+          "tfidf_score": 0.2091809191773383
+        },
+        {
+          "term": "educator",
+          "tfidf_score": 0.2048479418866888
+        },
+        {
+          "term": "labor",
+          "tfidf_score": 0.20105974507192367
+        },
+        {
+          "term": "grant",
+          "tfidf_score": 0.14727682755732033
+        },
+        {
+          "term": "skill",
+          "tfidf_score": 0.14727682755732033
+        },
+        {
+          "term": "utilize",
+          "tfidf_score": 0.1407418215503466
+        },
+        {
+          "term": "resource",
+          "tfidf_score": 0.1344734480425746
+        },
+        {
+          "term": "workforce",
+          "tfidf_score": 0.13091273560650696
+        },
+        {
+          "term": "challenge",
+          "tfidf_score": 0.13091273560650696
+        },
+        {
+          "term": "agency",
+          "tfidf_score": 0.1292435546563576
+        },
+        {
+          "term": "industry",
+          "tfidf_score": 0.12622209394434375
+        },
+        {
+          "term": "opportunity",
+          "tfidf_score": 0.12622209394434375
+        },
+        {
+          "term": "funding",
+          "tfidf_score": 0.1206358470431542
+        },
+        {
+          "term": "law",
+          "tfidf_score": 0.11960761763726917
+        },
+        {
+          "term": "training",
+          "tfidf_score": 0.11847325843499447
+        },
+        {
+          "term": "nsf",
+          "tfidf_score": 0.11380441215927155
+        },
+        {
+          "term": "discretionary",
+          "tfidf_score": 0.11380441215927155
+        }
+      ]
+    },
+    {
+      "document": "Biden 14110 EO",
+      "top_terms": [
+        {
+          "term": "agency",
+          "tfidf_score": 0.25941980297038564
+        },
+        {
+          "term": "security",
+          "tfidf_score": 0.2209025352269425
+        },
+        {
+          "term": "risk",
+          "tfidf_score": 0.21777755554784525
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.15664689317711628
+        },
+        {
+          "term": "president",
+          "tfidf_score": 0.15112425344192829
+        },
+        {
+          "term": "program",
+          "tfidf_score": 0.1505921755352491
+        },
+        {
+          "term": "relate",
+          "tfidf_score": 0.14129801802804431
+        },
+        {
+          "term": "national",
+          "tfidf_score": 0.1373177921680994
+        },
+        {
+          "term": "develop",
+          "tfidf_score": 0.12770127161177955
+        },
+        {
+          "term": "development",
+          "tfidf_score": 0.12537711458826467
+        },
+        {
+          "term": "law",
+          "tfidf_score": 0.12089053712581797
+        },
+        {
+          "term": "council",
+          "tfidf_score": 0.12053332962712325
+        },
+        {
+          "term": "assistant",
+          "tfidf_score": 0.11275698578021207
+        },
+        {
+          "term": "critical",
+          "tfidf_score": 0.11241110268948434
+        },
+        {
+          "term": "government",
+          "tfidf_score": 0.10855154876065781
+        },
+        {
+          "term": "commerce",
+          "tfidf_score": 0.10647390583408584
+        },
+        {
+          "term": "talent",
+          "tfidf_score": 0.10303926371040564
+        },
+        {
+          "term": "guidance",
+          "tfidf_score": 0.10303197848469217
+        },
+        {
+          "term": "potential",
+          "tfidf_score": 0.09835971485329881
+        },
+        {
+          "term": "infrastructure",
+          "tfidf_score": 0.09783997203655469
+        }
+      ]
+    },
+    {
+      "document": "City+of+NY+-+Local+Law+144+of+2021",
+      "top_terms": [
+        {
+          "term": "employment",
+          "tfidf_score": 0.45700324973904977
+        },
+        {
+          "term": "employer",
+          "tfidf_score": 0.39299436057721093
+        },
+        {
+          "term": "audit",
+          "tfidf_score": 0.3175163140757253
+        },
+        {
+          "term": "candidate",
+          "tfidf_score": 0.31690622475093666
+        },
+        {
+          "term": "bias",
+          "tfidf_score": 0.28727156274373444
+        },
+        {
+          "term": "agency",
+          "tfidf_score": 0.18456355751478185
+        },
+        {
+          "term": "category",
+          "tfidf_score": 0.18203033094414944
+        },
+        {
+          "term": "selection",
+          "tfidf_score": 0.16454746285144786
+        },
+        {
+          "term": "city",
+          "tfidf_score": 0.15845311237546833
+        },
+        {
+          "term": "conduct",
+          "tfidf_score": 0.128050486204565
+        },
+        {
+          "term": "code",
+          "tfidf_score": 0.10734858548502905
+        },
+        {
+          "term": "historical",
+          "tfidf_score": 0.10601766527516396
+        },
+        {
+          "term": "employee",
+          "tfidf_score": 0.10515779802615091
+        },
+        {
+          "term": "tool",
+          "tfidf_score": 0.09083987596430669
+        },
+        {
+          "term": "law",
+          "tfidf_score": 0.08139838046575729
+        },
+        {
+          "term": "rule",
+          "tfidf_score": 0.08111197065705443
+        },
+        {
+          "term": "clarify",
+          "tfidf_score": 0.08075226587202963
+        },
+        {
+          "term": "propose",
+          "tfidf_score": 0.07806052367629532
+        },
+        {
+          "term": "independent",
+          "tfidf_score": 0.07401233236190692
+        },
+        {
+          "term": "job",
+          "tfidf_score": 0.07248140728560282
+        }
+      ]
+    },
+    {
+      "document": "ELVIS-Act-TEXT-HB2091",
+      "top_terms": [
+        {
+          "term": "individual",
+          "tfidf_score": 0.6116449562507644
+        },
+        {
+          "term": "code",
+          "tfidf_score": 0.46537394381812464
+        },
+        {
+          "term": "case",
+          "tfidf_score": 0.1656736464366977
+        },
+        {
+          "term": "sound",
+          "tfidf_score": 0.15791515781252766
+        },
+        {
+          "term": "exclusive",
+          "tfidf_score": 0.14937473586300204
+        },
+        {
+          "term": "subdivision",
+          "tfidf_score": 0.14937473586300204
+        },
+        {
+          "term": "recording",
+          "tfidf_score": 0.14937473586300204
+        },
+        {
+          "term": "consent",
+          "tfidf_score": 0.14937473586300204
+        },
+        {
+          "term": "distribute",
+          "tfidf_score": 0.13195115085155484
+        },
+        {
+          "term": "administrator",
+          "tfidf_score": 0.13195115085155484
+        },
+        {
+          "term": "medium",
+          "tfidf_score": 0.13195115085155484
+        },
+        {
+          "term": "personal",
+          "tfidf_score": 0.1199605360313395
+        },
+        {
+          "term": "purpose",
+          "tfidf_score": 0.1090220636781694
+        },
+        {
+          "term": "knowledge",
+          "tfidf_score": 0.10739398703495183
+        },
+        {
+          "term": "commercial",
+          "tfidf_score": 0.10739398703495183
+        },
+        {
+          "term": "service",
+          "tfidf_score": 0.09424415818377029
+        },
+        {
+          "term": "action",
+          "tfidf_score": 0.09424415818377029
+        },
+        {
+          "term": "legal",
+          "tfidf_score": 0.08997040202350462
+        },
+        {
+          "term": "identifiable",
+          "tfidf_score": 0.08796743390103655
+        },
+        {
+          "term": "rights",
+          "tfidf_score": 0.07895757890626383
+        }
+      ]
+    },
+    {
+      "document": "hr6881_118th_congress",
+      "top_terms": [
+        {
+          "term": "foundation",
+          "tfidf_score": 0.5913544557083239
+        },
+        {
+          "term": "information",
+          "tfidf_score": 0.30665003493084897
+        },
+        {
+          "term": "entity",
+          "tfidf_score": 0.2290678235420379
+        },
+        {
+          "term": "standard",
+          "tfidf_score": 0.2073331099446795
+        },
+        {
+          "term": "trade",
+          "tfidf_score": 0.15809896857282607
+        },
+        {
+          "term": "respect",
+          "tfidf_score": 0.15809896857282607
+        },
+        {
+          "term": "copyright",
+          "tfidf_score": 0.15412219656874157
+        },
+        {
+          "term": "inference",
+          "tfidf_score": 0.14954860570645903
+        },
+        {
+          "term": "training",
+          "tfidf_score": 0.1415307853526995
+        },
+        {
+          "term": "promulgate",
+          "tfidf_score": 0.13833659750122282
+        },
+        {
+          "term": "specify",
+          "tfidf_score": 0.1351126892348597
+        },
+        {
+          "term": "national",
+          "tfidf_score": 0.1275743544502142
+        },
+        {
+          "term": "establish",
+          "tfidf_score": 0.1275743544502142
+        },
+        {
+          "term": "term",
+          "tfidf_score": 0.1243998659668077
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.09823406728121542
+        },
+        {
+          "term": "public",
+          "tfidf_score": 0.09823406728121542
+        },
+        {
+          "term": "institute",
+          "tfidf_score": 0.09817192437515909
+        },
+        {
+          "term": "standards",
+          "tfidf_score": 0.09007512615657313
+        },
+        {
+          "term": "transparency",
+          "tfidf_score": 0.0829332439778718
+        },
+        {
+          "term": "require",
+          "tfidf_score": 0.07640427455205644
+        }
+      ]
+    }
+  ],
+  "most_similar_documents": {
+    "TRUMP EO - Preventing Woke AI in the Federal Government – The White House": [
+      {
+        "document": "Biden 14110 EO",
+        "similarity": 0.3781530362860663
+      },
+      {
+        "document": "CAIDP-AI-RFI-2025",
+        "similarity": 0.26106347353055487
+      },
+      {
+        "document": "2020-federal-data-strategy-framework",
+        "similarity": 0.21327058304015742
+      },
+      {
+        "document": "s2164_119th_congress",
+        "similarity": 0.18526363913943925
+      },
+      {
+        "document": "TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House",
+        "similarity": 0.18130474205861905
+      }
+    ],
+    "CAIDP-AI-RFI-2025": [
+      {
+        "document": "Biden 14110 EO",
+        "similarity": 0.5522024398251849
+      },
+      {
+        "document": "GETTING-Plurality-AI-RFI-2025",
+        "similarity": 0.5344961572367958
+      },
+      {
+        "document": "2020-federal-data-strategy-framework",
+        "similarity": 0.35028011940389414
+      },
+      {
+        "document": "Electronic-Frontier-Foundation-RFI-2025",
+        "similarity": 0.3259014151500925
+      },
+      {
+        "document": "TRUMP EO - Preventing Woke AI in the Federal Government – The White House",
+        "similarity": 0.26106347353055487
+      }
+    ],
+    "s2164_119th_congress": [
+      {
+        "document": "hr6881_118th_congress",
+        "similarity": 0.3570027231212605
+      },
+      {
+        "document": "Biden 14110 EO",
+        "similarity": 0.35600829406651346
+      },
+      {
+        "document": "Colorado AI Act",
+        "similarity": 0.25619899490592285
+      },
+      {
+        "document": "CAIDP-AI-RFI-2025",
+        "similarity": 0.22139097872371774
+      },
+      {
+        "document": "2020-federal-data-strategy-framework",
+        "similarity": 0.21446850406150747
+      }
+    ],
+    "Electronic-Frontier-Foundation-RFI-2025": [
+      {
+        "document": "Biden 14110 EO",
+        "similarity": 0.34645031968940954
+      },
+      {
+        "document": "CAIDP-AI-RFI-2025",
+        "similarity": 0.3259014151500925
+      },
+      {
+        "document": "GETTING-Plurality-AI-RFI-2025",
+        "similarity": 0.3166579292821368
+      },
+      {
+        "document": "2020-federal-data-strategy-framework",
+        "similarity": 0.23455429055991373
+      },
+      {
+        "document": "hr6881_118th_congress",
+        "similarity": 0.19544137363706288
+      }
+    ],
+    "GETTING-Plurality-AI-RFI-2025": [
+      {
+        "document": "CAIDP-AI-RFI-2025",
+        "similarity": 0.5344961572367958
+      },
+      {
+        "document": "Biden 14110 EO",
+        "similarity": 0.5301019802607723
+      },
+      {
+        "document": "2020-federal-data-strategy-framework",
+        "similarity": 0.32211440938272795
+      },
+      {
+        "document": "Electronic-Frontier-Foundation-RFI-2025",
+        "similarity": 0.3166579292821368
+      },
+      {
+        "document": "TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House",
+        "similarity": 0.2629089600761196
+      }
+    ],
+    "2020-federal-data-strategy-framework": [
+      {
+        "document": "Biden 14110 EO",
+        "similarity": 0.47708385707836093
+      },
+      {
+        "document": "CAIDP-AI-RFI-2025",
+        "similarity": 0.35028011940389414
+      },
+      {
+        "document": "GETTING-Plurality-AI-RFI-2025",
+        "similarity": 0.32211440938272795
+      },
+      {
+        "document": "Electronic-Frontier-Foundation-RFI-2025",
+        "similarity": 0.23455429055991373
+      },
+      {
+        "document": "TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House",
+        "similarity": 0.23333298813072056
+      }
+    ],
+    "Colorado AI Act": [
+      {
+        "document": "Biden 14110 EO",
+        "similarity": 0.3560725585549448
+      },
+      {
+        "document": "s2164_119th_congress",
+        "similarity": 0.25619899490592285
+      },
+      {
+        "document": "CAIDP-AI-RFI-2025",
+        "similarity": 0.2445132671083929
+      },
+      {
+        "document": "GETTING-Plurality-AI-RFI-2025",
+        "similarity": 0.20651044283398567
+      },
+      {
+        "document": "hr6881_118th_congress",
+        "similarity": 0.19774787919280706
+      }
+    ],
+    "TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House": [
+      {
+        "document": "Biden 14110 EO",
+        "similarity": 0.4102281180384341
+      },
+      {
+        "document": "GETTING-Plurality-AI-RFI-2025",
+        "similarity": 0.2629089600761196
+      },
+      {
+        "document": "2020-federal-data-strategy-framework",
+        "similarity": 0.23333298813072056
+      },
+      {
+        "document": "CAIDP-AI-RFI-2025",
+        "similarity": 0.22597402178568562
+      },
+      {
+        "document": "TRUMP EO - Preventing Woke AI in the Federal Government – The White House",
+        "similarity": 0.18130474205861905
+      }
+    ],
+    "Biden 14110 EO": [
+      {
+        "document": "CAIDP-AI-RFI-2025",
+        "similarity": 0.5522024398251849
+      },
+      {
+        "document": "GETTING-Plurality-AI-RFI-2025",
+        "similarity": 0.5301019802607723
+      },
+      {
+        "document": "2020-federal-data-strategy-framework",
+        "similarity": 0.47708385707836093
+      },
+      {
+        "document": "TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House",
+        "similarity": 0.4102281180384341
+      },
+      {
+        "document": "TRUMP EO - Preventing Woke AI in the Federal Government – The White House",
+        "similarity": 0.3781530362860663
+      }
+    ],
+    "City+of+NY+-+Local+Law+144+of+2021": [
+      {
+        "document": "Biden 14110 EO",
+        "similarity": 0.17136245446505685
+      },
+      {
+        "document": "s2164_119th_congress",
+        "similarity": 0.16510912556410345
+      },
+      {
+        "document": "TRUMP EO - Preventing Woke AI in the Federal Government – The White House",
+        "similarity": 0.16129446659393826
+      },
+      {
+        "document": "Electronic-Frontier-Foundation-RFI-2025",
+        "similarity": 0.14385264637333672
+      },
+      {
+        "document": "CAIDP-AI-RFI-2025",
+        "similarity": 0.13801285735910918
+      }
+    ],
+    "ELVIS-Act-TEXT-HB2091": [
+      {
+        "document": "Biden 14110 EO",
+        "similarity": 0.11399788212114462
+      },
+      {
+        "document": "City+of+NY+-+Local+Law+144+of+2021",
+        "similarity": 0.1137687660627471
+      },
+      {
+        "document": "s2164_119th_congress",
+        "similarity": 0.09283684413689308
+      },
+      {
+        "document": "Electronic-Frontier-Foundation-RFI-2025",
+        "similarity": 0.09236786401351803
+      },
+      {
+        "document": "CAIDP-AI-RFI-2025",
+        "similarity": 0.07692871339640837
+      }
+    ],
+    "hr6881_118th_congress": [
+      {
+        "document": "s2164_119th_congress",
+        "similarity": 0.3570027231212605
+      },
+      {
+        "document": "Biden 14110 EO",
+        "similarity": 0.30937120980048705
+      },
+      {
+        "document": "Colorado AI Act",
+        "similarity": 0.19774787919280706
+      },
+      {
+        "document": "Electronic-Frontier-Foundation-RFI-2025",
+        "similarity": 0.19544137363706288
+      },
+      {
+        "document": "CAIDP-AI-RFI-2025",
+        "similarity": 0.18468131479467909
+      }
+    ]
+  },
+  "average_similarity": 0.264539692475233
+}

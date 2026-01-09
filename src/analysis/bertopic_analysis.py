@@ -209,11 +209,19 @@ class BERTopicAnalyzer:
             
             # Generic legal/administrative terms
             'section', 'subsection', 'paragraph', 'subparagraph',
-            'act', 'chapter', 'title', 'part', 'division',
+            'sec', 'secs', 'para', 'paras',  # Section/paragraph abbreviations
+            'act', 'chapter', 'title', 'part', 'division', 'art',  # Structural terms
             'shall', 'may', 'must', 'will', 'would', 'should',
             'pursuant', 'accordance', 'respect', 'regard',
             'provision', 'provisions', 'requirement', 'requirements',
             'verdate', 'enacted', 'amended',  # Legal document versioning terms
+            'amend', 'insert', 'delete', 'strike', 'redesignate',  # Legislative action terms
+            
+            # Administrative/organizational terms (not distinctive)
+            'eu', 'secretary', 'director', 'department', 'grand',
+            
+            # Generic terms (not distinctive)
+            'force', 'element'
             
             # Generic verbs/nouns that don't add meaning
             'use', 'uses', 'using', 'used',
@@ -363,14 +371,58 @@ class BERTopicAnalyzer:
                 "representation": row.get('Representation', row['Name'])
             })
         
-        # Prepare document-topic assignments
+        # Calculate full topic distributions for all documents
+        print("  Calculating full topic probability distributions...")
+        topic_distributions, _ = topic_model.approximate_distribution(doc_texts, min_similarity=0.0)
+        
+        # Get list of valid topic IDs (excluding outliers)
+        valid_topics = [int(t) for t in topic_info['Topic'].values if t != -1]
+        
+        # Prepare document-topic assignments with full distributions
         doc_topics = []
         for i, doc_name in enumerate(doc_names):
+            # Get primary topic assignment
+            primary_topic = int(topics[i])
+            primary_prob = float(probs[i]) if probs is not None else None
+            primary_name = topic_info[topic_info['Topic'] == primary_topic]['Name'].values[0] if primary_topic != -1 else "Outlier"
+            
+            # Get full distribution across all topics for this document
+            full_dist = topic_distributions[i]
+            
+            # Identify secondary topics (probability > 0.15 threshold)
+            secondary_topics = []
+            topic_dist_dict = {}
+            
+            for topic_id in valid_topics:
+                prob = float(full_dist[topic_id])
+                topic_name = topic_info[topic_info['Topic'] == topic_id]['Name'].values[0]
+                
+                # Add to distribution dict if probability > 1%
+                if prob > 0.01:
+                    topic_dist_dict[int(topic_id)] = {
+                        "probability": prob,
+                        "topic_name": topic_name
+                    }
+                
+                # Add as secondary topic if not primary and above threshold
+                if topic_id != primary_topic and prob > 0.15:
+                    secondary_topics.append({
+                        "topic": int(topic_id),
+                        "probability": prob,
+                        "topic_name": topic_name
+                    })
+            
+            # Sort secondary topics by probability
+            secondary_topics = sorted(secondary_topics, key=lambda x: x['probability'], reverse=True)
+            
             doc_topics.append({
                 "document": doc_name,
-                "topic": int(topics[i]),
-                "probability": float(probs[i]) if probs is not None else None,
-                "topic_name": topic_info[topic_info['Topic'] == topics[i]]['Name'].values[0] if topics[i] != -1 else "Outlier"
+                "primary_topic": primary_topic,
+                "primary_probability": primary_prob,
+                "primary_topic_name": primary_name,
+                "secondary_topics": secondary_topics,
+                "topic_distribution": topic_dist_dict,
+                "has_mixed_topics": len(secondary_topics) > 0
             })
         
         # Create results dictionary
@@ -420,9 +472,20 @@ class BERTopicAnalyzer:
             f.write("DOCUMENT-TOPIC ASSIGNMENTS\n")
             f.write("-" * 80 + "\n\n")
             
+            # Count documents with multiple topics
+            multi_topic_docs = [d for d in doc_topics if d['has_mixed_topics']]
+            f.write(f"Documents with mixed topics: {len(multi_topic_docs)}/{len(doc_topics)}\n")
+            f.write(f"(Secondary topic threshold: >0.15 probability)\n\n")
+            
             for doc_topic in doc_topics:
-                prob_str = f" (prob: {doc_topic['probability']:.4f})" if doc_topic['probability'] is not None else ""
-                f.write(f"{doc_topic['document']:60s} | Topic {doc_topic['topic']:2d}: {doc_topic['topic_name']}{prob_str}\n")
+                # Primary topic
+                prob_str = f" (prob: {doc_topic['primary_probability']:.4f})" if doc_topic['primary_probability'] is not None else ""
+                f.write(f"{doc_topic['document']:60s} | Topic {doc_topic['primary_topic']:2d}: {doc_topic['primary_topic_name']}{prob_str}\n")
+                
+                # Secondary topics if present
+                if doc_topic['has_mixed_topics']:
+                    for sec_topic in doc_topic['secondary_topics']:
+                        f.write(f"{'':60s} |   + Topic {sec_topic['topic']:2d}: {sec_topic['topic_name']} (prob: {sec_topic['probability']:.4f})\n")
         
         # Save model
         model_path = output_path / "bertopic_model"

@@ -1,0 +1,225 @@
+{
+  "topic_representations": {
+    "0": [
+      [
+        "regulation",
+        0.34830033779144287
+      ],
+      [
+        "obligations",
+        0.3361302316188812
+      ],
+      [
+        "law",
+        0.3050854504108429
+      ],
+      [
+        "competent authorities",
+        0.3014242947101593
+      ],
+      [
+        "purpose models",
+        0.30051013827323914
+      ],
+      [
+        "general purpose models",
+        0.29093948006629944
+      ],
+      [
+        "protection",
+        0.2766992151737213
+      ],
+      [
+        "fundamental rights",
+        0.254936158657074
+      ],
+      [
+        "high risk systems",
+        0.250705748796463
+      ],
+      [
+        "safety",
+        0.24471816420555115
+      ]
+    ],
+    "1": [
+      [
+        "oversight",
+        0.3506582975387573
+      ],
+      [
+        "technological",
+        0.32707905769348145
+      ],
+      [
+        "regulatory",
+        0.32636895775794983
+      ],
+      [
+        "agents",
+        0.3222372233867645
+      ],
+      [
+        "action plan",
+        0.32167354226112366
+      ],
+      [
+        "federal government",
+        0.31640174984931946
+      ],
+      [
+        "agencies",
+        0.31180912256240845
+      ],
+      [
+        "safety",
+        0.3103659749031067
+      ],
+      [
+        "government",
+        0.30883508920669556
+      ],
+      [
+        "critical infrastructure",
+        0.29642656445503235
+      ]
+    ],
+    "2": [
+      [
+        "export control reform",
+        0.40681546926498413
+      ],
+      [
+        "industry security",
+        0.39017394185066223
+      ],
+      [
+        "security mechanisms",
+        0.3769848048686981
+      ],
+      [
+        "export control classification",
+        0.366451233625412
+      ],
+      [
+        "export control",
+        0.34181246161460876
+      ],
+      [
+        "control reform",
+        0.31793591380119324
+      ],
+      [
+        "remote access",
+        0.3159950375556946
+      ],
+      [
+        "remote access items",
+        0.3074583411216736
+      ],
+      [
+        "integrated",
+        0.2960986793041229
+      ],
+      [
+        "advanced integrated",
+        0.29442593455314636
+      ]
+    ],
+    "3": [
+      [
+        "government operations",
+        0.3276355266571045
+      ],
+      [
+        "federal law",
+        0.32665807008743286
+      ],
+      [
+        "federal",
+        0.31231802701950073
+      ],
+      [
+        "regulation",
+        0.2932623326778412
+      ],
+      [
+        "government",
+        0.2891543507575989
+      ],
+      [
+        "critical safety",
+        0.2810245156288147
+      ],
+      [
+        "safety",
+        0.2567571997642517
+      ],
+      [
+        "covered employees",
+        0.23968908190727234
+      ],
+      [
+        "consortium",
+        0.23513098061084747
+      ],
+      [
+        "agency",
+        0.23372898995876312
+      ]
+    ]
+  },
+  "topics": [
+    0,
+    1,
+    0,
+    2,
+    0,
+    3,
+    3,
+    1,
+    3,
+    2,
+    0,
+    1,
+    2,
+    1
+  ],
+  "topic_sizes": {
+    "0": 4,
+    "1": 4,
+    "2": 3,
+    "3": 3
+  },
+  "topic_mapper": [
+    [
+      0,
+      0,
+      2
+    ],
+    [
+      1,
+      1,
+      3
+    ],
+    [
+      2,
+      2,
+      0
+    ],
+    [
+      3,
+      3,
+      1
+    ]
+  ],
+  "topic_labels": {
+    "0": "0_regulation_obligations_law_competent authorities",
+    "1": "1_oversight_technological_regulatory_agents",
+    "2": "2_export control reform_industry security_security mechanisms_export control classification",
+    "3": "3_government operations_federal law_federal_regulation"
+  },
+  "custom_labels": null,
+  "_outliers": 0,
+  "topic_aspects": {}
+}

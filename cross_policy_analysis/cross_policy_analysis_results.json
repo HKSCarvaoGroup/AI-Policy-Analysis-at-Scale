@@ -1,0 +1,629 @@
+{
+  "total_documents": 57,
+  "policy_attributes": [
+    "antitrust",
+    "national_security",
+    "safety_security",
+    "industrial_policy",
+    "public_interest"
+  ],
+  "topic_mapping": {
+    "0": "antitrust",
+    "1": "national_security"
+  },
+  "documents": [
+    {
+      "Document": "Sherman Act",
+      "Original_Policy_Area": "antitrust",
+      "Primary_Topic_ID": 1,
+      "Primary_Attribute": "national_security",
+      "Primary_Probability": 0.338131851490972,
+      "antitrust_probability": 0.0,
+      "national_security_probability": 1.0
+    },
+    {
+      "Document": "CELEX_32022R1925_EN_TXT",
+      "Original_Policy_Area": "antitrust",
+      "Primary_Topic_ID": 1,
+      "Primary_Attribute": "national_security",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 0.0,
+      "national_security_probability": 1.0
+    },
+    {
+      "Document": "hr3825_117th_congress",
+      "Original_Policy_Area": "antitrust",
+      "Primary_Topic_ID": 1,
+      "Primary_Attribute": "national_security",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 0.0,
+      "national_security_probability": 1.0
+    },
+    {
+      "Document": "090166e5f4f41bd6",
+      "Original_Policy_Area": "antitrust",
+      "Primary_Topic_ID": 1,
+      "Primary_Attribute": "national_security",
+      "Primary_Probability": 0.7086819558153032,
+      "antitrust_probability": 0.0,
+      "national_security_probability": 1.0
+    },
+    {
+      "Document": "Competition and Antitrust Concerns Related to Generative AI _ Congress.gov _ Library of Congress",
+      "Original_Policy_Area": "antitrust",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "Clayton Act",
+      "Original_Policy_Area": "antitrust",
+      "Primary_Topic_ID": 1,
+      "Primary_Attribute": "national_security",
+      "Primary_Probability": 0.629349159486601,
+      "antitrust_probability": 0.0,
+      "national_security_probability": 1.0
+    },
+    {
+      "Document": "s2710_117th_congress",
+      "Original_Policy_Area": "antitrust",
+      "Primary_Topic_ID": 1,
+      "Primary_Attribute": "national_security",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 0.0,
+      "national_security_probability": 1.0
+    },
+    {
+      "Document": "UK DMCCA",
+      "Original_Policy_Area": "antitrust",
+      "Primary_Topic_ID": 1,
+      "Primary_Attribute": "national_security",
+      "Primary_Probability": 0.8157943839360632,
+      "antitrust_probability": 0.0,
+      "national_security_probability": 1.0
+    },
+    {
+      "Document": "hr3826_117th_congress",
+      "Original_Policy_Area": "antitrust",
+      "Primary_Topic_ID": 1,
+      "Primary_Attribute": "national_security",
+      "Primary_Probability": 0.8431550441495439,
+      "antitrust_probability": 0.0,
+      "national_security_probability": 1.0
+    },
+    {
+      "Document": "s2992_117th_congress",
+      "Original_Policy_Area": "antitrust",
+      "Primary_Topic_ID": 1,
+      "Primary_Attribute": "national_security",
+      "Primary_Probability": 0.8406608287760692,
+      "antitrust_probability": 0.0,
+      "national_security_probability": 1.0
+    },
+    {
+      "Document": "Patriot Act 2001",
+      "Original_Policy_Area": "national_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "CSET-AI-Triad-Report",
+      "Original_Policy_Area": "national_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "hr1718_118th_congress",
+      "Original_Policy_Area": "national_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "Artificial Intelligence and National Security CSET",
+      "Original_Policy_Area": "national_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "National-Strategy-for-CET (1)",
+      "Original_Policy_Area": "national_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "CNAS-AI-RFI-2025",
+      "Original_Policy_Area": "national_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "s2296_119th_congress",
+      "Original_Policy_Area": "national_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "National Security Act 1947",
+      "Original_Policy_Area": "national_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "Code_of_Practice_for_GeneralPurpose_AI_Models_Copyright_Chapter_fshXtuvTnRbVP8mccv9oQAjdo_118115",
+      "Original_Policy_Area": "safety_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "CAIP-RFI-2025",
+      "Original_Policy_Area": "safety_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "Code_of_Practice_for_GeneralPurpose_AI_Models_Transparency_Chapter_PRBovKWAFZP1cstpd8DEuwCWQQ_118120",
+      "Original_Policy_Area": "safety_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "hr5885_119th_congress",
+      "Original_Policy_Area": "safety_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "Code_of_Practice_for_GeneralPurpose_AI_Models_Safety_and_Security_Chapter_hchDfNmrzSPiuU5PNh77HCxHu0c_118119",
+      "Original_Policy_Area": "safety_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "NY Raise Act",
+      "Original_Policy_Area": "safety_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "California-2025-SB53-Enrolled",
+      "Original_Policy_Area": "safety_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "Anthropic-AI-RFI-2025",
+      "Original_Policy_Area": "safety_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "Cali SB 53",
+      "Original_Policy_Area": "safety_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "hr2683_119th_congress",
+      "Original_Policy_Area": "safety_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 0.7825690102157504,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "EU AI Act",
+      "Original_Policy_Area": "safety_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "s2938_119th_congress",
+      "Original_Policy_Area": "safety_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 0.972566670974053,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "hr3447_119th_congress",
+      "Original_Policy_Area": "safety_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "R-Street-Institute-AI-RFI-2025",
+      "Original_Policy_Area": "safety_security",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "TRUMP EO - Accelerating Federal Permitting of Data Center Infrastructure – The White House",
+      "Original_Policy_Area": "industrial_policy",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 0.9056920853455874,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "Biden 2025 - Executive Order on Advancing United States Leadership in Artificial Intelligence Infrastructure _ The White House",
+      "Original_Policy_Area": "industrial_policy",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "EO 14320 American AI Tech Stack",
+      "Original_Policy_Area": "industrial_policy",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "Americas-AI-Action-Plan (1)",
+      "Original_Policy_Area": "industrial_policy",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "RStreet-RFI-2025",
+      "Original_Policy_Area": "industrial_policy",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "TRUMP EO - Restoring Common Sense to Federal Procurement – The White House",
+      "Original_Policy_Area": "industrial_policy",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "CIS-AI-RFI-2025",
+      "Original_Policy_Area": "industrial_policy",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "OpenAI-RFI-2025",
+      "Original_Policy_Area": "industrial_policy",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "TRUMP EO - Promoting The Export of the American AI Technology Stack – The White House",
+      "Original_Policy_Area": "industrial_policy",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "National-Strategy-for-CET",
+      "Original_Policy_Area": "industrial_policy",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "Maintaining American Leadership in AI Biden 2019 EO",
+      "Original_Policy_Area": "industrial_policy",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "s4236_118th_congress",
+      "Original_Policy_Area": "industrial_policy",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "hr2385_119th_congress",
+      "Original_Policy_Area": "industrial_policy",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "CAIDP-AI-RFI-2025",
+      "Original_Policy_Area": "public_interest",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "City+of+NY+-+Local+Law+144+of+2021",
+      "Original_Policy_Area": "public_interest",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "ELVIS-Act-TEXT-HB2091",
+      "Original_Policy_Area": "public_interest",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "Electronic-Frontier-Foundation-RFI-2025",
+      "Original_Policy_Area": "public_interest",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "2020-federal-data-strategy-framework",
+      "Original_Policy_Area": "public_interest",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "s2164_119th_congress",
+      "Original_Policy_Area": "public_interest",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "hr6881_118th_congress",
+      "Original_Policy_Area": "public_interest",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "Biden 14110 EO",
+      "Original_Policy_Area": "public_interest",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "GETTING-Plurality-AI-RFI-2025",
+      "Original_Policy_Area": "public_interest",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House",
+      "Original_Policy_Area": "public_interest",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "Colorado AI Act",
+      "Original_Policy_Area": "public_interest",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 1.0,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    },
+    {
+      "Document": "TRUMP EO - Preventing Woke AI in the Federal Government – The White House",
+      "Original_Policy_Area": "public_interest",
+      "Primary_Topic_ID": 0,
+      "Primary_Attribute": "antitrust",
+      "Primary_Probability": 0.9314562369644954,
+      "antitrust_probability": 1.0,
+      "national_security_probability": 0.0
+    }
+  ],
+  "topic_info": {
+    "topics": [
+      {
+        "topic_id": 0,
+        "policy_attribute": "antitrust",
+        "count": 48,
+        "name": "0_national defense authorization_defense authorization_defense authorization fiscal_congressional defense committees",
+        "top_words": [
+          {
+            "word": "national defense authorization",
+            "score": 0.6388446092605591
+          },
+          {
+            "word": "defense authorization",
+            "score": 0.5934631824493408
+          },
+          {
+            "word": "defense authorization fiscal",
+            "score": 0.5665687918663025
+          },
+          {
+            "word": "congressional defense committees",
+            "score": 0.4827629625797272
+          },
+          {
+            "word": "congressional defense",
+            "score": 0.4717384874820709
+          },
+          {
+            "word": "national defense",
+            "score": 0.4688486158847809
+          },
+          {
+            "word": "defense committees",
+            "score": 0.4432850480079651
+          },
+          {
+            "word": "authorization fiscal",
+            "score": 0.42291539907455444
+          },
+          {
+            "word": "cybersecurity",
+            "score": 0.4039808213710785
+          },
+          {
+            "word": "authorization fiscal year",
+            "score": 0.3809463679790497
+          }
+        ]
+      },
+      {
+        "topic_id": 1,
+        "policy_attribute": "national_security",
+        "count": 9,
+        "name": "1_digital markets competition_markets competition consumers_markets competition_digital markets",
+        "top_words": [
+          {
+            "word": "digital markets competition",
+            "score": 0.5921697616577148
+          },
+          {
+            "word": "markets competition consumers",
+            "score": 0.5204493999481201
+          },
+          {
+            "word": "markets competition",
+            "score": 0.5050631761550903
+          },
+          {
+            "word": "digital markets",
+            "score": 0.5009500980377197
+          },
+          {
+            "word": "competition consumers",
+            "score": 0.4973433017730713
+          },
+          {
+            "word": "platform services",
+            "score": 0.49597403407096863
+          },
+          {
+            "word": "platform service",
+            "score": 0.4864102602005005
+          },
+          {
+            "word": "chapter digital markets",
+            "score": 0.4784978926181793
+          },
+          {
+            "word": "covered platform",
+            "score": 0.4677983820438385
+          },
+          {
+            "word": "platform operator",
+            "score": 0.4607565999031067
+          }
+        ]
+      }
+    ]
+  }
+}

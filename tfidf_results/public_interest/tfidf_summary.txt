@@ -1,0 +1,244 @@
+================================================================================
+TF-IDF ANALYSIS RESULTS: PUBLIC_INTEREST
+================================================================================
+
+Number of Documents: 12
+Vocabulary Size: 1000
+Average Similarity: 0.2645
+
+--------------------------------------------------------------------------------
+TOP TERMS FOR EACH DOCUMENT
+--------------------------------------------------------------------------------
+
+TRUMP EO - Preventing Woke AI in the Federal Government – The White House:
+  agency                         (TF-IDF: 0.2820)
+  ideological                    (TF-IDF: 0.2632)
+  prompt                         (TF-IDF: 0.2483)
+  comply                         (TF-IDF: 0.1956)
+  term                           (TF-IDF: 0.1928)
+  race                           (TF-IDF: 0.1785)
+  principle                      (TF-IDF: 0.1630)
+  vendor                         (TF-IDF: 0.1575)
+  procure                        (TF-IDF: 0.1490)
+  administrator                  (TF-IDF: 0.1316)
+
+CAIDP-AI-RFI-2025:
+  ostp                           (TF-IDF: 0.3501)
+  safety                         (TF-IDF: 0.2365)
+  american                       (TF-IDF: 0.2202)
+  plan                           (TF-IDF: 0.1953)
+  executive                      (TF-IDF: 0.1656)
+  human                          (TF-IDF: 0.1628)
+  action                         (TF-IDF: 0.1620)
+  advanced                       (TF-IDF: 0.1441)
+  risk                           (TF-IDF: 0.1399)
+  bias                           (TF-IDF: 0.1299)
+
+s2164_119th_congress:
+  process                        (TF-IDF: 0.3805)
+  critical                       (TF-IDF: 0.3715)
+  entity                         (TF-IDF: 0.3426)
+  consumer                       (TF-IDF: 0.2596)
+  information                    (TF-IDF: 0.2320)
+  automate                       (TF-IDF: 0.2232)
+  impact                         (TF-IDF: 0.1983)
+  summary                        (TF-IDF: 0.1537)
+  term                           (TF-IDF: 0.1053)
+  describe                       (TF-IDF: 0.1048)
+
+Electronic-Frontier-Foundation-RFI-2025:
+  tool                           (TF-IDF: 0.2698)
+  artist                         (TF-IDF: 0.2348)
+  licensing                      (TF-IDF: 0.2348)
+  harm                           (TF-IDF: 0.2127)
+  work                           (TF-IDF: 0.1818)
+  creator                        (TF-IDF: 0.1778)
+  comment                        (TF-IDF: 0.1778)
+  copyright                      (TF-IDF: 0.1778)
+  company                        (TF-IDF: 0.1761)
+  generative                     (TF-IDF: 0.1688)
+
+GETTING-Plurality-AI-RFI-2025:
+  american                       (TF-IDF: 0.2353)
+  government                     (TF-IDF: 0.2102)
+  security                       (TF-IDF: 0.2034)
+  development                    (TF-IDF: 0.1915)
+  national                       (TF-IDF: 0.1915)
+  public                         (TF-IDF: 0.1740)
+  risk                           (TF-IDF: 0.1685)
+  threat                         (TF-IDF: 0.1681)
+  democratic                     (TF-IDF: 0.1637)
+  global                         (TF-IDF: 0.1483)
+
+2020-federal-data-strategy-framework:
+  federal                        (TF-IDF: 0.3554)
+  mission                        (TF-IDF: 0.2389)
+  agency                         (TF-IDF: 0.2103)
+  need                           (TF-IDF: 0.1978)
+  public                         (TF-IDF: 0.1946)
+  leverage                       (TF-IDF: 0.1932)
+  asset                          (TF-IDF: 0.1932)
+  stakeholder                    (TF-IDF: 0.1528)
+  access                         (TF-IDF: 0.1397)
+  resource                       (TF-IDF: 0.1395)
+
+Colorado AI Act:
+  risk                           (TF-IDF: 0.5504)
+  high                           (TF-IDF: 0.4198)
+  developer                      (TF-IDF: 0.2668)
+  attorney                       (TF-IDF: 0.2174)
+  consumer                       (TF-IDF: 0.1831)
+  discrimination                 (TF-IDF: 0.1691)
+  reasonably                     (TF-IDF: 0.1449)
+  statement                      (TF-IDF: 0.1366)
+  general                        (TF-IDF: 0.1259)
+  consequential                  (TF-IDF: 0.1232)
+
+TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House:
+  education                      (TF-IDF: 0.3839)
+  task                           (TF-IDF: 0.2782)
+  student                        (TF-IDF: 0.2212)
+  program                        (TF-IDF: 0.2092)
+  educator                       (TF-IDF: 0.2048)
+  labor                          (TF-IDF: 0.2011)
+  grant                          (TF-IDF: 0.1473)
+  skill                          (TF-IDF: 0.1473)
+  utilize                        (TF-IDF: 0.1407)
+  resource                       (TF-IDF: 0.1345)
+
+Biden 14110 EO:
+  agency                         (TF-IDF: 0.2594)
+  security                       (TF-IDF: 0.2209)
+  risk                           (TF-IDF: 0.2178)
+  federal                        (TF-IDF: 0.1566)
+  president                      (TF-IDF: 0.1511)
+  program                        (TF-IDF: 0.1506)
+  relate                         (TF-IDF: 0.1413)
+  national                       (TF-IDF: 0.1373)
+  develop                        (TF-IDF: 0.1277)
+  development                    (TF-IDF: 0.1254)
+
+City+of+NY+-+Local+Law+144+of+2021:
+  employment                     (TF-IDF: 0.4570)
+  employer                       (TF-IDF: 0.3930)
+  audit                          (TF-IDF: 0.3175)
+  candidate                      (TF-IDF: 0.3169)
+  bias                           (TF-IDF: 0.2873)
+  agency                         (TF-IDF: 0.1846)
+  category                       (TF-IDF: 0.1820)
+  selection                      (TF-IDF: 0.1645)
+  city                           (TF-IDF: 0.1585)
+  conduct                        (TF-IDF: 0.1281)
+
+ELVIS-Act-TEXT-HB2091:
+  individual                     (TF-IDF: 0.6116)
+  code                           (TF-IDF: 0.4654)
+  case                           (TF-IDF: 0.1657)
+  sound                          (TF-IDF: 0.1579)
+  exclusive                      (TF-IDF: 0.1494)
+  subdivision                    (TF-IDF: 0.1494)
+  recording                      (TF-IDF: 0.1494)
+  consent                        (TF-IDF: 0.1494)
+  distribute                     (TF-IDF: 0.1320)
+  administrator                  (TF-IDF: 0.1320)
+
+hr6881_118th_congress:
+  foundation                     (TF-IDF: 0.5914)
+  information                    (TF-IDF: 0.3067)
+  entity                         (TF-IDF: 0.2291)
+  standard                       (TF-IDF: 0.2073)
+  trade                          (TF-IDF: 0.1581)
+  respect                        (TF-IDF: 0.1581)
+  copyright                      (TF-IDF: 0.1541)
+  inference                      (TF-IDF: 0.1495)
+  training                       (TF-IDF: 0.1415)
+  promulgate                     (TF-IDF: 0.1383)
+
+--------------------------------------------------------------------------------
+MOST SIMILAR DOCUMENTS
+--------------------------------------------------------------------------------
+
+TRUMP EO - Preventing Woke AI in the Federal Government – The White House:
+  1. Biden 14110 EO                                               (similarity: 0.3782)
+  2. CAIDP-AI-RFI-2025                                            (similarity: 0.2611)
+  3. 2020-federal-data-strategy-framework                         (similarity: 0.2133)
+  4. s2164_119th_congress                                         (similarity: 0.1853)
+  5. TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House (similarity: 0.1813)
+
+CAIDP-AI-RFI-2025:
+  1. Biden 14110 EO                                               (similarity: 0.5522)
+  2. GETTING-Plurality-AI-RFI-2025                                (similarity: 0.5345)
+  3. 2020-federal-data-strategy-framework                         (similarity: 0.3503)
+  4. Electronic-Frontier-Foundation-RFI-2025                      (similarity: 0.3259)
+  5. TRUMP EO - Preventing Woke AI in the Federal Government – The White House (similarity: 0.2611)
+
+s2164_119th_congress:
+  1. hr6881_118th_congress                                        (similarity: 0.3570)
+  2. Biden 14110 EO                                               (similarity: 0.3560)
+  3. Colorado AI Act                                              (similarity: 0.2562)
+  4. CAIDP-AI-RFI-2025                                            (similarity: 0.2214)
+  5. 2020-federal-data-strategy-framework                         (similarity: 0.2145)
+
+Electronic-Frontier-Foundation-RFI-2025:
+  1. Biden 14110 EO                                               (similarity: 0.3465)
+  2. CAIDP-AI-RFI-2025                                            (similarity: 0.3259)
+  3. GETTING-Plurality-AI-RFI-2025                                (similarity: 0.3167)
+  4. 2020-federal-data-strategy-framework                         (similarity: 0.2346)
+  5. hr6881_118th_congress                                        (similarity: 0.1954)
+
+GETTING-Plurality-AI-RFI-2025:
+  1. CAIDP-AI-RFI-2025                                            (similarity: 0.5345)
+  2. Biden 14110 EO                                               (similarity: 0.5301)
+  3. 2020-federal-data-strategy-framework                         (similarity: 0.3221)
+  4. Electronic-Frontier-Foundation-RFI-2025                      (similarity: 0.3167)
+  5. TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House (similarity: 0.2629)
+
+2020-federal-data-strategy-framework:
+  1. Biden 14110 EO                                               (similarity: 0.4771)
+  2. CAIDP-AI-RFI-2025                                            (similarity: 0.3503)
+  3. GETTING-Plurality-AI-RFI-2025                                (similarity: 0.3221)
+  4. Electronic-Frontier-Foundation-RFI-2025                      (similarity: 0.2346)
+  5. TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House (similarity: 0.2333)
+
+Colorado AI Act:
+  1. Biden 14110 EO                                               (similarity: 0.3561)
+  2. s2164_119th_congress                                         (similarity: 0.2562)
+  3. CAIDP-AI-RFI-2025                                            (similarity: 0.2445)
+  4. GETTING-Plurality-AI-RFI-2025                                (similarity: 0.2065)
+  5. hr6881_118th_congress                                        (similarity: 0.1977)
+
+TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House:
+  1. Biden 14110 EO                                               (similarity: 0.4102)
+  2. GETTING-Plurality-AI-RFI-2025                                (similarity: 0.2629)
+  3. 2020-federal-data-strategy-framework                         (similarity: 0.2333)
+  4. CAIDP-AI-RFI-2025                                            (similarity: 0.2260)
+  5. TRUMP EO - Preventing Woke AI in the Federal Government – The White House (similarity: 0.1813)
+
+Biden 14110 EO:
+  1. CAIDP-AI-RFI-2025                                            (similarity: 0.5522)
+  2. GETTING-Plurality-AI-RFI-2025                                (similarity: 0.5301)
+  3. 2020-federal-data-strategy-framework                         (similarity: 0.4771)
+  4. TRUMP EO - Advancing Artificial Intelligence Education for American Youth – The White House (similarity: 0.4102)
+  5. TRUMP EO - Preventing Woke AI in the Federal Government – The White House (similarity: 0.3782)
+
+City+of+NY+-+Local+Law+144+of+2021:
+  1. Biden 14110 EO                                               (similarity: 0.1714)
+  2. s2164_119th_congress                                         (similarity: 0.1651)
+  3. TRUMP EO - Preventing Woke AI in the Federal Government – The White House (similarity: 0.1613)
+  4. Electronic-Frontier-Foundation-RFI-2025                      (similarity: 0.1439)
+  5. CAIDP-AI-RFI-2025                                            (similarity: 0.1380)
+
+ELVIS-Act-TEXT-HB2091:
+  1. Biden 14110 EO                                               (similarity: 0.1140)
+  2. City+of+NY+-+Local+Law+144+of+2021                           (similarity: 0.1138)
+  3. s2164_119th_congress                                         (similarity: 0.0928)
+  4. Electronic-Frontier-Foundation-RFI-2025                      (similarity: 0.0924)
+  5. CAIDP-AI-RFI-2025                                            (similarity: 0.0769)
+
+hr6881_118th_congress:
+  1. s2164_119th_congress                                         (similarity: 0.3570)
+  2. Biden 14110 EO                                               (similarity: 0.3094)
+  3. Colorado AI Act                                              (similarity: 0.1977)
+  4. Electronic-Frontier-Foundation-RFI-2025                      (similarity: 0.1954)
+  5. CAIDP-AI-RFI-2025                                            (similarity: 0.1847)
+

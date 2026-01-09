@@ -1,0 +1,1080 @@
+{
+  "policy_area": "antitrust",
+  "num_documents": 10,
+  "vocabulary_size": 1000,
+  "document_top_terms": [
+    {
+      "document": "s2710_117th_congress",
+      "top_terms": [
+        {
+          "term": "app",
+          "tfidf_score": 0.8226432989359767
+        },
+        {
+          "term": "store",
+          "tfidf_score": 0.2813434011090439
+        },
+        {
+          "term": "developer",
+          "tfidf_score": 0.22900044276317527
+        },
+        {
+          "term": "company",
+          "tfidf_score": 0.1983526062007567
+        },
+        {
+          "term": "term",
+          "tfidf_score": 0.11756485642151919
+        },
+        {
+          "term": "business",
+          "tfidf_score": 0.08906428516781757
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.08576722192786877
+        },
+        {
+          "term": "covered",
+          "tfidf_score": 0.07562204134618696
+        },
+        {
+          "term": "court",
+          "tfidf_score": 0.07125142813425406
+        },
+        {
+          "term": "damage",
+          "tfidf_score": 0.06791286772442089
+        },
+        {
+          "term": "device",
+          "tfidf_score": 0.06730717900385264
+        },
+        {
+          "term": "attorney",
+          "tfidf_score": 0.06611753540025224
+        },
+        {
+          "term": "action",
+          "tfidf_score": 0.06248421924529877
+        },
+        {
+          "term": "trade",
+          "tfidf_score": 0.060563713914115955
+        },
+        {
+          "term": "payment",
+          "tfidf_score": 0.05146033315672126
+        },
+        {
+          "term": "condition",
+          "tfidf_score": 0.05146033315672126
+        },
+        {
+          "term": "operating",
+          "tfidf_score": 0.047171972060327826
+        },
+        {
+          "term": "partner",
+          "tfidf_score": 0.04686316443397407
+        },
+        {
+          "term": "own",
+          "tfidf_score": 0.04686316443397407
+        },
+        {
+          "term": "control",
+          "tfidf_score": 0.04686316443397407
+        }
+      ]
+    },
+    {
+      "document": "CELEX_32022R1925_EN_TXT",
+      "top_terms": [
+        {
+          "term": "gatekeeper",
+          "tfidf_score": 0.6738140213326496
+        },
+        {
+          "term": "service",
+          "tfidf_score": 0.3930048496273606
+        },
+        {
+          "term": "platform",
+          "tfidf_score": 0.2641948056995542
+        },
+        {
+          "term": "obligation",
+          "tfidf_score": 0.18855958343346088
+        },
+        {
+          "term": "business",
+          "tfidf_score": 0.14590227434823025
+        },
+        {
+          "term": "measure",
+          "tfidf_score": 0.10832345527327052
+        },
+        {
+          "term": "online",
+          "tfidf_score": 0.10378729431118228
+        },
+        {
+          "term": "number",
+          "tfidf_score": 0.0892109857104546
+        },
+        {
+          "term": "market",
+          "tfidf_score": 0.0850579216413087
+        },
+        {
+          "term": "information",
+          "tfidf_score": 0.0831953394155866
+        },
+        {
+          "term": "national",
+          "tfidf_score": 0.07818849389862198
+        },
+        {
+          "term": "adopt",
+          "tfidf_score": 0.0773852633021973
+        },
+        {
+          "term": "relevant",
+          "tfidf_score": 0.07571938356498127
+        },
+        {
+          "term": "software",
+          "tfidf_score": 0.06950321875869805
+        },
+        {
+          "term": "refer",
+          "tfidf_score": 0.06666597900829874
+        },
+        {
+          "term": "point",
+          "tfidf_score": 0.06488071688033062
+        },
+        {
+          "term": "application",
+          "tfidf_score": 0.06456951715836572
+        },
+        {
+          "term": "access",
+          "tfidf_score": 0.059891288788690475
+        },
+        {
+          "term": "practice",
+          "tfidf_score": 0.059176966054621465
+        },
+        {
+          "term": "directive",
+          "tfidf_score": 0.054739243512516994
+        }
+      ]
+    },
+    {
+      "document": "hr3826_117th_congress",
+      "top_terms": [
+        {
+          "term": "platform",
+          "tfidf_score": 0.6127197194331635
+        },
+        {
+          "term": "designation",
+          "tfidf_score": 0.1694423487615067
+        },
+        {
+          "term": "foreign",
+          "tfidf_score": 0.15317992985829088
+        },
+        {
+          "term": "online",
+          "tfidf_score": 0.15249811388535606
+        },
+        {
+          "term": "court",
+          "tfidf_score": 0.1386621946233014
+        },
+        {
+          "term": "term",
+          "tfidf_score": 0.1386621946233014
+        },
+        {
+          "term": "attorney",
+          "tfidf_score": 0.1378619368724618
+        },
+        {
+          "term": "operator",
+          "tfidf_score": 0.1378619368724618
+        },
+        {
+          "term": "service",
+          "tfidf_score": 0.12710701173802627
+        },
+        {
+          "term": "sale",
+          "tfidf_score": 0.12518350365750036
+        },
+        {
+          "term": "damage",
+          "tfidf_score": 0.11860964413305469
+        },
+        {
+          "term": "justice",
+          "tfidf_score": 0.11555182885275116
+        },
+        {
+          "term": "covered",
+          "tfidf_score": 0.11320602471831746
+        },
+        {
+          "term": "suit",
+          "tfidf_score": 0.10610883042638918
+        },
+        {
+          "term": "percent",
+          "tfidf_score": 0.10610883042638918
+        },
+        {
+          "term": "competition",
+          "tfidf_score": 0.10133362933618807
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.09736494728916695
+        },
+        {
+          "term": "product",
+          "tfidf_score": 0.09736494728916695
+        },
+        {
+          "term": "district",
+          "tfidf_score": 0.09190795791497453
+        },
+        {
+          "term": "antitrust",
+          "tfidf_score": 0.09190795791497453
+        }
+      ]
+    },
+    {
+      "document": "Competition and Antitrust Concerns Related to Generative AI _ Congress.gov _ Library of Congress",
+      "top_terms": [
+        {
+          "term": "resource",
+          "tfidf_score": 0.38845156194834285
+        },
+        {
+          "term": "develop",
+          "tfidf_score": 0.29705119443108574
+        },
+        {
+          "term": "foundation",
+          "tfidf_score": 0.29705119443108574
+        },
+        {
+          "term": "company",
+          "tfidf_score": 0.2164456944659846
+        },
+        {
+          "term": "competition",
+          "tfidf_score": 0.214779062061727
+        },
+        {
+          "term": "cloud",
+          "tfidf_score": 0.1828007350345143
+        },
+        {
+          "term": "developer",
+          "tfidf_score": 0.1799201724026912
+        },
+        {
+          "term": "development",
+          "tfidf_score": 0.17773547357424482
+        },
+        {
+          "term": "antitrust",
+          "tfidf_score": 0.17315655557278767
+        },
+        {
+          "term": "computing",
+          "tfidf_score": 0.1599506431552
+        },
+        {
+          "term": "example",
+          "tfidf_score": 0.15992904213572554
+        },
+        {
+          "term": "text",
+          "tfidf_score": 0.13993791186875984
+        },
+        {
+          "term": "start",
+          "tfidf_score": 0.13993791186875984
+        },
+        {
+          "term": "cost",
+          "tfidf_score": 0.12986741667959076
+        },
+        {
+          "term": "large",
+          "tfidf_score": 0.1276932015260243
+        },
+        {
+          "term": "provider",
+          "tfidf_score": 0.11994678160179414
+        },
+        {
+          "term": "access",
+          "tfidf_score": 0.1073895310308635
+        },
+        {
+          "term": "raise",
+          "tfidf_score": 0.10664128414454689
+        },
+        {
+          "term": "estimate",
+          "tfidf_score": 0.09995565133482845
+        },
+        {
+          "term": "small",
+          "tfidf_score": 0.09995565133482845
+        }
+      ]
+    },
+    {
+      "document": "090166e5f4f41bd6",
+      "top_terms": [
+        {
+          "term": "information",
+          "tfidf_score": 0.5179682107739446
+        },
+        {
+          "term": "limit",
+          "tfidf_score": 0.19647070063839278
+        },
+        {
+          "term": "secret",
+          "tfidf_score": 0.18956577542680503
+        },
+        {
+          "term": "set",
+          "tfidf_score": 0.18754021424573855
+        },
+        {
+          "term": "access",
+          "tfidf_score": 0.1860010950379195
+        },
+        {
+          "term": "hear",
+          "tfidf_score": 0.18041493989990398
+        },
+        {
+          "term": "refer",
+          "tfidf_score": 0.17757892187544863
+        },
+        {
+          "term": "right",
+          "tfidf_score": 0.166422032402349
+        },
+        {
+          "term": "contain",
+          "tfidf_score": 0.15714533694302266
+        },
+        {
+          "term": "disclosure",
+          "tfidf_score": 0.13123784452624965
+        },
+        {
+          "term": "substantiate",
+          "tfidf_score": 0.13122858754415564
+        },
+        {
+          "term": "identify",
+          "tfidf_score": 0.13095444745251889
+        },
+        {
+          "term": "association",
+          "tfidf_score": 0.11838594791696576
+        },
+        {
+          "term": "language",
+          "tfidf_score": 0.1166558618011108
+        },
+        {
+          "term": "business",
+          "tfidf_score": 0.11609632310450482
+        },
+        {
+          "term": "argument",
+          "tfidf_score": 0.1148095072090298
+        },
+        {
+          "term": "exercise",
+          "tfidf_score": 0.10749861840233908
+        },
+        {
+          "term": "relevant",
+          "tfidf_score": 0.10654735312526918
+        },
+        {
+          "term": "comment",
+          "tfidf_score": 0.10476355796201511
+        },
+        {
+          "term": "receive",
+          "tfidf_score": 0.10476355796201511
+        }
+      ]
+    },
+    {
+      "document": "Clayton Act",
+      "top_terms": [
+        {
+          "term": "court",
+          "tfidf_score": 0.2995647395312482
+        },
+        {
+          "term": "board",
+          "tfidf_score": 0.2349606921793902
+        },
+        {
+          "term": "action",
+          "tfidf_score": 0.17946381134872041
+        },
+        {
+          "term": "major",
+          "tfidf_score": 0.17549259054746313
+        },
+        {
+          "term": "attorney",
+          "tfidf_score": 0.16623397330435694
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.15933222028240143
+        },
+        {
+          "term": "district",
+          "tfidf_score": 0.14776353182609506
+        },
+        {
+          "term": "professional",
+          "tfidf_score": 0.14713797598746323
+        },
+        {
+          "term": "petition",
+          "tfidf_score": 0.14301955176136794
+        },
+        {
+          "term": "antitrust",
+          "tfidf_score": 0.13852831108696412
+        },
+        {
+          "term": "commerce",
+          "tfidf_score": 0.1341745012904433
+        },
+        {
+          "term": "violation",
+          "tfidf_score": 0.12929309034783318
+        },
+        {
+          "term": "sale",
+          "tfidf_score": 0.12159564179446426
+        },
+        {
+          "term": "judgment",
+          "tfidf_score": 0.1174803460896951
+        },
+        {
+          "term": "acquisition",
+          "tfidf_score": 0.1174803460896951
+        },
+        {
+          "term": "case",
+          "tfidf_score": 0.11082264886957129
+        },
+        {
+          "term": "player",
+          "tfidf_score": 0.10237067781935348
+        },
+        {
+          "term": "agreement",
+          "tfidf_score": 0.10235685286084398
+        },
+        {
+          "term": "say",
+          "tfidf_score": 0.10235685286084398
+        },
+        {
+          "term": "acquire",
+          "tfidf_score": 0.10215682268669139
+        }
+      ]
+    },
+    {
+      "document": "hr3825_117th_congress",
+      "top_terms": [
+        {
+          "term": "platform",
+          "tfidf_score": 0.7469824416412528
+        },
+        {
+          "term": "online",
+          "tfidf_score": 0.20657154548965925
+        },
+        {
+          "term": "business",
+          "tfidf_score": 0.20589016802199206
+        },
+        {
+          "term": "term",
+          "tfidf_score": 0.16254486949104638
+        },
+        {
+          "term": "designation",
+          "tfidf_score": 0.1430110699543795
+        },
+        {
+          "term": "control",
+          "tfidf_score": 0.1425443605613049
+        },
+        {
+          "term": "service",
+          "tfidf_score": 0.14087222022557352
+        },
+        {
+          "term": "percent",
+          "tfidf_score": 0.13931078737938468
+        },
+        {
+          "term": "covered",
+          "tfidf_score": 0.12385727289162467
+        },
+        {
+          "term": "conflict",
+          "tfidf_score": 0.11940924632518687
+        },
+        {
+          "term": "designate",
+          "tfidf_score": 0.11739572603603357
+        },
+        {
+          "term": "operator",
+          "tfidf_score": 0.11492037563711582
+        },
+        {
+          "term": "justice",
+          "tfidf_score": 0.10836324632736424
+        },
+        {
+          "term": "line",
+          "tfidf_score": 0.1061633767642497
+        },
+        {
+          "term": "product",
+          "tfidf_score": 0.091307786916915
+        },
+        {
+          "term": "interest",
+          "tfidf_score": 0.08315087699409454
+        },
+        {
+          "term": "utilize",
+          "tfidf_score": 0.07960616421679124
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.07826381735735571
+        },
+        {
+          "term": "trading",
+          "tfidf_score": 0.0707755845094998
+        },
+        {
+          "term": "critical",
+          "tfidf_score": 0.0707755845094998
+        }
+      ]
+    },
+    {
+      "document": "UK DMCCA",
+      "top_terms": [
+        {
+          "term": "cma",
+          "tfidf_score": 0.4883065946094611
+        },
+        {
+          "term": "information",
+          "tfidf_score": 0.2972552743916256
+        },
+        {
+          "term": "consumer",
+          "tfidf_score": 0.22689727274886562
+        },
+        {
+          "term": "relation",
+          "tfidf_score": 0.2229867763442801
+        },
+        {
+          "term": "reference",
+          "tfidf_score": 0.2073350704482161
+        },
+        {
+          "term": "contract",
+          "tfidf_score": 0.1612937682223626
+        },
+        {
+          "term": "enforcer",
+          "tfidf_score": 0.14003477540353307
+        },
+        {
+          "term": "relevant",
+          "tfidf_score": 0.13698319392019281
+        },
+        {
+          "term": "respondent",
+          "tfidf_score": 0.13521601396719912
+        },
+        {
+          "term": "purpose",
+          "tfidf_score": 0.12996382976846724
+        },
+        {
+          "term": "give",
+          "tfidf_score": 0.1230042447255269
+        },
+        {
+          "term": "apply",
+          "tfidf_score": 0.12001022659833355
+        },
+        {
+          "term": "digital",
+          "tfidf_score": 0.11077867070615406
+        },
+        {
+          "term": "penalty",
+          "tfidf_score": 0.1087688830323653
+        },
+        {
+          "term": "competition",
+          "tfidf_score": 0.10753515106836124
+        },
+        {
+          "term": "function",
+          "tfidf_score": 0.10469860856895795
+        },
+        {
+          "term": "case",
+          "tfidf_score": 0.10228480779503384
+        },
+        {
+          "term": "requirement",
+          "tfidf_score": 0.0920261545058564
+        },
+        {
+          "term": "meaning",
+          "tfidf_score": 0.08780200315148923
+        },
+        {
+          "term": "enterprise",
+          "tfidf_score": 0.08313634781022136
+        }
+      ]
+    },
+    {
+      "document": "s2992_117th_congress",
+      "top_terms": [
+        {
+          "term": "platform",
+          "tfidf_score": 0.6979233135855663
+        },
+        {
+          "term": "business",
+          "tfidf_score": 0.25284940453097154
+        },
+        {
+          "term": "operator",
+          "tfidf_score": 0.18366402989093847
+        },
+        {
+          "term": "violation",
+          "tfidf_score": 0.17448082839639156
+        },
+        {
+          "term": "attorney",
+          "tfidf_score": 0.15152282466002423
+        },
+        {
+          "term": "service",
+          "tfidf_score": 0.1350839284480533
+        },
+        {
+          "term": "product",
+          "tfidf_score": 0.1334187363340095
+        },
+        {
+          "term": "online",
+          "tfidf_score": 0.1320558248964746
+        },
+        {
+          "term": "designation",
+          "tfidf_score": 0.12697675470814865
+        },
+        {
+          "term": "term",
+          "tfidf_score": 0.12122916655594528
+        },
+        {
+          "term": "covered",
+          "tfidf_score": 0.11311248328971829
+        },
+        {
+          "term": "materially",
+          "tfidf_score": 0.10178030723034727
+        },
+        {
+          "term": "federal",
+          "tfidf_score": 0.08755604571919373
+        },
+        {
+          "term": "precede",
+          "tfidf_score": 0.08264881345092231
+        },
+        {
+          "term": "antitrust",
+          "tfidf_score": 0.07805721270364885
+        },
+        {
+          "term": "relief",
+          "tfidf_score": 0.07805721270364885
+        },
+        {
+          "term": "percent",
+          "tfidf_score": 0.07633523042276046
+        },
+        {
+          "term": "conduct",
+          "tfidf_score": 0.06834368114559342
+        },
+        {
+          "term": "control",
+          "tfidf_score": 0.06834368114559342
+        },
+        {
+          "term": "filing",
+          "tfidf_score": 0.06786748997383098
+        }
+      ]
+    },
+    {
+      "document": "Sherman Act",
+      "top_terms": [
+        {
+          "term": "nation",
+          "tfidf_score": 0.37508086344997477
+        },
+        {
+          "term": "district",
+          "tfidf_score": 0.31581545939262873
+        },
+        {
+          "term": "foreign",
+          "tfidf_score": 0.28949750444324296
+        },
+        {
+          "term": "commerce",
+          "tfidf_score": 0.26287395004347286
+        },
+        {
+          "term": "court",
+          "tfidf_score": 0.2580895667952681
+        },
+        {
+          "term": "trade",
+          "tfidf_score": 0.21838347959599613
+        },
+        {
+          "term": "exceed",
+          "tfidf_score": 0.2105436395950858
+        },
+        {
+          "term": "columbia",
+          "tfidf_score": 0.17467207768075918
+        },
+        {
+          "term": "territory",
+          "tfidf_score": 0.17467207768075918
+        },
+        {
+          "term": "guilty",
+          "tfidf_score": 0.16670260597776657
+        },
+        {
+          "term": "restraint",
+          "tfidf_score": 0.16670260597776657
+        },
+        {
+          "term": "combination",
+          "tfidf_score": 0.16208341073642227
+        },
+        {
+          "term": "contract",
+          "tfidf_score": 0.16208341073642227
+        },
+        {
+          "term": "conviction",
+          "tfidf_score": 0.1458450814791294
+        },
+        {
+          "term": "say",
+          "tfidf_score": 0.1458450814791294
+        },
+        {
+          "term": "punish",
+          "tfidf_score": 0.1458450814791294
+        },
+        {
+          "term": "imprisonment",
+          "tfidf_score": 0.1458450814791294
+        },
+        {
+          "term": "corporation",
+          "tfidf_score": 0.13158977474692862
+        },
+        {
+          "term": "discretion",
+          "tfidf_score": 0.12966672858913783
+        },
+        {
+          "term": "fine",
+          "tfidf_score": 0.11644805178717278
+        }
+      ]
+    }
+  ],
+  "most_similar_documents": {
+    "s2710_117th_congress": [
+      {
+        "document": "Clayton Act",
+        "similarity": 0.19663298150555888
+      },
+      {
+        "document": "hr3826_117th_congress",
+        "similarity": 0.18937323600162922
+      },
+      {
+        "document": "s2992_117th_congress",
+        "similarity": 0.1678018820466304
+      },
+      {
+        "document": "Competition and Antitrust Concerns Related to Generative AI _ Congress.gov _ Library of Congress",
+        "similarity": 0.15224168353516915
+      },
+      {
+        "document": "hr3825_117th_congress",
+        "similarity": 0.1256676237581096
+      }
+    ],
+    "CELEX_32022R1925_EN_TXT": [
+      {
+        "document": "s2992_117th_congress",
+        "similarity": 0.38774503982288744
+      },
+      {
+        "document": "hr3825_117th_congress",
+        "similarity": 0.3763455432687788
+      },
+      {
+        "document": "hr3826_117th_congress",
+        "similarity": 0.3426750803281384
+      },
+      {
+        "document": "090166e5f4f41bd6",
+        "similarity": 0.29894388612634576
+      },
+      {
+        "document": "UK DMCCA",
+        "similarity": 0.24298549686650336
+      }
+    ],
+    "hr3826_117th_congress": [
+      {
+        "document": "hr3825_117th_congress",
+        "similarity": 0.8319999236502335
+      },
+      {
+        "document": "s2992_117th_congress",
+        "similarity": 0.8312549918429063
+      },
+      {
+        "document": "Clayton Act",
+        "similarity": 0.416901740164694
+      },
+      {
+        "document": "CELEX_32022R1925_EN_TXT",
+        "similarity": 0.3426750803281384
+      },
+      {
+        "document": "Sherman Act",
+        "similarity": 0.19537962371532264
+      }
+    ],
+    "Competition and Antitrust Concerns Related to Generative AI _ Congress.gov _ Library of Congress": [
+      {
+        "document": "Clayton Act",
+        "similarity": 0.18091900091215754
+      },
+      {
+        "document": "UK DMCCA",
+        "similarity": 0.15819110576920878
+      },
+      {
+        "document": "CELEX_32022R1925_EN_TXT",
+        "similarity": 0.1560136160137993
+      },
+      {
+        "document": "s2710_117th_congress",
+        "similarity": 0.15224168353516915
+      },
+      {
+        "document": "hr3826_117th_congress",
+        "similarity": 0.14455706152258577
+      }
+    ],
+    "090166e5f4f41bd6": [
+      {
+        "document": "UK DMCCA",
+        "similarity": 0.3396440238202914
+      },
+      {
+        "document": "CELEX_32022R1925_EN_TXT",
+        "similarity": 0.29894388612634576
+      },
+      {
+        "document": "s2992_117th_congress",
+        "similarity": 0.1932003699374245
+      },
+      {
+        "document": "Clayton Act",
+        "similarity": 0.18084563159682895
+      },
+      {
+        "document": "hr3825_117th_congress",
+        "similarity": 0.17611378824384585
+      }
+    ],
+    "Clayton Act": [
+      {
+        "document": "hr3826_117th_congress",
+        "similarity": 0.416901740164694
+      },
+      {
+        "document": "Sherman Act",
+        "similarity": 0.3748840165847428
+      },
+      {
+        "document": "s2992_117th_congress",
+        "similarity": 0.3022632457676396
+      },
+      {
+        "document": "UK DMCCA",
+        "similarity": 0.25562438228582435
+      },
+      {
+        "document": "hr3825_117th_congress",
+        "similarity": 0.19951483117151173
+      }
+    ],
+    "hr3825_117th_congress": [
+      {
+        "document": "s2992_117th_congress",
+        "similarity": 0.877899226948164
+      },
+      {
+        "document": "hr3826_117th_congress",
+        "similarity": 0.8319999236502335
+      },
+      {
+        "document": "CELEX_32022R1925_EN_TXT",
+        "similarity": 0.3763455432687788
+      },
+      {
+        "document": "Clayton Act",
+        "similarity": 0.19951483117151173
+      },
+      {
+        "document": "090166e5f4f41bd6",
+        "similarity": 0.17611378824384585
+      }
+    ],
+    "UK DMCCA": [
+      {
+        "document": "090166e5f4f41bd6",
+        "similarity": 0.3396440238202914
+      },
+      {
+        "document": "Clayton Act",
+        "similarity": 0.25562438228582435
+      },
+      {
+        "document": "CELEX_32022R1925_EN_TXT",
+        "similarity": 0.24298549686650336
+      },
+      {
+        "document": "hr3826_117th_congress",
+        "similarity": 0.17315797001943795
+      },
+      {
+        "document": "Competition and Antitrust Concerns Related to Generative AI _ Congress.gov _ Library of Congress",
+        "similarity": 0.15819110576920878
+      }
+    ],
+    "s2992_117th_congress": [
+      {
+        "document": "hr3825_117th_congress",
+        "similarity": 0.877899226948164
+      },
+      {
+        "document": "hr3826_117th_congress",
+        "similarity": 0.8312549918429063
+      },
+      {
+        "document": "CELEX_32022R1925_EN_TXT",
+        "similarity": 0.38774503982288744
+      },
+      {
+        "document": "Clayton Act",
+        "similarity": 0.3022632457676396
+      },
+      {
+        "document": "090166e5f4f41bd6",
+        "similarity": 0.1932003699374245
+      }
+    ],
+    "Sherman Act": [
+      {
+        "document": "Clayton Act",
+        "similarity": 0.3748840165847428
+      },
+      {
+        "document": "hr3826_117th_congress",
+        "similarity": 0.19537962371532264
+      },
+      {
+        "document": "UK DMCCA",
+        "similarity": 0.12107828866897664
+      },
+      {
+        "document": "s2992_117th_congress",
+        "similarity": 0.11237337723282799
+      },
+      {
+        "document": "s2710_117th_congress",
+        "similarity": 0.06978686428615129
+      }
+    ]
+  },
+  "average_similarity": 0.29520304963483757
+}

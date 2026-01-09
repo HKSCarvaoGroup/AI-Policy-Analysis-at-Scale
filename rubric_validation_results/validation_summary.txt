@@ -1,0 +1,439 @@
+================================================================================
+RUBRIC VARIABLE VALIDATION RESULTS
+================================================================================
+
+
+================================================================================
+SAFETY_SECURITY INDEX
+================================================================================
+
+Number of Policies: 14
+
+--------------------------------------------------------------------------------
+VARIABLE ANALYSIS
+--------------------------------------------------------------------------------
+
+Third-Party Audits & Compliance:
+  Mean Similarity: 0.4080
+  Std Deviation: 0.0949
+  Cluster Tightness: 0.9133
+  High Similarity Policies: 4/14
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Public Safety Protections:
+  Mean Similarity: 0.4487
+  Std Deviation: 0.0996
+  Cluster Tightness: 0.9094
+  High Similarity Policies: 4/14
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Human Oversight & Accountability:
+  Mean Similarity: 0.4171
+  Std Deviation: 0.0997
+  Cluster Tightness: 0.9094
+  High Similarity Policies: 4/14
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Risk Categorization / Tiered Obligations:
+  Mean Similarity: 0.4122
+  Std Deviation: 0.1000
+  Cluster Tightness: 0.9091
+  High Similarity Policies: 4/14
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Cybersecurity Provisions:
+  Mean Similarity: 0.4270
+  Std Deviation: 0.1059
+  Cluster Tightness: 0.9043
+  High Similarity Policies: 4/14
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Testing & Evaluation Requirements:
+  Mean Similarity: 0.4351
+  Std Deviation: 0.1081
+  Cluster Tightness: 0.9024
+  High Similarity Policies: 4/14
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Incident Reporting & Transparency:
+  Mean Similarity: 0.4865
+  Std Deviation: 0.1316
+  Cluster Tightness: 0.8837
+  High Similarity Policies: 4/14
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+--------------------------------------------------------------------------------
+VARIABLE OVERLAP (Correlation)
+--------------------------------------------------------------------------------
+
+Risk Categorization / Tiered Obligations vs Public Safety Protections: 0.9676
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Testing & Evaluation Requirements vs Third-Party Audits & Compliance: 0.9601
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Risk Categorization / Tiered Obligations vs Third-Party Audits & Compliance: 0.9534
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Testing & Evaluation Requirements vs Public Safety Protections: 0.9526
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Testing & Evaluation Requirements vs Risk Categorization / Tiered Obligations: 0.9513
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Human Oversight & Accountability vs Third-Party Audits & Compliance: 0.9509
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Human Oversight & Accountability vs Risk Categorization / Tiered Obligations: 0.9489
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Third-Party Audits & Compliance vs Public Safety Protections: 0.9478
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Testing & Evaluation Requirements vs Human Oversight & Accountability: 0.9177
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Human Oversight & Accountability vs Public Safety Protections: 0.9175
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+
+================================================================================
+NATIONAL_SECURITY INDEX
+================================================================================
+
+Number of Policies: 8
+
+--------------------------------------------------------------------------------
+VARIABLE ANALYSIS
+--------------------------------------------------------------------------------
+
+Foreign Influence & Espionage:
+  Mean Similarity: 0.4318
+  Std Deviation: 0.0650
+  Cluster Tightness: 0.9389
+  High Similarity Policies: 3/8
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Critical Infrastructure Protection:
+  Mean Similarity: 0.4063
+  Std Deviation: 0.0807
+  Cluster Tightness: 0.9254
+  High Similarity Policies: 3/8
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Interagency & International Coordination:
+  Mean Similarity: 0.4262
+  Std Deviation: 0.0839
+  Cluster Tightness: 0.9226
+  High Similarity Policies: 3/8
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Cyber Defense & Resilience:
+  Mean Similarity: 0.4410
+  Std Deviation: 0.0874
+  Cluster Tightness: 0.9196
+  High Similarity Policies: 3/8
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Export Controls & Tech Sovereignty:
+  Mean Similarity: 0.4682
+  Std Deviation: 0.1060
+  Cluster Tightness: 0.9042
+  High Similarity Policies: 3/8
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Defense & Military Applications:
+  Mean Similarity: 0.4626
+  Std Deviation: 0.1086
+  Cluster Tightness: 0.9021
+  High Similarity Policies: 3/8
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+--------------------------------------------------------------------------------
+VARIABLE OVERLAP (Correlation)
+--------------------------------------------------------------------------------
+
+Defense & Military Applications vs Foreign Influence & Espionage: 0.9702
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Defense & Military Applications vs Interagency & International Coordination: 0.9530
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Export Controls & Tech Sovereignty vs Foreign Influence & Espionage: 0.9369
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Defense & Military Applications vs Export Controls & Tech Sovereignty: 0.9366
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Export Controls & Tech Sovereignty vs Interagency & International Coordination: 0.9112
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Foreign Influence & Espionage vs Interagency & International Coordination: 0.9091
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Defense & Military Applications vs Cyber Defense & Resilience: 0.8417
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Critical Infrastructure Protection vs Cyber Defense & Resilience: 0.8030
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Export Controls & Tech Sovereignty vs Cyber Defense & Resilience: 0.7789
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Cyber Defense & Resilience vs Interagency & International Coordination: 0.7436
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+
+================================================================================
+ANTITRUST INDEX
+================================================================================
+
+Number of Policies: 10
+
+--------------------------------------------------------------------------------
+VARIABLE ANALYSIS
+--------------------------------------------------------------------------------
+
+Competition Enforcement Resources:
+  Mean Similarity: 0.3957
+  Std Deviation: 0.0747
+  Cluster Tightness: 0.9305
+  High Similarity Policies: 3/10
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Merger & Acquisition Scrutiny:
+  Mean Similarity: 0.3762
+  Std Deviation: 0.0845
+  Cluster Tightness: 0.9221
+  High Similarity Policies: 3/10
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Data Access & Sharing Provisions:
+  Mean Similarity: 0.3578
+  Std Deviation: 0.0848
+  Cluster Tightness: 0.9218
+  High Similarity Policies: 3/10
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Market Concentration & Dominance:
+  Mean Similarity: 0.3916
+  Std Deviation: 0.0905
+  Cluster Tightness: 0.9170
+  High Similarity Policies: 3/10
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Interoperability & Open Standards:
+  Mean Similarity: 0.3223
+  Std Deviation: 0.0908
+  Cluster Tightness: 0.9167
+  High Similarity Policies: 3/10
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+--------------------------------------------------------------------------------
+VARIABLE OVERLAP (Correlation)
+--------------------------------------------------------------------------------
+
+Market Concentration & Dominance vs Merger & Acquisition Scrutiny: 0.9471
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Merger & Acquisition Scrutiny vs Competition Enforcement Resources: 0.9336
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Interoperability & Open Standards vs Data Access & Sharing Provisions: 0.9165
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Market Concentration & Dominance vs Competition Enforcement Resources: 0.8969
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Data Access & Sharing Provisions vs Competition Enforcement Resources: 0.8712
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Market Concentration & Dominance vs Data Access & Sharing Provisions: 0.8080
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Interoperability & Open Standards vs Competition Enforcement Resources: 0.7403
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Merger & Acquisition Scrutiny vs Data Access & Sharing Provisions: 0.7142
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Market Concentration & Dominance vs Interoperability & Open Standards: 0.6601
+  ⚠ MODERATE OVERLAP - Consider distinguishing
+
+Interoperability & Open Standards vs Merger & Acquisition Scrutiny: 0.5653
+  ⚠ MODERATE OVERLAP - Consider distinguishing
+
+
+================================================================================
+PUBLIC_INTEREST INDEX
+================================================================================
+
+Number of Policies: 12
+
+--------------------------------------------------------------------------------
+VARIABLE ANALYSIS
+--------------------------------------------------------------------------------
+
+Accessibility & Inclusion:
+  Mean Similarity: 0.3918
+  Std Deviation: 0.0794
+  Cluster Tightness: 0.9265
+  High Similarity Policies: 4/12
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Privacy & Data Rights:
+  Mean Similarity: 0.3204
+  Std Deviation: 0.0801
+  Cluster Tightness: 0.9258
+  High Similarity Policies: 4/12
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Consumer Protection:
+  Mean Similarity: 0.4555
+  Std Deviation: 0.0957
+  Cluster Tightness: 0.9127
+  High Similarity Policies: 4/12
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Civil Liberties & Human Rights:
+  Mean Similarity: 0.4538
+  Std Deviation: 0.1024
+  Cluster Tightness: 0.9071
+  High Similarity Policies: 4/12
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Transparency & Explainability:
+  Mean Similarity: 0.4234
+  Std Deviation: 0.1082
+  Cluster Tightness: 0.9024
+  High Similarity Policies: 4/12
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Bias & Fairness:
+  Mean Similarity: 0.4280
+  Std Deviation: 0.1140
+  Cluster Tightness: 0.8977
+  High Similarity Policies: 4/12
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+--------------------------------------------------------------------------------
+VARIABLE OVERLAP (Correlation)
+--------------------------------------------------------------------------------
+
+Consumer Protection vs Civil Liberties & Human Rights: 0.9629
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Consumer Protection vs Bias & Fairness: 0.8990
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Bias & Fairness vs Transparency & Explainability: 0.8799
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Bias & Fairness vs Civil Liberties & Human Rights: 0.8653
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Consumer Protection vs Accessibility & Inclusion: 0.8379
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Accessibility & Inclusion vs Civil Liberties & Human Rights: 0.8242
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Consumer Protection vs Transparency & Explainability: 0.7911
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Bias & Fairness vs Accessibility & Inclusion: 0.7605
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Transparency & Explainability vs Civil Liberties & Human Rights: 0.7557
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Privacy & Data Rights vs Bias & Fairness: 0.6818
+  ⚠ MODERATE OVERLAP - Consider distinguishing
+
+
+================================================================================
+INDUSTRIAL_POLICY INDEX
+================================================================================
+
+Number of Policies: 13
+
+--------------------------------------------------------------------------------
+VARIABLE ANALYSIS
+--------------------------------------------------------------------------------
+
+SME & Startup Support:
+  Mean Similarity: 0.4005
+  Std Deviation: 0.0798
+  Cluster Tightness: 0.9261
+  High Similarity Policies: 4/13
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+R&D Investment & Incentives:
+  Mean Similarity: 0.4385
+  Std Deviation: 0.1023
+  Cluster Tightness: 0.9072
+  High Similarity Policies: 4/13
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Domestic Manufacturing & Supply Chains:
+  Mean Similarity: 0.4405
+  Std Deviation: 0.1086
+  Cluster Tightness: 0.9020
+  High Similarity Policies: 4/13
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Infrastructure & Compute Capacity:
+  Mean Similarity: 0.4650
+  Std Deviation: 0.1142
+  Cluster Tightness: 0.8975
+  High Similarity Policies: 4/13
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Workforce Development:
+  Mean Similarity: 0.4228
+  Std Deviation: 0.1231
+  Cluster Tightness: 0.8904
+  High Similarity Policies: 4/13
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+Global Competitiveness:
+  Mean Similarity: 0.4838
+  Std Deviation: 0.1250
+  Cluster Tightness: 0.8889
+  High Similarity Policies: 4/13
+  ✓ STRONG VARIABLE - Distinct cluster detected
+
+--------------------------------------------------------------------------------
+VARIABLE OVERLAP (Correlation)
+--------------------------------------------------------------------------------
+
+R&D Investment & Incentives vs Global Competitiveness: 0.9463
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+R&D Investment & Incentives vs Workforce Development: 0.9401
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Workforce Development vs Global Competitiveness: 0.9106
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+R&D Investment & Incentives vs Infrastructure & Compute Capacity: 0.9105
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Domestic Manufacturing & Supply Chains vs SME & Startup Support: 0.9040
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Infrastructure & Compute Capacity vs SME & Startup Support: 0.8707
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Workforce Development vs Infrastructure & Compute Capacity: 0.8578
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Domestic Manufacturing & Supply Chains vs Infrastructure & Compute Capacity: 0.8536
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+Domestic Manufacturing & Supply Chains vs Global Competitiveness: 0.8150
+  ⚠ HIGH OVERLAP - Variables may be redundant
+
+R&D Investment & Incentives vs SME & Startup Support: 0.8130
+  ⚠ HIGH OVERLAP - Variables may be redundant
+

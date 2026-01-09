@@ -46,7 +46,11 @@ LEGAL_STOP_WORDS = {
     'algorithm', 'algorithmic', 'algorithms',
     # Common generic terms that appear everywhere
     'system', 'systems', 'technology', 'technologies',
-    'model', 'models', 'datum', 'data'
+    'model', 'models', 'datum', 'data',
+    # Administrative/organizational terms (not distinctive)
+    'eu', 'secretary', 'director', 'department', 'grand',
+    # Generic terms (not distinctive)
+    'force', 'element'
 }
 
 
