@@ -1,8 +1,0 @@
-TF-IDF Matrix Information
-================================================================================
-
-Policy Area: antitrust
-Number of Documents: 10
-Vocabulary Size: 1000
-Matrix Shape: (10, 1000)
-Average Similarity: 0.2952

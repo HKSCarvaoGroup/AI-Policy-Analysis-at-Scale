@@ -1,0 +1,449 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Support Next Generation Manufacturing.docx",
+    "category": "industrial_policy",
+    "processed_date": "2026-01-21T02:35:54.240588"
+  },
+  "statistics": {
+    "raw_text_length": 1271,
+    "total_tokens": 99,
+    "total_phrases": 24,
+    "unique_tokens": 79
+  },
+  "tokens": [
+    "support",
+    "generation",
+    "manufacturing",
+    "enable",
+    "wide",
+    "range",
+    "innovation",
+    "physical",
+    "world",
+    "autonomous",
+    "drone",
+    "self",
+    "drive",
+    "car",
+    "robotic",
+    "invention",
+    "terminology",
+    "exist",
+    "crucial",
+    "america",
+    "trust",
+    "ally",
+    "world",
+    "class",
+    "manufacturer",
+    "generation",
+    "robotic",
+    "related",
+    "create",
+    "opportunity",
+    "novel",
+    "capability",
+    "manufacturing",
+    "logistic",
+    "one",
+    "application",
+    "defense",
+    "national",
+    "security",
+    "federal",
+    "government",
+    "prioritize",
+    "investment",
+    "emerge",
+    "usher",
+    "industrial",
+    "renaissance",
+    "recommend",
+    "policy",
+    "actions",
+    "invest",
+    "develop",
+    "scale",
+    "foundational",
+    "translational",
+    "manufacturing",
+    "dod",
+    "doc",
+    "doe",
+    "nsf",
+    "federal",
+    "agency",
+    "small",
+    "business",
+    "innovation",
+    "research",
+    "program",
+    "small",
+    "business",
+    "transfer",
+    "program",
+    "research",
+    "grant",
+    "chips",
+    "program",
+    "stevenson",
+    "wydler",
+    "innovation",
+    "authority",
+    "iii",
+    "defense",
+    "production",
+    "transaction",
+    "authority",
+    "lead",
+    "doc",
+    "ntia",
+    "convene",
+    "industry",
+    "government",
+    "stakeholder",
+    "identify",
+    "supply",
+    "chain",
+    "challenge",
+    "american",
+    "robotic",
+    "drone",
+    "manufacturing"
+  ],
+  "phrases": [
+    "wide range",
+    "new innovation",
+    "physical world",
+    "autonomous \n drone",
+    "self drive car",
+    "trust ally",
+    "generation technology",
+    "related \n technology",
+    "novel capability",
+    "national security",
+    "\n federal government",
+    "emerge technology",
+    "new industrial renaissance",
+    "recommend policy actions",
+    "federal \n agency",
+    "research grant",
+    "title iii",
+    "defense production act",
+    "transaction authority",
+    "convene industry",
+    "government \n stakeholder",
+    "supply chain challenge",
+    "american robotic",
+    "drone manufacturing"
+  ],
+  "token_frequencies": {
+    "manufacturing": 4,
+    "innovation": 3,
+    "robotic": 3,
+    "program": 3,
+    "generation": 2,
+    "world": 2,
+    "drone": 2,
+    "defense": 2,
+    "federal": 2,
+    "government": 2,
+    "doc": 2,
+    "small": 2,
+    "business": 2,
+    "research": 2,
+    "authority": 2,
+    "support": 1,
+    "enable": 1,
+    "wide": 1,
+    "range": 1,
+    "physical": 1,
+    "autonomous": 1,
+    "self": 1,
+    "drive": 1,
+    "car": 1,
+    "invention": 1,
+    "terminology": 1,
+    "exist": 1,
+    "crucial": 1,
+    "america": 1,
+    "trust": 1,
+    "ally": 1,
+    "class": 1,
+    "manufacturer": 1,
+    "related": 1,
+    "create": 1,
+    "opportunity": 1,
+    "novel": 1,
+    "capability": 1,
+    "logistic": 1,
+    "one": 1,
+    "application": 1,
+    "national": 1,
+    "security": 1,
+    "prioritize": 1,
+    "investment": 1,
+    "emerge": 1,
+    "usher": 1,
+    "industrial": 1,
+    "renaissance": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "invest": 1,
+    "develop": 1,
+    "scale": 1,
+    "foundational": 1,
+    "translational": 1,
+    "dod": 1,
+    "doe": 1,
+    "nsf": 1,
+    "agency": 1,
+    "transfer": 1,
+    "grant": 1,
+    "chips": 1,
+    "stevenson": 1,
+    "wydler": 1,
+    "iii": 1,
+    "production": 1,
+    "transaction": 1,
+    "lead": 1,
+    "ntia": 1,
+    "convene": 1,
+    "industry": 1,
+    "stakeholder": 1,
+    "identify": 1,
+    "supply": 1,
+    "chain": 1,
+    "challenge": 1,
+    "american": 1
+  },
+  "top_tokens": [
+    {
+      "token": "manufacturing",
+      "count": 4
+    },
+    {
+      "token": "innovation",
+      "count": 3
+    },
+    {
+      "token": "robotic",
+      "count": 3
+    },
+    {
+      "token": "program",
+      "count": 3
+    },
+    {
+      "token": "generation",
+      "count": 2
+    },
+    {
+      "token": "world",
+      "count": 2
+    },
+    {
+      "token": "drone",
+      "count": 2
+    },
+    {
+      "token": "defense",
+      "count": 2
+    },
+    {
+      "token": "federal",
+      "count": 2
+    },
+    {
+      "token": "government",
+      "count": 2
+    },
+    {
+      "token": "doc",
+      "count": 2
+    },
+    {
+      "token": "small",
+      "count": 2
+    },
+    {
+      "token": "business",
+      "count": 2
+    },
+    {
+      "token": "research",
+      "count": 2
+    },
+    {
+      "token": "authority",
+      "count": 2
+    },
+    {
+      "token": "support",
+      "count": 1
+    },
+    {
+      "token": "enable",
+      "count": 1
+    },
+    {
+      "token": "wide",
+      "count": 1
+    },
+    {
+      "token": "range",
+      "count": 1
+    },
+    {
+      "token": "physical",
+      "count": 1
+    },
+    {
+      "token": "autonomous",
+      "count": 1
+    },
+    {
+      "token": "self",
+      "count": 1
+    },
+    {
+      "token": "drive",
+      "count": 1
+    },
+    {
+      "token": "car",
+      "count": 1
+    },
+    {
+      "token": "invention",
+      "count": 1
+    },
+    {
+      "token": "terminology",
+      "count": 1
+    },
+    {
+      "token": "exist",
+      "count": 1
+    },
+    {
+      "token": "crucial",
+      "count": 1
+    },
+    {
+      "token": "america",
+      "count": 1
+    },
+    {
+      "token": "trust",
+      "count": 1
+    },
+    {
+      "token": "ally",
+      "count": 1
+    },
+    {
+      "token": "class",
+      "count": 1
+    },
+    {
+      "token": "manufacturer",
+      "count": 1
+    },
+    {
+      "token": "related",
+      "count": 1
+    },
+    {
+      "token": "create",
+      "count": 1
+    },
+    {
+      "token": "opportunity",
+      "count": 1
+    },
+    {
+      "token": "novel",
+      "count": 1
+    },
+    {
+      "token": "capability",
+      "count": 1
+    },
+    {
+      "token": "logistic",
+      "count": 1
+    },
+    {
+      "token": "one",
+      "count": 1
+    },
+    {
+      "token": "application",
+      "count": 1
+    },
+    {
+      "token": "national",
+      "count": 1
+    },
+    {
+      "token": "security",
+      "count": 1
+    },
+    {
+      "token": "prioritize",
+      "count": 1
+    },
+    {
+      "token": "investment",
+      "count": 1
+    },
+    {
+      "token": "emerge",
+      "count": 1
+    },
+    {
+      "token": "usher",
+      "count": 1
+    },
+    {
+      "token": "industrial",
+      "count": 1
+    },
+    {
+      "token": "renaissance",
+      "count": 1
+    },
+    {
+      "token": "recommend",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "wide range",
+    "new innovation",
+    "physical world",
+    "autonomous \n drone",
+    "self drive car",
+    "trust ally",
+    "generation technology",
+    "related \n technology",
+    "novel capability",
+    "national security",
+    "\n federal government",
+    "emerge technology",
+    "new industrial renaissance",
+    "recommend policy actions",
+    "federal \n agency",
+    "research grant",
+    "title iii",
+    "defense production act",
+    "transaction authority",
+    "convene industry",
+    "government \n stakeholder",
+    "supply chain challenge",
+    "american robotic",
+    "drone manufacturing"
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Build Worldclass Data.docx",
+    "category": "industrial_policy",
+    "processed_date": "2026-01-21T02:35:53.209018"
+  },
+  "statistics": {
+    "raw_text_length": 2129,
+    "total_tokens": 161,
+    "total_phrases": 37,
+    "unique_tokens": 118
+  },
+  "tokens": [
+    "build",
+    "world",
+    "class",
+    "scientific",
+    "datasets",
+    "high",
+    "quality",
+    "national",
+    "strategic",
+    "asset",
+    "government",
+    "pursue",
+    "innovation",
+    "goal",
+    "capitalize",
+    "economic",
+    "benefit",
+    "country",
+    "adversary",
+    "race",
+    "ahead",
+    "amass",
+    "vast",
+    "trove",
+    "scientific",
+    "lead",
+    "creation",
+    "world",
+    "large",
+    "high",
+    "quality",
+    "ready",
+    "scientific",
+    "dataset",
+    "maintain",
+    "respect",
+    "individual",
+    "right",
+    "ensure",
+    "liberty",
+    "privacy",
+    "confidentiality",
+    "protection",
+    "recommend",
+    "policy",
+    "actions",
+    "national",
+    "science",
+    "council",
+    "nstc",
+    "subcommittee",
+    "recommendation",
+    "minimum",
+    "quality",
+    "standard",
+    "biological",
+    "material",
+    "science",
+    "chemical",
+    "physical",
+    "scientific",
+    "modality",
+    "model",
+    "training",
+    "promulgate",
+    "omb",
+    "information",
+    "protection",
+    "statistical",
+    "efficiency",
+    "presumption",
+    "accessibility",
+    "expand",
+    "secure",
+    "access",
+    "lower",
+    "barrier",
+    "break",
+    "silos",
+    "access",
+    "federal",
+    "ultimately",
+    "facilitate",
+    "improve",
+    "evidence",
+    "build",
+    "statistical",
+    "agency",
+    "protect",
+    "inappropriate",
+    "access",
+    "secure",
+    "compute",
+    "environment",
+    "nsf",
+    "doe",
+    "enable",
+    "secure",
+    "case",
+    "control",
+    "access",
+    "restricted",
+    "federal",
+    "create",
+    "online",
+    "portal",
+    "nsf",
+    "national",
+    "secure",
+    "service",
+    "nsds",
+    "demonstration",
+    "project",
+    "public",
+    "federal",
+    "agency",
+    "door",
+    "case",
+    "involve",
+    "control",
+    "access",
+    "restricted",
+    "federal",
+    "explore",
+    "creation",
+    "genome",
+    "sequence",
+    "program",
+    "life",
+    "federal",
+    "land",
+    "lead",
+    "nstc",
+    "member",
+    "agriculture",
+    "doe",
+    "nih",
+    "nsf",
+    "interior",
+    "cooperative",
+    "ecosystem",
+    "studies",
+    "units",
+    "collaborate",
+    "development",
+    "initiative",
+    "genome",
+    "sequence",
+    "program",
+    "life",
+    "federal",
+    "land",
+    "biological",
+    "domain",
+    "valuable",
+    "resource",
+    "train",
+    "future",
+    "biological",
+    "foundation",
+    "model"
+  ],
+  "phrases": [
+    "national strategic asset",
+    "ai innovation goal",
+    "technology economic benefit",
+    "\n country",
+    "vast \n trove",
+    "scientific datum",
+    "united states",
+    "individual right",
+    "civil liberty",
+    "confidentiality \n protection",
+    "recommend policy actions",
+    "ai subcommittee",
+    "material science",
+    "scientific data modality",
+    "omb regulation",
+    "secure access",
+    "federal datum",
+    "\n improve use",
+    "statistical agency",
+    "confidential datum",
+    "inappropriate access",
+    "ai use case",
+    "control access",
+    "restricted federal datum",
+    "online portal",
+    "public federal agency",
+    "\n door",
+    "ai use case",
+    "control access",
+    "genome sequence program",
+    "federal land",
+    "u.s. \n department",
+    "genome sequence program",
+    "federal land",
+    "biological domain",
+    "new datum",
+    "\n valuable resource"
+  ],
+  "token_frequencies": {
+    "federal": 6,
+    "access": 5,
+    "scientific": 4,
+    "secure": 4,
+    "quality": 3,
+    "national": 3,
+    "biological": 3,
+    "nsf": 3,
+    "build": 2,
+    "world": 2,
+    "high": 2,
+    "lead": 2,
+    "creation": 2,
+    "protection": 2,
+    "science": 2,
+    "nstc": 2,
+    "model": 2,
+    "statistical": 2,
+    "agency": 2,
+    "doe": 2,
+    "case": 2,
+    "control": 2,
+    "restricted": 2,
+    "genome": 2,
+    "sequence": 2,
+    "program": 2,
+    "life": 2,
+    "land": 2,
+    "class": 1,
+    "datasets": 1,
+    "strategic": 1,
+    "asset": 1,
+    "government": 1,
+    "pursue": 1,
+    "innovation": 1,
+    "goal": 1,
+    "capitalize": 1,
+    "economic": 1,
+    "benefit": 1,
+    "country": 1,
+    "adversary": 1,
+    "race": 1,
+    "ahead": 1,
+    "amass": 1,
+    "vast": 1,
+    "trove": 1,
+    "large": 1,
+    "ready": 1,
+    "dataset": 1,
+    "maintain": 1,
+    "respect": 1,
+    "individual": 1,
+    "right": 1,
+    "ensure": 1,
+    "liberty": 1,
+    "privacy": 1,
+    "confidentiality": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "council": 1,
+    "subcommittee": 1,
+    "recommendation": 1,
+    "minimum": 1,
+    "standard": 1,
+    "material": 1,
+    "chemical": 1,
+    "physical": 1,
+    "modality": 1,
+    "training": 1,
+    "promulgate": 1,
+    "omb": 1,
+    "information": 1,
+    "efficiency": 1,
+    "presumption": 1,
+    "accessibility": 1,
+    "expand": 1,
+    "lower": 1,
+    "barrier": 1,
+    "break": 1,
+    "silos": 1,
+    "ultimately": 1,
+    "facilitate": 1,
+    "improve": 1,
+    "evidence": 1,
+    "protect": 1,
+    "inappropriate": 1,
+    "compute": 1,
+    "environment": 1,
+    "enable": 1,
+    "create": 1,
+    "online": 1,
+    "portal": 1,
+    "service": 1,
+    "nsds": 1,
+    "demonstration": 1,
+    "project": 1,
+    "public": 1,
+    "door": 1,
+    "involve": 1,
+    "explore": 1,
+    "member": 1,
+    "agriculture": 1,
+    "nih": 1,
+    "interior": 1,
+    "cooperative": 1,
+    "ecosystem": 1,
+    "studies": 1,
+    "units": 1,
+    "collaborate": 1,
+    "development": 1,
+    "initiative": 1,
+    "domain": 1,
+    "valuable": 1,
+    "resource": 1,
+    "train": 1,
+    "future": 1,
+    "foundation": 1
+  },
+  "top_tokens": [
+    {
+      "token": "federal",
+      "count": 6
+    },
+    {
+      "token": "access",
+      "count": 5
+    },
+    {
+      "token": "scientific",
+      "count": 4
+    },
+    {
+      "token": "secure",
+      "count": 4
+    },
+    {
+      "token": "quality",
+      "count": 3
+    },
+    {
+      "token": "national",
+      "count": 3
+    },
+    {
+      "token": "biological",
+      "count": 3
+    },
+    {
+      "token": "nsf",
+      "count": 3
+    },
+    {
+      "token": "build",
+      "count": 2
+    },
+    {
+      "token": "world",
+      "count": 2
+    },
+    {
+      "token": "high",
+      "count": 2
+    },
+    {
+      "token": "lead",
+      "count": 2
+    },
+    {
+      "token": "creation",
+      "count": 2
+    },
+    {
+      "token": "protection",
+      "count": 2
+    },
+    {
+      "token": "science",
+      "count": 2
+    },
+    {
+      "token": "nstc",
+      "count": 2
+    },
+    {
+      "token": "model",
+      "count": 2
+    },
+    {
+      "token": "statistical",
+      "count": 2
+    },
+    {
+      "token": "agency",
+      "count": 2
+    },
+    {
+      "token": "doe",
+      "count": 2
+    },
+    {
+      "token": "case",
+      "count": 2
+    },
+    {
+      "token": "control",
+      "count": 2
+    },
+    {
+      "token": "restricted",
+      "count": 2
+    },
+    {
+      "token": "genome",
+      "count": 2
+    },
+    {
+      "token": "sequence",
+      "count": 2
+    },
+    {
+      "token": "program",
+      "count": 2
+    },
+    {
+      "token": "life",
+      "count": 2
+    },
+    {
+      "token": "land",
+      "count": 2
+    },
+    {
+      "token": "class",
+      "count": 1
+    },
+    {
+      "token": "datasets",
+      "count": 1
+    },
+    {
+      "token": "strategic",
+      "count": 1
+    },
+    {
+      "token": "asset",
+      "count": 1
+    },
+    {
+      "token": "government",
+      "count": 1
+    },
+    {
+      "token": "pursue",
+      "count": 1
+    },
+    {
+      "token": "innovation",
+      "count": 1
+    },
+    {
+      "token": "goal",
+      "count": 1
+    },
+    {
+      "token": "capitalize",
+      "count": 1
+    },
+    {
+      "token": "economic",
+      "count": 1
+    },
+    {
+      "token": "benefit",
+      "count": 1
+    },
+    {
+      "token": "country",
+      "count": 1
+    },
+    {
+      "token": "adversary",
+      "count": 1
+    },
+    {
+      "token": "race",
+      "count": 1
+    },
+    {
+      "token": "ahead",
+      "count": 1
+    },
+    {
+      "token": "amass",
+      "count": 1
+    },
+    {
+      "token": "vast",
+      "count": 1
+    },
+    {
+      "token": "trove",
+      "count": 1
+    },
+    {
+      "token": "large",
+      "count": 1
+    },
+    {
+      "token": "ready",
+      "count": 1
+    },
+    {
+      "token": "dataset",
+      "count": 1
+    },
+    {
+      "token": "maintain",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "national strategic asset",
+    "ai innovation goal",
+    "technology economic benefit",
+    "\n country",
+    "vast \n trove",
+    "scientific datum",
+    "united states",
+    "individual right",
+    "civil liberty",
+    "confidentiality \n protection",
+    "recommend policy actions",
+    "ai subcommittee",
+    "material science",
+    "scientific data modality",
+    "omb regulation",
+    "secure access",
+    "federal datum",
+    "\n improve use",
+    "statistical agency",
+    "confidential datum",
+    "inappropriate access",
+    "ai use case",
+    "control access",
+    "restricted federal datum",
+    "online portal",
+    "public federal agency",
+    "\n door",
+    "ai use case",
+    "control access",
+    "genome sequence program",
+    "federal land",
+    "u.s. \n department",
+    "genome sequence program",
+    "federal land",
+    "biological domain",
+    "new datum",
+    "\n valuable resource"
+  ]
+}

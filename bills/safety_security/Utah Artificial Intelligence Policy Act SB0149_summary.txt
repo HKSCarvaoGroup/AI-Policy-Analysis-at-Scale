@@ -1,0 +1,132 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: Utah Artificial Intelligence Policy Act SB0149
+================================================================================
+
+Document Information:
+  Title: Utah Artificial Intelligence Policy Act SB0149
+  Category: safety_security
+  Processed: 2026-01-21 02:36:49
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 7,545 characters
+Total tokens: 458
+Unique tokens: 198
+Total phrases: 106
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. office                         (28 occurrences)
+ 2. participant                    (23 occurrences)
+ 3. regulatory                     (19 occurrences)
+ 4. laboratory                     (18 occurrences)
+ 5. learn                          (15 occurrences)
+ 6. mitigation                     (14 occurrences)
+ 7. participation                  (11 occurrences)
+ 8. agreement                      (11 occurrences)
+ 9. program                        (8 occurrences)
+10. state                          (8 occurrences)
+11. relevant                       (8 occurrences)
+12. agency                         (7 occurrences)
+13. applicant                      (7 occurrences)
+14. risk                           (6 occurrences)
+15. policy                         (5 occurrences)
+16. term                           (5 occurrences)
+17. enact                          (5 occurrences)
+18. read                           (5 occurrences)
+19. testing                        (4 occurrences)
+20. grant                          (4 occurrences)
+21. agenda                         (4 occurrences)
+22. receive                        (4 occurrences)
+23. participate                    (4 occurrences)
+24. demonstrate                    (4 occurrences)
+25. consumer                       (3 occurrences)
+26. propose                        (3 occurrences)
+27. consult                        (3 occurrences)
+28. expertise                      (3 occurrences)
+29. application                    (3 occurrences)
+30. procedure                      (3 occurrences)
+31. identify                       (3 occurrences)
+32. criterion                      (3 occurrences)
+33. meet                           (3 occurrences)
+34. eligibility                    (3 occurrences)
+35. limitation                     (3 occurrences)
+36. extension                      (3 occurrences)
+37. initial                        (3 occurrences)
+38. month                          (3 occurrences)
+39. period                         (3 occurrences)
+40. create                         (2 occurrences)
+41. liability                      (2 occurrences)
+42. violate                        (2 occurrences)
+43. temporary                      (2 occurrences)
+44. impact                         (2 occurrences)
+45. assess                         (2 occurrences)
+46. purpose                        (2 occurrences)
+47. benefit                        (2 occurrences)
+48. evaluate                       (2 occurrences)
+49. potential                      (2 occurrences)
+50. specific                       (2 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. artificial intelligence amendment
+ 2. highlighted provisions
+ 3. define term
+ 4. artificial intelligence
+ 5. artificial intelligence policy
+ 6. temporary mitigation
+ 7. regulatory impact
+ 8. ai pilot testing
+ 9. regulated occupation
+10. office rulemake authority
+11. ai program
+12. regulatory exemption
+13. learn laboratory
+14. policy implication
+15. state regulatory framework
+16. artificial intelligence technology
+17. current potential
+18. propose regulation
+19. artificial intelligence technology
+20. artificial intelligence company
+21. artificial 
+ intelligence
+22. learn agenda
+23. learn laboratory
+24. specific area
+25. artificial intelligence policy
+26. learn agenda
+27. relevant agency
+28. industry leader
+29. iii academic institution
+30. iv key stakeholder
+31. relevant knowledge
+32. 
+ learn laboratory
+33. learn laboratory
+34. 
+ purpose
+35. learn laboratory
+36. learn laboratory
+37. learn agenda
+38. learn agenda
+39. c factor
+40. learning 
+ laboratory
+41. learn laboratory
+42. regulatory mitigation agreement
+43. 1 participant
+44. artificial intelligence technology
+45. 
+ state
+46. regulatory mitigation
+47. temporary basis
+48. regulatory mitigation
+49. regulatory mitigation agreement
+50. relevant agency

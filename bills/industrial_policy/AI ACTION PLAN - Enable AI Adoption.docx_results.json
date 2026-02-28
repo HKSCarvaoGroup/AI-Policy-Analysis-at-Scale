@@ -1,0 +1,578 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Enable AI Adoption.docx",
+    "category": "industrial_policy",
+    "processed_date": "2026-01-21T02:35:53.761819"
+  },
+  "statistics": {
+    "raw_text_length": 2207,
+    "total_tokens": 163,
+    "total_phrases": 31,
+    "unique_tokens": 130
+  },
+  "tokens": [
+    "enable",
+    "adoption",
+    "today",
+    "bottleneck",
+    "harness",
+    "potential",
+    "necessarily",
+    "availability",
+    "model",
+    "tool",
+    "application",
+    "limited",
+    "slow",
+    "adoption",
+    "particularly",
+    "large",
+    "established",
+    "organization",
+    "america",
+    "critical",
+    "sector",
+    "healthcare",
+    "especially",
+    "slow",
+    "adopt",
+    "variety",
+    "factor",
+    "distrust",
+    "lack",
+    "understanding",
+    "complex",
+    "regulatory",
+    "landscape",
+    "lack",
+    "clear",
+    "governance",
+    "risk",
+    "mitigation",
+    "standard",
+    "coordinated",
+    "federal",
+    "effort",
+    "beneficial",
+    "dynamic",
+    "try",
+    "culture",
+    "american",
+    "industry",
+    "recommend",
+    "policy",
+    "actions",
+    "regulatory",
+    "sandbox",
+    "centers",
+    "excellence",
+    "country",
+    "researcher",
+    "startup",
+    "enterprise",
+    "rapidly",
+    "deploy",
+    "test",
+    "tool",
+    "commit",
+    "open",
+    "sharing",
+    "result",
+    "effort",
+    "enable",
+    "regulatory",
+    "agency",
+    "food",
+    "drug",
+    "fda",
+    "securities",
+    "exchange",
+    "commission",
+    "support",
+    "doc",
+    "evaluation",
+    "initiative",
+    "nist",
+    "launch",
+    "domain",
+    "specific",
+    "effort",
+    "healthcare",
+    "energy",
+    "agriculture",
+    "lead",
+    "nist",
+    "doc",
+    "convene",
+    "broad",
+    "range",
+    "public",
+    "private",
+    "academic",
+    "stakeholder",
+    "accelerate",
+    "development",
+    "adoption",
+    "national",
+    "standard",
+    "measure",
+    "increase",
+    "productivity",
+    "realistic",
+    "task",
+    "domain",
+    "lead",
+    "defense",
+    "dod",
+    "coordination",
+    "office",
+    "national",
+    "odni",
+    "regularly",
+    "update",
+    "joint",
+    "dod",
+    "community",
+    "ic",
+    "assessment",
+    "comparative",
+    "level",
+    "adoption",
+    "tool",
+    "competitor",
+    "adversary",
+    "national",
+    "security",
+    "approach",
+    "continuous",
+    "adaptation",
+    "dod",
+    "ic",
+    "respective",
+    "adoption",
+    "initiative",
+    "base",
+    "net",
+    "assessment",
+    "prioritize",
+    "collect",
+    "distribute",
+    "foreign",
+    "frontier",
+    "project",
+    "national",
+    "security",
+    "implication",
+    "collaboration",
+    "ic",
+    "energy",
+    "doe",
+    "caisi",
+    "doc",
+    "national",
+    "security",
+    "council",
+    "nsc",
+    "ostp"
+  ],
+  "phrases": [
+    "ai adoption",
+    "ai potential",
+    "limited slow adoption",
+    "large established organization",
+    "critical sector",
+    "complex regulatory landscape",
+    "clear \n governance",
+    "risk mitigation standard",
+    "coordinated federal effort",
+    "dynamic try culture",
+    "american industry",
+    "recommend policy actions",
+    "ai centers",
+    "establish enterprise",
+    "regulatory agency",
+    "food drug administration",
+    "broad range",
+    "national standard",
+    "ai system",
+    "realistic task",
+    "national intelligence",
+    "comparative level",
+    "ai tool",
+    "united states",
+    "\n competitor",
+    "\n approach",
+    "continuous adaptation",
+    "ai net assessment",
+    "prioritize collect",
+    "national security implication",
+    "national security council"
+  ],
+  "token_frequencies": {
+    "adoption": 5,
+    "national": 5,
+    "tool": 3,
+    "regulatory": 3,
+    "effort": 3,
+    "doc": 3,
+    "dod": 3,
+    "ic": 3,
+    "security": 3,
+    "enable": 2,
+    "slow": 2,
+    "healthcare": 2,
+    "lack": 2,
+    "standard": 2,
+    "initiative": 2,
+    "nist": 2,
+    "domain": 2,
+    "energy": 2,
+    "lead": 2,
+    "assessment": 2,
+    "today": 1,
+    "bottleneck": 1,
+    "harness": 1,
+    "potential": 1,
+    "necessarily": 1,
+    "availability": 1,
+    "model": 1,
+    "application": 1,
+    "limited": 1,
+    "particularly": 1,
+    "large": 1,
+    "established": 1,
+    "organization": 1,
+    "america": 1,
+    "critical": 1,
+    "sector": 1,
+    "especially": 1,
+    "adopt": 1,
+    "variety": 1,
+    "factor": 1,
+    "distrust": 1,
+    "understanding": 1,
+    "complex": 1,
+    "landscape": 1,
+    "clear": 1,
+    "governance": 1,
+    "risk": 1,
+    "mitigation": 1,
+    "coordinated": 1,
+    "federal": 1,
+    "beneficial": 1,
+    "dynamic": 1,
+    "try": 1,
+    "culture": 1,
+    "american": 1,
+    "industry": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "sandbox": 1,
+    "centers": 1,
+    "excellence": 1,
+    "country": 1,
+    "researcher": 1,
+    "startup": 1,
+    "enterprise": 1,
+    "rapidly": 1,
+    "deploy": 1,
+    "test": 1,
+    "commit": 1,
+    "open": 1,
+    "sharing": 1,
+    "result": 1,
+    "agency": 1,
+    "food": 1,
+    "drug": 1,
+    "fda": 1,
+    "securities": 1,
+    "exchange": 1,
+    "commission": 1,
+    "support": 1,
+    "evaluation": 1,
+    "launch": 1,
+    "specific": 1,
+    "agriculture": 1,
+    "convene": 1,
+    "broad": 1,
+    "range": 1,
+    "public": 1,
+    "private": 1,
+    "academic": 1,
+    "stakeholder": 1,
+    "accelerate": 1,
+    "development": 1,
+    "measure": 1,
+    "increase": 1,
+    "productivity": 1,
+    "realistic": 1,
+    "task": 1,
+    "defense": 1,
+    "coordination": 1,
+    "office": 1,
+    "odni": 1,
+    "regularly": 1,
+    "update": 1,
+    "joint": 1,
+    "community": 1,
+    "comparative": 1,
+    "level": 1,
+    "competitor": 1,
+    "adversary": 1,
+    "approach": 1,
+    "continuous": 1,
+    "adaptation": 1,
+    "respective": 1,
+    "base": 1,
+    "net": 1,
+    "prioritize": 1,
+    "collect": 1,
+    "distribute": 1,
+    "foreign": 1,
+    "frontier": 1,
+    "project": 1,
+    "implication": 1,
+    "collaboration": 1,
+    "doe": 1,
+    "caisi": 1,
+    "council": 1,
+    "nsc": 1,
+    "ostp": 1
+  },
+  "top_tokens": [
+    {
+      "token": "adoption",
+      "count": 5
+    },
+    {
+      "token": "national",
+      "count": 5
+    },
+    {
+      "token": "tool",
+      "count": 3
+    },
+    {
+      "token": "regulatory",
+      "count": 3
+    },
+    {
+      "token": "effort",
+      "count": 3
+    },
+    {
+      "token": "doc",
+      "count": 3
+    },
+    {
+      "token": "dod",
+      "count": 3
+    },
+    {
+      "token": "ic",
+      "count": 3
+    },
+    {
+      "token": "security",
+      "count": 3
+    },
+    {
+      "token": "enable",
+      "count": 2
+    },
+    {
+      "token": "slow",
+      "count": 2
+    },
+    {
+      "token": "healthcare",
+      "count": 2
+    },
+    {
+      "token": "lack",
+      "count": 2
+    },
+    {
+      "token": "standard",
+      "count": 2
+    },
+    {
+      "token": "initiative",
+      "count": 2
+    },
+    {
+      "token": "nist",
+      "count": 2
+    },
+    {
+      "token": "domain",
+      "count": 2
+    },
+    {
+      "token": "energy",
+      "count": 2
+    },
+    {
+      "token": "lead",
+      "count": 2
+    },
+    {
+      "token": "assessment",
+      "count": 2
+    },
+    {
+      "token": "today",
+      "count": 1
+    },
+    {
+      "token": "bottleneck",
+      "count": 1
+    },
+    {
+      "token": "harness",
+      "count": 1
+    },
+    {
+      "token": "potential",
+      "count": 1
+    },
+    {
+      "token": "necessarily",
+      "count": 1
+    },
+    {
+      "token": "availability",
+      "count": 1
+    },
+    {
+      "token": "model",
+      "count": 1
+    },
+    {
+      "token": "application",
+      "count": 1
+    },
+    {
+      "token": "limited",
+      "count": 1
+    },
+    {
+      "token": "particularly",
+      "count": 1
+    },
+    {
+      "token": "large",
+      "count": 1
+    },
+    {
+      "token": "established",
+      "count": 1
+    },
+    {
+      "token": "organization",
+      "count": 1
+    },
+    {
+      "token": "america",
+      "count": 1
+    },
+    {
+      "token": "critical",
+      "count": 1
+    },
+    {
+      "token": "sector",
+      "count": 1
+    },
+    {
+      "token": "especially",
+      "count": 1
+    },
+    {
+      "token": "adopt",
+      "count": 1
+    },
+    {
+      "token": "variety",
+      "count": 1
+    },
+    {
+      "token": "factor",
+      "count": 1
+    },
+    {
+      "token": "distrust",
+      "count": 1
+    },
+    {
+      "token": "understanding",
+      "count": 1
+    },
+    {
+      "token": "complex",
+      "count": 1
+    },
+    {
+      "token": "landscape",
+      "count": 1
+    },
+    {
+      "token": "clear",
+      "count": 1
+    },
+    {
+      "token": "governance",
+      "count": 1
+    },
+    {
+      "token": "risk",
+      "count": 1
+    },
+    {
+      "token": "mitigation",
+      "count": 1
+    },
+    {
+      "token": "coordinated",
+      "count": 1
+    },
+    {
+      "token": "federal",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "ai adoption",
+    "ai potential",
+    "limited slow adoption",
+    "large established organization",
+    "critical sector",
+    "complex regulatory landscape",
+    "clear \n governance",
+    "risk mitigation standard",
+    "coordinated federal effort",
+    "dynamic try culture",
+    "american industry",
+    "recommend policy actions",
+    "ai centers",
+    "establish enterprise",
+    "regulatory agency",
+    "food drug administration",
+    "broad range",
+    "national standard",
+    "ai system",
+    "realistic task",
+    "national intelligence",
+    "comparative level",
+    "ai tool",
+    "united states",
+    "\n competitor",
+    "\n approach",
+    "continuous adaptation",
+    "ai net assessment",
+    "prioritize collect",
+    "national security implication",
+    "national security council"
+  ]
+}

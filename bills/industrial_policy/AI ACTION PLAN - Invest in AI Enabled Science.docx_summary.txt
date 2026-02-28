@@ -1,0 +1,117 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Invest in AI Enabled Science.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Invest in AI Enabled Science.docx
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:53
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,869 characters
+Total tokens: 146
+Unique tokens: 109
+Total phrases: 34
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. scientific                     (7 occurrences)
+ 2. science                        (5 occurrences)
+ 3. enable                         (4 occurrences)
+ 4. research                       (4 occurrences)
+ 5. model                          (3 occurrences)
+ 6. engineering                    (3 occurrences)
+ 7. researcher                     (3 occurrences)
+ 8. dataset                        (3 occurrences)
+ 9. invest                         (2 occurrences)
+10. transform                      (2 occurrences)
+11. material                       (2 occurrences)
+12. promise                        (2 occurrences)
+13. advancement                    (2 occurrences)
+14. infrastructure                 (2 occurrences)
+15. scale                          (2 occurrences)
+16. experimentation                (2 occurrences)
+17. support                        (2 occurrences)
+18. doe                            (2 occurrences)
+19. federal                        (2 occurrences)
+20. fund                           (2 occurrences)
+21. non                            (2 occurrences)
+22. like                           (1 occurrences)
+23. domain                         (1 occurrences)
+24. generate                       (1 occurrences)
+25. protein                        (1 occurrences)
+26. structure                      (1 occurrences)
+27. novel                          (1 occurrences)
+28. increasingly                   (1 occurrences)
+29. powerful                       (1 occurrences)
+30. general                        (1 occurrences)
+31. purpose                        (1 occurrences)
+32. formulate                      (1 occurrences)
+33. hypothesis                     (1 occurrences)
+34. design                         (1 occurrences)
+35. experiment                     (1 occurrences)
+36. nascent                        (1 occurrences)
+37. capability                     (1 occurrences)
+38. accelerate                     (1 occurrences)
+39. critical                       (1 occurrences)
+40. change                         (1 occurrences)
+41. way                            (1 occurrences)
+42. conduct                        (1 occurrences)
+43. prediction                     (1 occurrences)
+44. little                         (1 occurrences)
+45. scientist                      (1 occurrences)
+46. increase                       (1 occurrences)
+47. basic                          (1 occurrences)
+48. today                          (1 occurrences)
+49. labor                          (1 occurrences)
+50. intensive                      (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. ai enable science
+ 2. ai system
+ 3. protein structure
+ 4. novel material
+ 5. formulate 
+ hypothesis
+ 6. nascent capability
+ 7. scientific advancement
+ 8. critical 
+ change
+ 9. ai enable prediction
+10. little use
+11. basic science
+12. ai era
+13. industrial scale enterprise
+14. new infrastructure
+15. new kind
+16. scientific 
+ organization
+17. recommend policy actions
+18. federal partner
+19. scientific field
+20. material science
+21. private sector
+22. federal agency
+23. research 
+ institution
+24. focused research organizations
+25. similar entity
+26. emerge technology
+27. fundamental scientific advancement
+28. incentivize researcher
+29. high quality dataset
+30. scientific engineering dataset
+31. 
+ researcher
+32. prior fund effort
+33. new 
+ project
+34. ai model

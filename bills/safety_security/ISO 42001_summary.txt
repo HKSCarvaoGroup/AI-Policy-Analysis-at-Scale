@@ -1,0 +1,131 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: ISO 42001
+================================================================================
+
+Document Information:
+  Title: ISO 42001
+  Category: safety_security
+  Processed: 2026-01-21 02:36:41
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 120,876 characters
+Total tokens: 7,364
+Unique tokens: 1,106
+Total phrases: 1,863
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. organization                   (367 occurrences)
+ 2. management                     (164 occurrences)
+ 3. control                        (132 occurrences)
+ 4. information                    (128 occurrences)
+ 5. risk                           (123 occurrences)
+ 6. objective                      (114 occurrences)
+ 7. impact                         (106 occurrences)
+ 8. process                        (92 occurrences)
+ 9. party                          (67 occurrences)
+10. relate                         (66 occurrences)
+11. resource                       (66 occurrences)
+12. implementation                 (65 occurrences)
+13. development                    (65 occurrences)
+14. iso                            (64 occurrences)
+15. guidance                       (64 occurrences)
+16. note                           (64 occurrences)
+17. ensure                         (61 occurrences)
+18. assessment                     (60 occurrences)
+19. need                           (56 occurrences)
+20. policy                         (56 occurrences)
+21. life                           (56 occurrences)
+22. cycle                          (54 occurrences)
+23. individual                     (54 occurrences)
+24. result                         (53 occurrences)
+25. define                         (52 occurrences)
+26. performance                    (51 occurrences)
+27. relevant                       (50 occurrences)
+28. iec                            (48 occurrences)
+29. consider                       (47 occurrences)
+30. interested                     (45 occurrences)
+31. specific                       (44 occurrences)
+32. responsible                    (44 occurrences)
+33. documentation                  (43 occurrences)
+34. role                           (42 occurrences)
+35. change                         (42 occurrences)
+36. intend                         (38 occurrences)
+37. entry                          (38 occurrences)
+38. operation                      (37 occurrences)
+39. design                         (36 occurrences)
+40. security                       (36 occurrences)
+41. necessary                      (36 occurrences)
+42. context                        (34 occurrences)
+43. group                          (34 occurrences)
+44. criterion                      (34 occurrences)
+45. plan                           (34 occurrences)
+46. human                          (32 occurrences)
+47. appropriate                    (32 occurrences)
+48. develop                        (31 occurrences)
+49. assess                         (30 occurrences)
+50. example                        (29 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. artificial 
+ intelligence
+ 2. information technology
+ 3. main economic driver
+ 4. certain 
+ application
+ 5. societal challenge
+ 6. come year
+ 7. ai system
+ 8. specific consideration
+ 9. automatic decision making
+10. specific management
+11. classical system
+12. data analysis
+13. machine learning
+14. human cod logic
+15. application opportunity
+16. ai system
+17. 
+ system
+18. ai system
+19. continuous learning
+20. special consideration
+21. responsible use
+22. change behaviour
+23. ai management system
+24. certain feature
+25. different safeguard
+26. additional concern
+27. ai management system
+28. exist management structure
+29. strategic decision
+30. interested party
+31. use case
+32. appropriate balance
+33. governance mechanism
+34. risk base approach
+35. appropriate level
+36. organization scope
+37. influence factor
+38. ai management system
+39. organization process
+40. specific issue
+41. information system
+42. crucial example
+43. management process
+44. organizational objective
+45. interested party
+46. organizational policy
+47. ai system
+48. datum quality
+49. ai system
+50. life 
+ cycle

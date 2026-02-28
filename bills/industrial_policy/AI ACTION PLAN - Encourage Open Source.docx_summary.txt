@@ -1,0 +1,115 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Encourage Open Source.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Encourage Open Source.docx
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:53
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 2,590 characters
+Total tokens: 219
+Unique tokens: 139
+Total phrases: 33
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. open                           (11 occurrences)
+ 2. model                          (11 occurrences)
+ 3. research                       (6 occurrences)
+ 4. weight                         (5 occurrences)
+ 5. source                         (4 occurrences)
+ 6. government                     (4 occurrences)
+ 7. academic                       (4 occurrences)
+ 8. lead                           (4 occurrences)
+ 9. market                         (4 occurrences)
+10. national                       (4 occurrences)
+11. value                          (3 occurrences)
+12. startup                        (3 occurrences)
+13. business                       (3 occurrences)
+14. access                         (3 occurrences)
+15. federal                        (3 occurrences)
+16. financial                      (3 occurrences)
+17. compute                        (3 occurrences)
+18. resource                       (3 occurrences)
+19. nairr                          (3 occurrences)
+20. developer                      (2 occurrences)
+21. world                          (2 occurrences)
+22. closed                         (2 occurrences)
+23. adoption                       (2 occurrences)
+24. ensure                         (2 occurrences)
+25. america                        (2 occurrences)
+26. large                          (2 occurrences)
+27. scale                          (2 occurrences)
+28. computing                      (2 occurrences)
+29. company                        (2 occurrences)
+30. doc                            (2 occurrences)
+31. ostp                           (2 occurrences)
+32. foundation                     (2 occurrences)
+33. pilot                          (2 occurrences)
+34. increase                       (2 occurrences)
+35. encourage                      (1 occurrences)
+36. freely                         (1 occurrences)
+37. available                      (1 occurrences)
+38. download                       (1 occurrences)
+39. modify                         (1 occurrences)
+40. distribute                     (1 occurrences)
+41. way                            (1 occurrences)
+42. unique                         (1 occurrences)
+43. innovation                     (1 occurrences)
+44. flexibly                       (1 occurrences)
+45. dependent                      (1 occurrences)
+46. provider                       (1 occurrences)
+47. benefit                        (1 occurrences)
+48. commercial                     (1 occurrences)
+49. sensitive                      (1 occurrences)
+50. send                           (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. open source
+ 2. open weight ai
+ 3. unique value
+ 4. closed model provider
+ 5. commercial government adoption
+ 6. sensitive datum
+ 7. close model vendor
+ 8. academic research
+ 9. 
+ weight
+10. open model
+11. american 
+ value
+12. global standard
+13. academic research
+14. geostrategic value
+15. open closed model
+16. 
+ federal government
+17. supportive environment
+18. open model
+19. financial market
+20. large scale compute
+21. long term contract
+22. budgetary reach
+23. 
+ good
+24. financial market
+25. federal government
+26. 
+ maturation
+27. healthy financial market
+28. lead technology company
+29. software resource
+30. nairr pilot
+31. increase number
+32. critical ai resource
+33. ai breakthrough

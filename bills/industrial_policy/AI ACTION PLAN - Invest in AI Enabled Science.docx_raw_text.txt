@@ -1,0 +1,30 @@
+Invest in AI-Enabled Science
+Like many other domains, science itself will be transformed by AI. AI systems can
+already generate models of protein structures, novel materials, and much else.
+Increasingly powerful general-purpose models show promise in formulating
+hypotheses and designing experiments. These nascent capabilities promise to
+accelerate scientific advancement. They will only do so, however, with critical
+changes in the way science is conducted, including the enabling scientific
+infrastructure. AI-enabled predictions are of little use if scientists cannot also
+increase the scale of experimentation. Basic science today is often a
+labor-intensive process; the AI era will require more scientific and engineering
+research to transform theories into industrial-scale enterprises. This, in turn, will
+necessitate new infrastructure and support of new kinds of scientific
+organizations.
+Recommended Policy Actions
+• Through NSF, DOE, NIST at DOC, and other Federal partners, invest in
+automated cloud-enabled labs for a range of scientific fields, including
+engineering, materials science, chemistry, biology, and neuroscience, built
+by, as appropriate, the private sector, Federal agencies, and research
+institutions in coordination and collaboration with DOE National
+Laboratories.
+• Use long-term agreements to support Focused-Research Organizations or
+other similar entities using AI and other emerging technologies to make
+fundamental scientific advancements.
+• Incentivize researchers to release more high-quality datasets publicly by
+considering the impact of scientific and engineering datasets from a
+researchers’ prior funded efforts in the review of proposals for new
+projects.
+• Require federally funded researchers to disclose non-proprietary,
+non-sensitive datasets that are used by AI models during the course of
+research and experimentation.

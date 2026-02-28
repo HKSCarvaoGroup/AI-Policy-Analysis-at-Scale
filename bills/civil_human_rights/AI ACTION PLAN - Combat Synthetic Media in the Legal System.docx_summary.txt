@@ -1,0 +1,104 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Combat Synthetic Media in the Legal System.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Combat Synthetic Media in the Legal System.docx
+  Category: civil_human_rights
+  Processed: 2026-01-21 02:35:43
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,308 characters
+Total tokens: 108
+Unique tokens: 82
+Total phrases: 24
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. deepfake                       (5 occurrences)
+ 2. evidence                       (5 occurrences)
+ 3. legal                          (3 occurrences)
+ 4. lead                           (3 occurrences)
+ 5. rules                          (3 occurrences)
+ 6. medium                         (2 occurrences)
+ 7. trump                          (2 occurrences)
+ 8. need                           (2 occurrences)
+ 9. challenge                      (2 occurrences)
+10. justice                        (2 occurrences)
+11. policy                         (2 occurrences)
+12. nist                           (2 occurrences)
+13. forensic                       (2 occurrences)
+14. formal                         (2 occurrences)
+15. doj                            (2 occurrences)
+16. propose                        (2 occurrences)
+17. federal                        (2 occurrences)
+18. combat                         (1 occurrences)
+19. synthetic                      (1 occurrences)
+20. risk                           (1 occurrences)
+21. apparent                       (1 occurrences)
+22. americans                      (1 occurrences)
+23. malicious                      (1 occurrences)
+24. audio                          (1 occurrences)
+25. recording                      (1 occurrences)
+26. video                          (1 occurrences)
+27. photo                          (1 occurrences)
+28. president                      (1 occurrences)
+29. sign                           (1 occurrences)
+30. champion                       (1 occurrences)
+31. lady                           (1 occurrences)
+32. melania                        (1 occurrences)
+33. intend                         (1 occurrences)
+34. protect                        (1 occurrences)
+35. sexually                       (1 occurrences)
+36. explicit                       (1 occurrences)
+37. non                            (1 occurrences)
+38. consensual                     (1 occurrences)
+39. additional                     (1 occurrences)
+40. action                         (1 occurrences)
+41. particular                     (1 occurrences)
+42. generate                       (1 occurrences)
+43. present                        (1 occurrences)
+44. novel                          (1 occurrences)
+45. example                        (1 occurrences)
+46. fake                           (1 occurrences)
+47. attempt                        (1 occurrences)
+48. deny                           (1 occurrences)
+49. plaintiff                      (1 occurrences)
+50. defendant                      (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. combat synthetic medium
+ 2. legal system
+ 3. malicious 
+ deepfake
+ 4. audio recording
+ 5. president trump
+ 6. lady melania trump
+ 7. additional action
+ 8. novel challenge
+ 9. legal 
+ system
+10. fake evidence
+11. law 
+ enforcement
+12. new challenge
+13. recommend policy actions
+14. nist guardians
+15. formal guideline
+16. deepfake standard
+17. propose federal rules
+18. evidence rule 901(c
+19. advisory committee
+20. evidence rules
+21. doj office
+22. legal policy
+23. formal comment
+24. federal rules

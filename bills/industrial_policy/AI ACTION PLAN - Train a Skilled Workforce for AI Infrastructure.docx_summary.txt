@@ -1,0 +1,133 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Train a Skilled Workforce for AI Infrastructure.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Train a Skilled Workforce for AI Infrastructure.docx
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:54
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 3,587 characters
+Total tokens: 305
+Unique tokens: 166
+Total phrases: 59
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. program                        (11 occurrences)
+ 2. infrastructure                 (10 occurrences)
+ 3. workforce                      (9 occurrences)
+ 4. occupation                     (9 occurrences)
+ 5. employer                       (8 occurrences)
+ 6. priority                       (7 occurrences)
+ 7. training                       (6 occurrences)
+ 8. expand                         (5 occurrences)
+ 9. need                           (4 occurrences)
+10. role                           (4 occurrences)
+11. high                           (4 occurrences)
+12. identify                       (4 occurrences)
+13. industry                       (4 occurrences)
+14. lead                           (4 occurrences)
+15. dol                            (4 occurrences)
+16. partner                        (4 occurrences)
+17. align                          (4 occurrences)
+18. address                        (3 occurrences)
+19. critical                       (3 occurrences)
+20. job                            (3 occurrences)
+21. develop                        (3 occurrences)
+22. framework                      (3 occurrences)
+23. support                        (3 occurrences)
+24. education                      (3 occurrences)
+25. cte                            (3 occurrences)
+26. apprenticeship                 (3 occurrences)
+27. doc                            (3 occurrences)
+28. national                       (3 occurrences)
+29. effort                         (3 occurrences)
+30. stakeholder                    (3 occurrences)
+31. model                          (3 occurrences)
+32. ed                             (3 occurrences)
+33. local                          (3 occurrences)
+34. career                         (3 occurrences)
+35. train                          (2 occurrences)
+36. build                          (2 occurrences)
+37. skill                          (2 occurrences)
+38. drive                          (2 occurrences)
+39. early                          (2 occurrences)
+40. pipeline                       (2 occurrences)
+41. create                         (2 occurrences)
+42. guidance                       (2 occurrences)
+43. curriculum                     (2 occurrences)
+44. design                         (2 occurrences)
+45. development                    (2 occurrences)
+46. investment                     (2 occurrences)
+47. doe                            (2 occurrences)
+48. nsf                            (2 occurrences)
+49. state                          (2 occurrences)
+50. worker                         (2 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. skilled workforce
+ 2. ai infrastructure
+ 3. america ai future
+ 4. advanced hvac technician
+ 5. critical job
+ 6. trump administration
+ 7. priority role
+ 8. ai 
+ infrastructure
+ 9. modern skill framework
+10. industry drive training
+11. early pipeline
+12. general education
+13. register 
+ apprenticeship
+14. american ai leadership
+15. recommend policy actions
+16. national initiative
+17. ai relate infrastructure
+18. industry group
+19. workforce 
+ stakeholder
+20. national skill framework
+21. competency model
+22. voluntary guidance
+23. curriculum design
+24. credential 
+ development
+25. workforce investment
+26. workforce system stakeholder
+27. workforce need
+28. 
+ hiring process
+29. employer 
+ upskilling
+30. incumbent worker
+31. priority occupation
+32. training model
+33. core workforce component
+34. program ability
+35. pipeline gap
+36. talent outcome
+37. employer demand
+38. high quality training
+39. registered apprenticeship program
+40. ed office
+41. adult education
+42. refreshing curriculum
+43. dual enrollment option
+44. cte program
+45. training provider
+46. ai infrastructure occupation
+47. registered apprenticeships
+48. ai infrastructure
+49. new program
+50. priority industry

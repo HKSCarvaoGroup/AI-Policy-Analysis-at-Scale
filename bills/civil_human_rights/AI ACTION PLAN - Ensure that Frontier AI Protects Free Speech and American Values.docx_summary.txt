@@ -1,0 +1,92 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Ensure that Frontier AI Protects Free Speech and American Values.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Ensure that Frontier AI Protects Free Speech and American Values.docx
+  Category: civil_human_rights
+  Processed: 2026-01-21 02:35:43
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,286 characters
+Total tokens: 105
+Unique tokens: 85
+Total phrases: 14
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. ensure                         (4 occurrences)
+ 2. frontier                       (3 occurrences)
+ 3. free                           (3 occurrences)
+ 4. speech                         (3 occurrences)
+ 5. government                     (3 occurrences)
+ 6. nist                           (3 occurrences)
+ 7. policy                         (2 occurrences)
+ 8. objective                      (2 occurrences)
+ 9. federal                        (2 occurrences)
+10. lead                           (2 occurrences)
+11. doc                            (2 occurrences)
+12. standards                      (2 occurrences)
+13. model                          (2 occurrences)
+14. protects                       (1 occurrences)
+15. american                       (1 occurrences)
+16. value                          (1 occurrences)
+17. play                           (1 occurrences)
+18. profound                       (1 occurrences)
+19. role                           (1 occurrences)
+20. educate                        (1 occurrences)
+21. child                          (1 occurrences)
+22. job                            (1 occurrences)
+23. consume                        (1 occurrences)
+24. medium                         (1 occurrences)
+25. essential                      (1 occurrences)
+26. build                          (1 occurrences)
+27. ground                         (1 occurrences)
+28. freedom                        (1 occurrences)
+29. expression                     (1 occurrences)
+30. mind                           (1 occurrences)
+31. interfere                      (1 occurrences)
+32. flourish                       (1 occurrences)
+33. era                            (1 occurrences)
+34. procure                        (1 occurrences)
+35. objectively                    (1 occurrences)
+36. reflect                        (1 occurrences)
+37. truth                          (1 occurrences)
+38. social                         (1 occurrences)
+39. engineering                    (1 occurrences)
+40. agenda                         (1 occurrences)
+41. recommend                      (1 occurrences)
+42. actions                        (1 occurrences)
+43. commerce                       (1 occurrences)
+44. national                       (1 occurrences)
+45. institute                      (1 occurrences)
+46. revise                         (1 occurrences)
+47. risk                           (1 occurrences)
+48. management                     (1 occurrences)
+49. framework                      (1 occurrences)
+50. eliminate                      (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. frontier ai protects
+ 2. free speech
+ 3. profound role
+ 4. federal government
+ 5. social engineering agenda
+ 6. recommend policy actions
+ 7. national institute
+ 8. climate change
+ 9. llm developer
+10. ideological 
+ bias
+11. nist center
+12. ai standards
+13. frontier model
+14. people republic

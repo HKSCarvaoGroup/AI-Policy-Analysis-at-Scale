@@ -1,0 +1,133 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: UK DMCC Summary Digital Markets, Competition and Consumers Act 2024
+================================================================================
+
+Document Information:
+  Title: UK DMCC Summary Digital Markets, Competition and Consumers Act 2024
+  Category: antitrust
+  Processed: 2026-01-21 02:35:40
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 4,718 characters
+Total tokens: 314
+Unique tokens: 176
+Total phrases: 83
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. consumer                       (13 occurrences)
+ 2. power                          (12 occurrences)
+ 3. competition                    (7 occurrences)
+ 4. cma                            (7 occurrences)
+ 5. respect                        (6 occurrences)
+ 6. give                           (6 occurrences)
+ 7. information                    (6 occurrences)
+ 8. set                            (6 occurrences)
+ 9. protection                     (6 occurrences)
+10. duty                           (5 occurrences)
+11. enforcement                    (5 occurrences)
+12. enterprise                     (5 occurrences)
+13. digital                        (4 occurrences)
+14. impose                         (4 occurrences)
+15. regime                         (4 occurrences)
+16. make                           (4 occurrences)
+17. change                         (4 occurrences)
+18. contract                       (4 occurrences)
+19. market                         (3 occurrences)
+20. activity                       (3 occurrences)
+21. introduce                      (3 occurrences)
+22. merger                         (3 occurrences)
+23. infringement                   (3 occurrences)
+24. miscellaneous                  (3 occurrences)
+25. law                            (3 occurrences)
+26. court                          (3 occurrences)
+27. unfair                         (3 occurrences)
+28. practice                       (3 occurrences)
+29. markets                        (2 occurrences)
+30. conduct                        (2 occurrences)
+31. involve                        (2 occurrences)
+32. compliance                     (2 occurrences)
+33. matter                         (2 occurrences)
+34. relate                         (2 occurrences)
+35. review                         (2 occurrences)
+36. procedure                      (2 occurrences)
+37. investigation                  (2 occurrences)
+38. certain                        (2 occurrences)
+39. hold                           (2 occurrences)
+40. replace                        (2 occurrences)
+41. enhance                        (2 occurrences)
+42. alternative                    (2 occurrences)
+43. monetary                       (2 occurrences)
+44. breach                         (2 occurrences)
+45. rights                         (2 occurrences)
+46. dispute                        (2 occurrences)
+47. commercial                     (2 occurrences)
+48. fee                            (2 occurrences)
+49. trader                         (2 occurrences)
+50. purchase                       (2 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. digital markets
+ 2. strategic market status
+ 3. 
+ digital activity
+ 4. cma power
+ 5. conduct requirement
+ 6. designate undertaking
+ 7. pro competition intervention
+ 8. adverse 
+ effect
+ 9. designate activity
+10. possible merger
+11. designate undertaking
+12. corporate 
+ group
+13. investigatory power
+14. compliance report
+15. designate activity
+16. administrative matter
+17. cma power
+18. digital market regime
+19. 2 competition
+20. suspect infringement
+21. competition 
+ act
+22. ii prohibition
+23. procedural change
+24. merger review
+25. enterprise act
+26. new regime
+27. periodic news magazine
+28. market study
+29. enterprise act
+30. new power
+31. certain remedy
+32. 
+ final format
+33. cma power
+34. enterprise act
+35. miscellaneous provision
+36. civil penalty
+37. information notice
+38. competition matter
+39. 3 enforcement
+40. consumer protection law
+41. enforcement regime
+42. enterprise act
+43. court 
+ power
+44. consumer protection order
+45. new power
+46. monetary penalty
+47. cma new power
+48. cma direction
+49. monetary penalty
+50. amend schedule

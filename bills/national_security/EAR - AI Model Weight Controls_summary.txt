@@ -1,0 +1,132 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: EAR - AI Model Weight Controls
+================================================================================
+
+Document Information:
+  Title: EAR - AI Model Weight Controls
+  Category: national_security
+  Processed: 2026-01-21 02:36:27
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 4,004 characters
+Total tokens: 258
+Unique tokens: 117
+Total phrases: 50
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. model                          (28 occurrences)
+ 2. operation                      (21 occurrences)
+ 3. training                       (17 occurrences)
+ 4. parameter                      (9 occurrences)
+ 5. train                          (9 occurrences)
+ 6. publish                        (9 occurrences)
+ 7. generation                     (8 occurrences)
+ 8. control                        (4 occurrences)
+ 9. flop                           (4 occurrences)
+10. define                         (4 occurrences)
+11. count                          (4 occurrences)
+12. pre                            (3 occurrences)
+13. single                         (3 occurrences)
+14. total                          (3 occurrences)
+15. percent                        (3 occurrences)
+16. generate                       (3 occurrences)
+17. number                         (3 occurrences)
+18. ear                            (3 occurrences)
+19. refer                          (2 occurrences)
+20. learn                          (2 occurrences)
+21. weight                         (2 occurrences)
+22. bias                           (2 occurrences)
+23. fine                           (2 occurrences)
+24. input                          (2 occurrences)
+25. forward                        (2 occurrences)
+26. backward                       (2 occurrences)
+27. relevant                       (2 occurrences)
+28. layer                          (2 occurrences)
+29. neuron                         (2 occurrences)
+30. pass                           (2 occurrences)
+31. multiply                       (2 occurrences)
+32. accumulate                     (2 occurrences)
+33. point                          (2 occurrences)
+34. variant                        (2 occurrences)
+35. accordance                     (2 occurrences)
+36. derive                         (2 occurrences)
+37. need                           (2 occurrences)
+38. exclusion                      (2 occurrences)
+39. bis                            (2 occurrences)
+40. interactive                    (1 occurrences)
+41. commerce                       (1 occurrences)
+42. list                           (1 occurrences)
+43. bureau                         (1 occurrences)
+44. industry                       (1 occurrences)
+45. security                       (1 occurrences)
+46. value                          (1 occurrences)
+47. network                        (1 occurrences)
+48. etc                            (1 occurrences)
+49. know                           (1 occurrences)
+50. mathematical                   (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. | bureau
+ 2. artificial intelligence model
+ 3. model weight
+ 4. 2 operation refer
+ 5. mathematical operation
+ 6. subsequent 
+ training
+ 7. pre train model
+ 8. collection 
+ curation
+ 9. input training datum
+10. training operation
+11. forward backward propagation
+12. relevant layer
+13. implementation hardware limitation
+14. relevant operation
+15. input neuron
+16. 
+ total
+17. forward pass
+18. backward pass
+19. 4n flop
+20. training datum point
+21. 6n flop
+22. data set
+23. 6nd total flop
+24. training operation
+25. different checkpoint
+26. fine tuned variant
+27. multiple model
+28. training operation
+29. training operation
+30. data generation model
+31. training operation
+32. actual training operation
+33. data generation model
+34. model b
+35. model d
+36. model d
+37. artificial intelligence model
+38. additional training operation
+39. 25 percent
+40. training 
+ operation
+41. artificial intelligence model
+42. efficient publish method
+43. artificial intelligence model
+44. artificial intelligence model
+45. widely benchmark
+46. 
+ exclusion
+47. algorithmic improvement
+48. ai model
+49. bis technical opinion
+50. classification request

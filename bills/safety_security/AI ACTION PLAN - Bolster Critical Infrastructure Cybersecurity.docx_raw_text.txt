@@ -1,0 +1,24 @@
+Bolster Critical Infrastructure Cybersecurity
+As AI systems advance in coding and software engineering capabilities, their
+utility as tools of both cyber offense and defense will expand. Maintaining a
+robust defensive posture will be especially important for owners of critical
+infrastructure, many of whom operate with limited financial resources.
+Fortunately, AI systems themselves can be excellent defensive tools. With
+continued adoption of AI-enabled cyberdefensive tools, providers of critical
+infrastructure can stay ahead of emerging threats.
+However, the use of AI in cyber and critical infrastructure exposes those AI
+systems to adversarial threats. All use of AI in safety-critical or homeland security
+applications should entail the use of secure-by-design, robust, and resilient AI
+systems that are instrumented to detect performance shifts, and alert to potential
+malicious activities like data poisoning or adversarial example attacks.
+Recommended Policy Actions
+• Establish an AI Information Sharing and Analysis Center (AI-ISAC), led by
+DHS, in collaboration with CAISI at DOC and the Office of the National
+Cyber Director, to promote the sharing of AI-security threat information and
+intelligence across U.S. critical infrastructure sectors.
+• Led by DHS, issue and maintain guidance to private sector entities on
+remediating and responding to AI-specific vulnerabilities and threats.
+• Ensure collaborative and consolidated sharing of known AI vulnerabilities
+from within Federal agencies to the private sector as appropriate. This
+process should take advantage of existing cyber vulnerability sharing
+mechanisms.

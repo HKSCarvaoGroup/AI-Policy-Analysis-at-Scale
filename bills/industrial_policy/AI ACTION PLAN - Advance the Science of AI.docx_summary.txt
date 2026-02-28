@@ -1,0 +1,85 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Advance the Science of AI.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Advance the Science of AI.docx
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:53
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 675 characters
+Total tokens: 48
+Unique tokens: 42
+Total phrases: 12
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. advance                        (2 occurrences)
+ 2. science                        (2 occurrences)
+ 3. paradigm                       (2 occurrences)
+ 4. breakthrough                   (2 occurrences)
+ 5. strategic                      (2 occurrences)
+ 6. investment                     (2 occurrences)
+ 7. llms                           (1 occurrences)
+ 8. generative                     (1 occurrences)
+ 9. represent                      (1 occurrences)
+10. shift                          (1 occurrences)
+11. future                         (1 occurrences)
+12. similarly                      (1 occurrences)
+13. transform                      (1 occurrences)
+14. possible                       (1 occurrences)
+15. imperative                     (1 occurrences)
+16. remain                         (1 occurrences)
+17. lead                           (1 occurrences)
+18. pioneer                        (1 occurrences)
+19. begin                          (1 occurrences)
+20. targeted                       (1 occurrences)
+21. promising                      (1 occurrences)
+22. path                           (1 occurrences)
+23. frontier                       (1 occurrences)
+24. recommend                      (1 occurrences)
+25. policy                         (1 occurrences)
+26. actions                        (1 occurrences)
+27. prioritize                     (1 occurrences)
+28. theoretical                    (1 occurrences)
+29. computational                  (1 occurrences)
+30. experimental                   (1 occurrences)
+31. research                       (1 occurrences)
+32. preserve                       (1 occurrences)
+33. america                        (1 occurrences)
+34. leadership                     (1 occurrences)
+35. discover                       (1 occurrences)
+36. transformative                 (1 occurrences)
+37. capability                     (1 occurrences)
+38. reflect                        (1 occurrences)
+39. priority                       (1 occurrences)
+40. forthcoming                    (1 occurrences)
+41. national                       (1 occurrences)
+42. plan                           (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. generative ai system
+ 2. paradigm shift
+ 3. 
+ science
+ 4. future breakthrough
+ 5. united states
+ 6. lead pioneer
+ 7. 
+ breakthrough
+ 8. strategic targeted investment
+ 9. 
+ promising path
+10. recommend policy actions
+11. america leadership
+12. 
+ priority

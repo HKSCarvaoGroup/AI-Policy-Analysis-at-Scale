@@ -1,0 +1,132 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: s1290_119th_congress
+================================================================================
+
+Document Information:
+  Title: s1290_119th_congress
+  Category: industrial_policy
+  Processed: 2026-01-21 02:36:08
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 9,875 characters
+Total tokens: 545
+Unique tokens: 188
+Total phrases: 141
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. framework                      (38 occurrences)
+ 2. workforce                      (29 occurrences)
+ 3. national                       (14 occurrences)
+ 4. cybersecurity                  (12 occurrences)
+ 5. education                      (12 occurrences)
+ 6. develop                        (10 occurrences)
+ 7. work                           (10 occurrences)
+ 8. role                           (10 occurrences)
+ 9. institute                      (9 occurrences)
+10. standards                      (9 occurrences)
+11. competency                     (9 occurrences)
+12. skill                          (9 occurrences)
+13. update                         (8 occurrences)
+14. add                            (8 occurrences)
+15. information                    (8 occurrences)
+16. critical                       (7 occurrences)
+17. area                           (7 occurrences)
+18. individual                     (7 occurrences)
+19. career                         (6 occurrences)
+20. additional                     (6 occurrences)
+21. term                           (5 occurrences)
+22. organization                   (5 occurrences)
+23. appropriate                    (5 occurrences)
+24. relevant                       (5 occurrences)
+25. resource                       (5 occurrences)
+26. initiative                     (5 occurrences)
+27. emerge                         (4 occurrences)
+28. category                       (4 occurrences)
+29. task                           (4 occurrences)
+30. industry                       (4 occurrences)
+31. government                     (4 occurrences)
+32. labor                          (4 occurrences)
+33. consider                       (4 occurrences)
+34. background                     (4 occurrences)
+35. nontraditional                 (4 occurrences)
+36. enactment                      (4 occurrences)
+37. review                         (3 occurrences)
+38. nice                           (3 occurrences)
+39. frameworks                     (3 occurrences)
+40. nist                           (3 occurrences)
+41. knowledge                      (3 occurrences)
+42. domain                         (3 occurrences)
+43. research                       (3 occurrences)
+44. nonprofit                      (3 occurrences)
+45. institution                    (3 occurrences)
+46. training                       (3 occurrences)
+47. development                    (3 occurrences)
+48. material                       (3 occurrences)
+49. professional                   (3 occurrences)
+50. support                        (3 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. national institute
+ 2. workforce framework
+ 3. national institute
+ 4. short title
+ 5. 2 workforce frameworks
+ 6. emerging technologies
+ 7. ` ` competency
+ 8. workforce category
+ 9. national institute
+10. technology act
+11. 2 amendment
+12. nist act.--section
+13. f definitions.--in
+14. high level grouping
+15. 
+ organization
+16. work role
+17. common taxonomy
+18. give domain
+19. building block
+20. work role
+21. competency 
+ area
+22. b expansion
+23. national institute
+24. workforce frameworks
+25. 15 u.s.c. 272(b
+26. labor organization
+27. educational institution
+28. workforce framework
+29. mathematic domain
+30. scientific technical education
+31. workforce development
+32. 3 years--
+33. workforce 
+ framework
+34. associated material
+35. work role
+36. competency area
+37. workforce framework
+38. ` ii
+39. relevant support
+40. work role
+41. competency area
+42. human 
+ resource
+43. information technology
+44. operational 
+ technology
+45. supply chain security
+46. critical emerge technology
+47. relevant credential
+48. e.g. academic degree
+49. career advancement
+50. federal agency

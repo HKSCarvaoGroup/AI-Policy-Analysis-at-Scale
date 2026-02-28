@@ -1,0 +1,441 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Ensure that Frontier AI Protects Free Speech and American Values.docx",
+    "category": "civil_human_rights",
+    "processed_date": "2026-01-21T02:35:43.343271"
+  },
+  "statistics": {
+    "raw_text_length": 1286,
+    "total_tokens": 105,
+    "total_phrases": 14,
+    "unique_tokens": 85
+  },
+  "tokens": [
+    "ensure",
+    "frontier",
+    "protects",
+    "free",
+    "speech",
+    "american",
+    "value",
+    "play",
+    "profound",
+    "role",
+    "educate",
+    "child",
+    "job",
+    "consume",
+    "medium",
+    "essential",
+    "build",
+    "ground",
+    "freedom",
+    "speech",
+    "expression",
+    "mind",
+    "government",
+    "policy",
+    "interfere",
+    "objective",
+    "ensure",
+    "free",
+    "speech",
+    "flourish",
+    "era",
+    "procure",
+    "federal",
+    "government",
+    "objectively",
+    "reflect",
+    "truth",
+    "social",
+    "engineering",
+    "agenda",
+    "recommend",
+    "policy",
+    "actions",
+    "lead",
+    "commerce",
+    "doc",
+    "national",
+    "institute",
+    "standards",
+    "nist",
+    "revise",
+    "nist",
+    "risk",
+    "management",
+    "framework",
+    "eliminate",
+    "reference",
+    "misinformation",
+    "diversity",
+    "equity",
+    "inclusion",
+    "climate",
+    "change",
+    "update",
+    "federal",
+    "procurement",
+    "guideline",
+    "ensure",
+    "government",
+    "contract",
+    "frontier",
+    "large",
+    "language",
+    "model",
+    "llm",
+    "developer",
+    "ensure",
+    "objective",
+    "free",
+    "ideological",
+    "bias",
+    "lead",
+    "doc",
+    "nist",
+    "center",
+    "standards",
+    "innovation",
+    "caisi",
+    "conduct",
+    "research",
+    "appropriate",
+    "publish",
+    "evaluation",
+    "frontier",
+    "model",
+    "people",
+    "republic",
+    "china",
+    "alignment",
+    "chinese",
+    "communist",
+    "party",
+    "talking",
+    "point",
+    "censorship"
+  ],
+  "phrases": [
+    "frontier ai protects",
+    "free speech",
+    "profound role",
+    "federal government",
+    "social engineering agenda",
+    "recommend policy actions",
+    "national institute",
+    "climate change",
+    "llm developer",
+    "ideological \n bias",
+    "nist center",
+    "ai standards",
+    "frontier model",
+    "people republic"
+  ],
+  "token_frequencies": {
+    "ensure": 4,
+    "frontier": 3,
+    "free": 3,
+    "speech": 3,
+    "government": 3,
+    "nist": 3,
+    "policy": 2,
+    "objective": 2,
+    "federal": 2,
+    "lead": 2,
+    "doc": 2,
+    "standards": 2,
+    "model": 2,
+    "protects": 1,
+    "american": 1,
+    "value": 1,
+    "play": 1,
+    "profound": 1,
+    "role": 1,
+    "educate": 1,
+    "child": 1,
+    "job": 1,
+    "consume": 1,
+    "medium": 1,
+    "essential": 1,
+    "build": 1,
+    "ground": 1,
+    "freedom": 1,
+    "expression": 1,
+    "mind": 1,
+    "interfere": 1,
+    "flourish": 1,
+    "era": 1,
+    "procure": 1,
+    "objectively": 1,
+    "reflect": 1,
+    "truth": 1,
+    "social": 1,
+    "engineering": 1,
+    "agenda": 1,
+    "recommend": 1,
+    "actions": 1,
+    "commerce": 1,
+    "national": 1,
+    "institute": 1,
+    "revise": 1,
+    "risk": 1,
+    "management": 1,
+    "framework": 1,
+    "eliminate": 1,
+    "reference": 1,
+    "misinformation": 1,
+    "diversity": 1,
+    "equity": 1,
+    "inclusion": 1,
+    "climate": 1,
+    "change": 1,
+    "update": 1,
+    "procurement": 1,
+    "guideline": 1,
+    "contract": 1,
+    "large": 1,
+    "language": 1,
+    "llm": 1,
+    "developer": 1,
+    "ideological": 1,
+    "bias": 1,
+    "center": 1,
+    "innovation": 1,
+    "caisi": 1,
+    "conduct": 1,
+    "research": 1,
+    "appropriate": 1,
+    "publish": 1,
+    "evaluation": 1,
+    "people": 1,
+    "republic": 1,
+    "china": 1,
+    "alignment": 1,
+    "chinese": 1,
+    "communist": 1,
+    "party": 1,
+    "talking": 1,
+    "point": 1,
+    "censorship": 1
+  },
+  "top_tokens": [
+    {
+      "token": "ensure",
+      "count": 4
+    },
+    {
+      "token": "frontier",
+      "count": 3
+    },
+    {
+      "token": "free",
+      "count": 3
+    },
+    {
+      "token": "speech",
+      "count": 3
+    },
+    {
+      "token": "government",
+      "count": 3
+    },
+    {
+      "token": "nist",
+      "count": 3
+    },
+    {
+      "token": "policy",
+      "count": 2
+    },
+    {
+      "token": "objective",
+      "count": 2
+    },
+    {
+      "token": "federal",
+      "count": 2
+    },
+    {
+      "token": "lead",
+      "count": 2
+    },
+    {
+      "token": "doc",
+      "count": 2
+    },
+    {
+      "token": "standards",
+      "count": 2
+    },
+    {
+      "token": "model",
+      "count": 2
+    },
+    {
+      "token": "protects",
+      "count": 1
+    },
+    {
+      "token": "american",
+      "count": 1
+    },
+    {
+      "token": "value",
+      "count": 1
+    },
+    {
+      "token": "play",
+      "count": 1
+    },
+    {
+      "token": "profound",
+      "count": 1
+    },
+    {
+      "token": "role",
+      "count": 1
+    },
+    {
+      "token": "educate",
+      "count": 1
+    },
+    {
+      "token": "child",
+      "count": 1
+    },
+    {
+      "token": "job",
+      "count": 1
+    },
+    {
+      "token": "consume",
+      "count": 1
+    },
+    {
+      "token": "medium",
+      "count": 1
+    },
+    {
+      "token": "essential",
+      "count": 1
+    },
+    {
+      "token": "build",
+      "count": 1
+    },
+    {
+      "token": "ground",
+      "count": 1
+    },
+    {
+      "token": "freedom",
+      "count": 1
+    },
+    {
+      "token": "expression",
+      "count": 1
+    },
+    {
+      "token": "mind",
+      "count": 1
+    },
+    {
+      "token": "interfere",
+      "count": 1
+    },
+    {
+      "token": "flourish",
+      "count": 1
+    },
+    {
+      "token": "era",
+      "count": 1
+    },
+    {
+      "token": "procure",
+      "count": 1
+    },
+    {
+      "token": "objectively",
+      "count": 1
+    },
+    {
+      "token": "reflect",
+      "count": 1
+    },
+    {
+      "token": "truth",
+      "count": 1
+    },
+    {
+      "token": "social",
+      "count": 1
+    },
+    {
+      "token": "engineering",
+      "count": 1
+    },
+    {
+      "token": "agenda",
+      "count": 1
+    },
+    {
+      "token": "recommend",
+      "count": 1
+    },
+    {
+      "token": "actions",
+      "count": 1
+    },
+    {
+      "token": "commerce",
+      "count": 1
+    },
+    {
+      "token": "national",
+      "count": 1
+    },
+    {
+      "token": "institute",
+      "count": 1
+    },
+    {
+      "token": "revise",
+      "count": 1
+    },
+    {
+      "token": "risk",
+      "count": 1
+    },
+    {
+      "token": "management",
+      "count": 1
+    },
+    {
+      "token": "framework",
+      "count": 1
+    },
+    {
+      "token": "eliminate",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "frontier ai protects",
+    "free speech",
+    "profound role",
+    "federal government",
+    "social engineering agenda",
+    "recommend policy actions",
+    "national institute",
+    "climate change",
+    "llm developer",
+    "ideological \n bias",
+    "nist center",
+    "ai standards",
+    "frontier model",
+    "people republic"
+  ]
+}

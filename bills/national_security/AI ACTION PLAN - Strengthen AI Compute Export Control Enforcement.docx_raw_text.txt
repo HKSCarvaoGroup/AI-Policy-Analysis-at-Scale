@@ -1,0 +1,18 @@
+Strengthen AI Compute Export Control Enforcement
+Advanced AI compute is essential to the AI era, enabling both economic
+dynamism and novel military capabilities. Denying our foreign adversaries access
+to this resource, then, is a matter of both geostrategic competition and national
+security. Therefore, we should pursue creative approaches to export control
+enforcement.
+Recommended Policy Actions
+• Led by DOC, OSTP, and NSC in collaboration with industry, explore
+leveraging new and existing location verification features on advanced AI
+compute to ensure that the chips are not in countries of concern.
+• Establish a new effort led by DOC to collaborate with IC officials on global
+chip export control enforcement. This would include monitoring emerging
+technology developments in AI compute to ensure full coverage of
+possible countries or regions where chips are being diverted. This
+enhanced monitoring could then be used to expand and increase end-use
+monitoring in countries where there is a high risk of diversion of advanced,
+U.S.-origin AI compute, especially where there is not a Bureau of Industry
+and Security Export Control Officer present in-country.

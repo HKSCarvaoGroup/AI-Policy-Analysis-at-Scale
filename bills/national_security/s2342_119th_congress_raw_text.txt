@@ -1,0 +1,240 @@
+To authorize appropriations for fiscal year 2026 for intelligence and
+intelligence-related activities of the United States Government, the
+Intelligence Community Management Account, and the Central Intelligence
+Agency Retirement and Disability System, and for other purposes.
+
+SEC. 607. ADDITIONAL FUNCTIONS AND REQUIREMENTS OF ARTIFICIAL
+INTELLIGENCE SECURITY CENTER.
+Section 6504 of the Intelligence Authorization Act for Fiscal Year
+2025 (division F of Public Law 118-159) is amended--
+(1) in subsection (c)--
+(A) by redesignating paragraph (3) as paragraph
+(4); and
+(B) by inserting after paragraph (2) the following
+new paragraph (3):
+``(3) Making available a research test bed to private
+sector and academic researchers, on a subsidized basis, to
+engage in artificial intelligence security research, including
+through the secure provision of access in a secure environment
+to proprietary third-party models with the consent of the
+vendors of the models.'';
+(2) by redesignating subsection (d) as subsection (f); and
+(3) by inserting after subsection (c) the following:
+``(d) Test Bed Requirements.--
+``(1) Access and terms of usage.--
+``(A) Researcher access.--The Director shall
+establish terms of usage governing researcher access to
+the test bed made available under subsection (c)(3),
+with limitations on researcher publication only to the
+extent necessary to protect classified information or
+proprietary information concerning third-party models
+provided through the consent of model vendors.
+``(B) Availability to federal agencies.--The
+Director shall ensure that the test bed made available
+under subsection (c)(3) is also made available to other
+Federal agencies on a cost-recovery basis.
+``(2) Use of certain infrastructure and other resources.--
+In carrying out subsection (c)(3), the Director shall
+coordinate with the Secretary of Energy to leverage existing
+infrastructure and other resources associated with the National
+Artificial Intelligence Research Resource.
+``(e) Access to Proprietary Models.--In carrying out this section,
+the Director shall establish such mechanisms as the Director considers
+appropriate, including potential contractual incentives, to ensure the
+provision of access to proprietary models by qualified independent
+third-party researchers if commercial model vendors have voluntarily
+provided models and associated resources for such testing.''.
+SEC. 608. ARTIFICIAL INTELLIGENCE DEVELOPMENT AND USAGE BY INTELLIGENCE
+COMMUNITY.
+(a) Identification of Commonly Used Artificial Intelligence Systems
+and Functions That Can Be Re-used by Other Elements.--Not later than 1
+year after the date of the enactment of this Act, the Chief Information
+Officer of the Intelligence Community shall, in coordination with the
+Chief Artificial Intelligence Officer of the Intelligence Community,
+identify commonly used artificial intelligence systems or functions
+that have the greatest potential for re-use by intelligence community
+elements.
+(b) Sharing of Identified Applications and Functions.--Except as
+explicitly prohibited by a contractual obligation, and to the extent
+consistent with the protection of intelligence sources and methods, for
+any artificial intelligence system or function identified pursuant to
+subsection (a), each Chief Artificial Intelligence Officer of an
+element of the intelligence community shall adopt a policy to promote
+the sharing of any custom-developed code, including models and model
+weights, whether agency-developed or procured, with other elements of
+the intelligence community that rely on common artificial intelligence
+systems or functions.
+(c) Contracts.--
+(1) Rights to federal data and improvements.--Each head of
+an element of the intelligence community shall take such steps
+as the Chief Information Officer of the element determines
+appropriate, to ensure that contracts to which the element is a
+party provide for the retention of sufficient rights to all
+Federal data and the retention of the rights to any improvement
+to that data, including the continued design, development,
+testing, and operation of an artificial intelligence system.
+(2) Limitations on re-use of derived information.--Each
+head of an element of the intelligence community shall consider
+contractual terms that protect Federal information used by
+vendors in the development and operation of artificial
+intelligence products and services procured by the element,
+including limitations on the re-use of derived information for
+products or services sold to foreign governments by such
+vendors.
+(3) Limitations on use of data to train or improve
+commercial offerings.--Each head of an element of the
+intelligence community shall include terms in the contracts in
+which the elements are parties to protect intelligence
+community data from being used to train or improve the
+functionality of a vendor's commercial offerings without
+express permission from the head.
+(d) Model Contract Terms.--The Chief Information Officer of the
+Intelligence Community shall provide the elements of the intelligence
+community with model contractual terms for consideration by the heads
+of those elements to prevent vendor lock-in, as well as the adoption of
+procurement practices that encourage competition to sustain a robust
+marketplace for artificial intelligence products and services,
+including through contractual preferences for interoperable artificial
+intelligence products and services.
+(e) Tracking and Evaluating Performance.--Each head of an element
+of the intelligence community shall track and evaluate performance of
+procured and element-developed artificial intelligence by--
+(1) documenting known capabilities and limitations of the
+artificial intelligence system and any guidelines on how the
+artificial intelligence is intended to be used;
+(2) documenting provenance of the data used to train, fine-
+tune, or operate the artificial intelligence system;
+(3) conducting ongoing testing and validation on artificial
+intelligence system performance, the effectiveness of vendor
+artificial intelligence offerings, and associated risk
+management measures, including by testing in real-world
+conditions;
+(4) assessing for overfitting to known test data, ensuring
+that artificial intelligence developers or vendors are not
+directly relying on the test data to train their artificial
+intelligence systems;
+(5) considering contractual terms that prioritize the
+continuous improvement, performance monitoring, and evaluation
+of effectiveness of procured artificial intelligence;
+(6) stipulating conditions for retraining or
+decommissioning artificial intelligence models; and
+(7) requiring sufficient post-award monitoring and
+evaluation of effectiveness of the artificial intelligence
+system, where appropriate in the context of the product or
+service acquired.
+SEC. 609. HIGH-IMPACT ARTIFICIAL INTELLIGENCE SYSTEMS.
+(a) Definition of Use Case.--In this section, the term ``use
+case'', with respect to an artificial intelligence system, means the
+specific mission being performed through the use of an artificial
+intelligence system.
+(b) Guidance Regarding Definitions of High-impact Artificial
+Intelligence.--Not later than 30 days after the date of the enactment
+of this Act, the Director of National Intelligence shall issue guidance
+to the heads of elements of the intelligence community to ensure
+consistency and accuracy in each element's interpretation of the
+definition of high-impact artificial intelligence systems and high-
+impact artificial intelligence use cases to apply to each element's
+respective missions.
+(c) Inventory of High-impact Artificial Intelligence Use Cases.--
+(1) In general.--Each head of an element of the
+intelligence community shall maintain an annual inventory of
+high-impact artificial intelligence use cases, including
+detailed information on the specific artificial intelligence
+systems associated with such uses.
+(2) Submittal to congress.--Not less frequently than once
+each year, each head of an element of the intelligence
+community shall submit to the congressional intelligence
+committees the inventory maintained by the head pursuant to
+paragraph (1).
+(d) Guidance to Maintain Minimum Standards.--The Director of
+National Intelligence shall, in coordination with the heads of the
+elements of the intelligence community, issue guidance to ensure
+elements of the intelligence community utilizing high-impact artificial
+intelligence systems or executing high-impact artificial intelligence
+use cases maintain minimum standards for the following:
+(1) Whistleblower protections.
+(2) Risk management practices and policies.
+(3) Performance expectations to ensure high-impact
+artificial intelligence systems or high-impact artificial
+intelligence use cases are subject to policies that ensure they
+continue to perform as expected over time or be discontinued,
+including--
+(A) continuous monitoring;
+(B) independent testing by a reviewer or team of
+reviewers within the element that have not been
+involved in the development or procurement of such
+artificial intelligence system; and
+(C) cost analyses, supported by a summary of direct
+costs associated and expected savings, if applicable,
+relative to existing or feasible human-led
+alternatives.
+(4) Pre-deployment requirements to ensure high-impact
+artificial intelligence systems or high-impact artificial
+intelligence use cases document--
+(A) the advantages and risks of using such
+capability, to include appropriate legal and policy
+safeguards;
+(B) the cost of operating such a capability;
+(C) a schedule to ensure such capability is
+periodically reevaluated for efficacy and performance;
+and
+(D) the oversight and compliance mechanisms in
+place for reviewing the use and output of such
+capability.
+(5) Policies to ensure appropriate human oversight and
+training.
+SEC. 610. APPLICATION OF ARTIFICIAL INTELLIGENCE POLICIES OF THE
+INTELLIGENCE COMMUNITY TO PUBLICLY AVAILABLE MODELS USED
+FOR INTELLIGENCE PURPOSES.
+(a) In General.--Section 6702 of the Intelligence Authorization Act
+for Fiscal Year 2023 (50 U.S.C. 3334m) is amended--
+(1) by redesignating subsection (c) as subsection (e);
+(2) by inserting after subsection (b) the following:
+``(c) Application of Policies to Publicly Available Models Used for
+Intelligence Purposes.--In carrying out subsections (a) and (b), the
+Director shall ensure that the policies established under such
+subsections apply to the greatest extent possible to artificial
+intelligence models generally available to the public in any context in
+which they are used for an intelligence purpose and hosted in
+classified environments.
+``(d) Common Testing Standards and Benchmarks.--
+``(1) Establishment.--The Chief Artificial Intelligence
+Officer of the Intelligence Community, or any provider of
+common concern designated by the Director of National
+Intelligence, shall establish standards for testing of
+artificial intelligence models, including common benchmarks and
+methodologies for the performance of artificial intelligence
+models across common use cases, including targeting, machine
+translation, object detection, and object recognition.
+Benchmarks and methodologies shall establish higher performance
+standards for any high-impact artificial intelligence use case,
+including any artificial intelligence system task whose output
+(directly or indirectly) could serve as an input for a lethal
+application.
+``(2) Identification of computing model.--The Chief
+Artificial Intelligence Officer of the Intelligence Community
+shall convene the Intelligence Community Chief Artificial
+Intelligence Officer Council to identify an appropriate
+computing environment, at a level (or multiple levels) of
+classification deemed appropriate, for elements of the
+intelligence community to engage in testing and evaluation of
+models prior to acquisition.''; and
+(3) by adding at the end the following:
+``(f) Definitions.--
+``(1) Intelligence purpose defined.--In this section, the
+term `intelligence purpose' means the collection, analysis, or
+other mission-related intelligence activity.
+``(2) Guidance regarding definitions of high-impact
+artificial intelligence.--Not later than 30 days after the date
+of the enactment of this subsection, the Director of National
+Intelligence shall issue guidance to the heads of elements of
+the intelligence community to ensure consistency and accuracy
+in each element's interpretation of the definition of high-
+impact artificial intelligence systems and high-impact
+artificial intelligence use cases to apply to each element's
+respective missions.''.
+(b) Updates.--The Director shall make such revisions to
+Intelligence Community Directive 505 (relating to Artificial
+Intelligence) and other relevant documents as the Director considers
+necessary to ensure compliance with subsection (c) of section 6702 of
+such Act, as added by subsection (a).

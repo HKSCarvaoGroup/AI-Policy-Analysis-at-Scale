@@ -1,0 +1,583 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Remove Red Tape and Onerous Regulation.docx",
+    "category": "industrial_policy",
+    "processed_date": "2026-01-21T02:35:54.146439"
+  },
+  "statistics": {
+    "raw_text_length": 2295,
+    "total_tokens": 177,
+    "total_phrases": 30,
+    "unique_tokens": 123
+  },
+  "tokens": [
+    "remove",
+    "red",
+    "tape",
+    "onerous",
+    "maintain",
+    "global",
+    "leadership",
+    "america",
+    "private",
+    "sector",
+    "unencumbered",
+    "bureaucratic",
+    "red",
+    "tape",
+    "president",
+    "trump",
+    "take",
+    "multiple",
+    "step",
+    "goal",
+    "rescind",
+    "biden",
+    "executive",
+    "foreshadow",
+    "onerous",
+    "regulatory",
+    "regime",
+    "far",
+    "important",
+    "smother",
+    "bureaucracy",
+    "early",
+    "stage",
+    "state",
+    "federal",
+    "level",
+    "federal",
+    "government",
+    "relate",
+    "federal",
+    "funding",
+    "state",
+    "burdensome",
+    "waste",
+    "fund",
+    "interfere",
+    "state",
+    "right",
+    "pass",
+    "prudent",
+    "law",
+    "unduly",
+    "restrictive",
+    "innovation",
+    "recommend",
+    "policy",
+    "actions",
+    "lead",
+    "office",
+    "science",
+    "policy",
+    "ostp",
+    "launch",
+    "information",
+    "business",
+    "public",
+    "large",
+    "current",
+    "federal",
+    "hinder",
+    "innovation",
+    "adoption",
+    "work",
+    "relevant",
+    "federal",
+    "agency",
+    "appropriate",
+    "action",
+    "lead",
+    "office",
+    "management",
+    "budget",
+    "omb",
+    "consistent",
+    "executive",
+    "unleash",
+    "prosperity",
+    "deregulation",
+    "work",
+    "federal",
+    "agency",
+    "identify",
+    "revise",
+    "repeal",
+    "rule",
+    "memoranda",
+    "administrative",
+    "guidance",
+    "policy",
+    "statement",
+    "interagency",
+    "agreement",
+    "unnecessarily",
+    "hinder",
+    "development",
+    "deployment",
+    "lead",
+    "omb",
+    "work",
+    "federal",
+    "agency",
+    "relate",
+    "discretionary",
+    "funding",
+    "program",
+    "ensure",
+    "consistent",
+    "applicable",
+    "law",
+    "consider",
+    "state",
+    "regulatory",
+    "climate",
+    "make",
+    "funding",
+    "limit",
+    "funding",
+    "state",
+    "regulatory",
+    "regime",
+    "hinder",
+    "funding",
+    "award",
+    "lead",
+    "federal",
+    "communications",
+    "commission",
+    "fcc",
+    "evaluate",
+    "state",
+    "interfere",
+    "agency",
+    "ability",
+    "carry",
+    "obligation",
+    "authority",
+    "communications",
+    "review",
+    "federal",
+    "trade",
+    "commission",
+    "ftc",
+    "investigation",
+    "commence",
+    "previous",
+    "ensure",
+    "advance",
+    "theory",
+    "liability",
+    "unduly",
+    "burden",
+    "innovation",
+    "furthermore",
+    "review",
+    "ftc",
+    "final",
+    "consent",
+    "decree",
+    "injunction",
+    "appropriate",
+    "seek",
+    "modify",
+    "set",
+    "aside",
+    "unduly",
+    "burden",
+    "innovation"
+  ],
+  "phrases": [
+    "red tape",
+    "onerous regulation",
+    "global leadership",
+    "america private sector",
+    "bureaucratic red tape",
+    "president trump",
+    "multiple step",
+    "biden executive order",
+    "early stage",
+    "state federal level",
+    "federal government",
+    "burdensome ai regulation",
+    "state right",
+    "prudent law",
+    "recommend policy actions",
+    "science technology policy",
+    "current federal regulation",
+    "relevant federal agency",
+    "appropriate \n action",
+    "executive \n order",
+    "\n federal agency",
+    "federal agency",
+    "applicable law",
+    "funding decision",
+    "federal communications commission",
+    "agency ability",
+    "\n communications act",
+    "\n previous administration",
+    "ftc final order",
+    "consent decree"
+  ],
+  "token_frequencies": {
+    "federal": 9,
+    "state": 6,
+    "funding": 5,
+    "innovation": 4,
+    "lead": 4,
+    "agency": 4,
+    "regulatory": 3,
+    "unduly": 3,
+    "policy": 3,
+    "hinder": 3,
+    "work": 3,
+    "red": 2,
+    "tape": 2,
+    "onerous": 2,
+    "executive": 2,
+    "regime": 2,
+    "relate": 2,
+    "interfere": 2,
+    "law": 2,
+    "office": 2,
+    "appropriate": 2,
+    "omb": 2,
+    "consistent": 2,
+    "ensure": 2,
+    "communications": 2,
+    "commission": 2,
+    "review": 2,
+    "ftc": 2,
+    "burden": 2,
+    "remove": 1,
+    "maintain": 1,
+    "global": 1,
+    "leadership": 1,
+    "america": 1,
+    "private": 1,
+    "sector": 1,
+    "unencumbered": 1,
+    "bureaucratic": 1,
+    "president": 1,
+    "trump": 1,
+    "take": 1,
+    "multiple": 1,
+    "step": 1,
+    "goal": 1,
+    "rescind": 1,
+    "biden": 1,
+    "foreshadow": 1,
+    "far": 1,
+    "important": 1,
+    "smother": 1,
+    "bureaucracy": 1,
+    "early": 1,
+    "stage": 1,
+    "level": 1,
+    "government": 1,
+    "burdensome": 1,
+    "waste": 1,
+    "fund": 1,
+    "right": 1,
+    "pass": 1,
+    "prudent": 1,
+    "restrictive": 1,
+    "recommend": 1,
+    "actions": 1,
+    "science": 1,
+    "ostp": 1,
+    "launch": 1,
+    "information": 1,
+    "business": 1,
+    "public": 1,
+    "large": 1,
+    "current": 1,
+    "adoption": 1,
+    "relevant": 1,
+    "action": 1,
+    "management": 1,
+    "budget": 1,
+    "unleash": 1,
+    "prosperity": 1,
+    "deregulation": 1,
+    "identify": 1,
+    "revise": 1,
+    "repeal": 1,
+    "rule": 1,
+    "memoranda": 1,
+    "administrative": 1,
+    "guidance": 1,
+    "statement": 1,
+    "interagency": 1,
+    "agreement": 1,
+    "unnecessarily": 1,
+    "development": 1,
+    "deployment": 1,
+    "discretionary": 1,
+    "program": 1,
+    "applicable": 1,
+    "consider": 1,
+    "climate": 1,
+    "make": 1,
+    "limit": 1,
+    "award": 1,
+    "fcc": 1,
+    "evaluate": 1,
+    "ability": 1,
+    "carry": 1,
+    "obligation": 1,
+    "authority": 1,
+    "trade": 1,
+    "investigation": 1,
+    "commence": 1,
+    "previous": 1,
+    "advance": 1,
+    "theory": 1,
+    "liability": 1,
+    "furthermore": 1,
+    "final": 1,
+    "consent": 1,
+    "decree": 1,
+    "injunction": 1,
+    "seek": 1,
+    "modify": 1,
+    "set": 1,
+    "aside": 1
+  },
+  "top_tokens": [
+    {
+      "token": "federal",
+      "count": 9
+    },
+    {
+      "token": "state",
+      "count": 6
+    },
+    {
+      "token": "funding",
+      "count": 5
+    },
+    {
+      "token": "innovation",
+      "count": 4
+    },
+    {
+      "token": "lead",
+      "count": 4
+    },
+    {
+      "token": "agency",
+      "count": 4
+    },
+    {
+      "token": "regulatory",
+      "count": 3
+    },
+    {
+      "token": "unduly",
+      "count": 3
+    },
+    {
+      "token": "policy",
+      "count": 3
+    },
+    {
+      "token": "hinder",
+      "count": 3
+    },
+    {
+      "token": "work",
+      "count": 3
+    },
+    {
+      "token": "red",
+      "count": 2
+    },
+    {
+      "token": "tape",
+      "count": 2
+    },
+    {
+      "token": "onerous",
+      "count": 2
+    },
+    {
+      "token": "executive",
+      "count": 2
+    },
+    {
+      "token": "regime",
+      "count": 2
+    },
+    {
+      "token": "relate",
+      "count": 2
+    },
+    {
+      "token": "interfere",
+      "count": 2
+    },
+    {
+      "token": "law",
+      "count": 2
+    },
+    {
+      "token": "office",
+      "count": 2
+    },
+    {
+      "token": "appropriate",
+      "count": 2
+    },
+    {
+      "token": "omb",
+      "count": 2
+    },
+    {
+      "token": "consistent",
+      "count": 2
+    },
+    {
+      "token": "ensure",
+      "count": 2
+    },
+    {
+      "token": "communications",
+      "count": 2
+    },
+    {
+      "token": "commission",
+      "count": 2
+    },
+    {
+      "token": "review",
+      "count": 2
+    },
+    {
+      "token": "ftc",
+      "count": 2
+    },
+    {
+      "token": "burden",
+      "count": 2
+    },
+    {
+      "token": "remove",
+      "count": 1
+    },
+    {
+      "token": "maintain",
+      "count": 1
+    },
+    {
+      "token": "global",
+      "count": 1
+    },
+    {
+      "token": "leadership",
+      "count": 1
+    },
+    {
+      "token": "america",
+      "count": 1
+    },
+    {
+      "token": "private",
+      "count": 1
+    },
+    {
+      "token": "sector",
+      "count": 1
+    },
+    {
+      "token": "unencumbered",
+      "count": 1
+    },
+    {
+      "token": "bureaucratic",
+      "count": 1
+    },
+    {
+      "token": "president",
+      "count": 1
+    },
+    {
+      "token": "trump",
+      "count": 1
+    },
+    {
+      "token": "take",
+      "count": 1
+    },
+    {
+      "token": "multiple",
+      "count": 1
+    },
+    {
+      "token": "step",
+      "count": 1
+    },
+    {
+      "token": "goal",
+      "count": 1
+    },
+    {
+      "token": "rescind",
+      "count": 1
+    },
+    {
+      "token": "biden",
+      "count": 1
+    },
+    {
+      "token": "foreshadow",
+      "count": 1
+    },
+    {
+      "token": "far",
+      "count": 1
+    },
+    {
+      "token": "important",
+      "count": 1
+    },
+    {
+      "token": "smother",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "red tape",
+    "onerous regulation",
+    "global leadership",
+    "america private sector",
+    "bureaucratic red tape",
+    "president trump",
+    "multiple step",
+    "biden executive order",
+    "early stage",
+    "state federal level",
+    "federal government",
+    "burdensome ai regulation",
+    "state right",
+    "prudent law",
+    "recommend policy actions",
+    "science technology policy",
+    "current federal regulation",
+    "relevant federal agency",
+    "appropriate \n action",
+    "executive \n order",
+    "\n federal agency",
+    "federal agency",
+    "applicable law",
+    "funding decision",
+    "federal communications commission",
+    "agency ability",
+    "\n communications act",
+    "\n previous administration",
+    "ftc final order",
+    "consent decree"
+  ]
+}

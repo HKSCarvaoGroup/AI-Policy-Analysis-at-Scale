@@ -1,0 +1,94 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Restore American Semiconductor Manufacturing.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Restore American Semiconductor Manufacturing.docx
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:54
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,106 characters
+Total tokens: 94
+Unique tokens: 73
+Total phrases: 16
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. semiconductor                  (7 occurrences)
+ 2. manufacturing                  (5 occurrences)
+ 3. american                       (3 occurrences)
+ 4. lead                           (3 occurrences)
+ 5. doc                            (3 occurrences)
+ 6. america                        (2 occurrences)
+ 7. taxpayer                       (2 occurrences)
+ 8. policy                         (2 occurrences)
+ 9. chips                          (2 occurrences)
+10. program                        (2 occurrences)
+11. restore                        (1 occurrences)
+12. jump                           (1 occurrences)
+13. start                          (1 occurrences)
+14. modern                         (1 occurrences)
+15. invention                      (1 occurrences)
+16. bring                          (1 occurrences)
+17. soil                           (1 occurrences)
+18. revitalized                    (1 occurrences)
+19. chip                           (1 occurrences)
+20. industry                       (1 occurrences)
+21. generate                       (1 occurrences)
+22. thousand                       (1 occurrences)
+23. high                           (1 occurrences)
+24. pay                            (1 occurrences)
+25. job                            (1 occurrences)
+26. reinforce                      (1 occurrences)
+27. technological                  (1 occurrences)
+28. leadership                     (1 occurrences)
+29. protect                        (1 occurrences)
+30. supply                         (1 occurrences)
+31. chain                          (1 occurrences)
+32. disruption                     (1 occurrences)
+33. foreign                        (1 occurrences)
+34. rival                          (1 occurrences)
+35. trump                          (1 occurrences)
+36. revitalization                 (1 occurrences)
+37. make                           (1 occurrences)
+38. bad                            (1 occurrences)
+39. deal                           (1 occurrences)
+40. saddle                         (1 occurrences)
+41. company                        (1 occurrences)
+42. sweeping                       (1 occurrences)
+43. ideological                    (1 occurrences)
+44. agenda                         (1 occurrences)
+45. recommend                      (1 occurrences)
+46. actions                        (1 occurrences)
+47. revamp                         (1 occurrences)
+48. office                         (1 occurrences)
+49. continue                       (1 occurrences)
+50. focus                          (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. 
+ semiconductor
+ 2. semiconductor manufacturing
+ 3. u.s. soil
+ 4. technological leadership
+ 5. supply chain
+ 6. foreign rival
+ 7. trump administration
+ 8. bad deal
+ 9. american taxpayer
+10. sweeping ideological agenda
+11. recommend policy actions
+12. strong return
+13. american taxpayer
+14. extraneous policy requirement
+15. advanced ai tool
+16. semiconductor manufacturing

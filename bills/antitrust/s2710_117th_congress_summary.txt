@@ -1,0 +1,142 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: s2710_117th_congress
+================================================================================
+
+Document Information:
+  Title: s2710_117th_congress
+  Category: antitrust
+  Processed: 2026-01-21 02:35:43
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 23,018 characters
+Total tokens: 1,433
+Unique tokens: 351
+Total phrases: 380
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. app                            (110 occurrences)
+ 2. store                          (43 occurrences)
+ 3. company                        (42 occurrences)
+ 4. developer                      (35 occurrences)
+ 5. term                           (33 occurrences)
+ 6. party                          (32 occurrences)
+ 7. business                       (25 occurrences)
+ 8. federal                        (20 occurrences)
+ 9. court                          (20 occurrences)
+10. trade                          (17 occurrences)
+11. action                         (16 occurrences)
+12. commission                     (16 occurrences)
+13. attorney                       (14 occurrences)
+14. general                        (13 occurrences)
+15. covered                        (13 occurrences)
+16. state                          (13 occurrences)
+17. damage                         (13 occurrences)
+18. application                    (12 occurrences)
+19. service                        (12 occurrences)
+20. own                            (12 occurrences)
+21. control                        (12 occurrences)
+22. payment                        (12 occurrences)
+23. partner                        (12 occurrences)
+24. condition                      (12 occurrences)
+25. purpose                        (11 occurrences)
+26. operating                      (11 occurrences)
+27. law                            (11 occurrences)
+28. apps                           (10 occurrences)
+29. device                         (9 occurrences)
+30. cost                           (8 occurrences)
+31. interest                       (8 occurrences)
+32. prevent                        (8 occurrences)
+33. seq                            (8 occurrences)
+34. relief                         (8 occurrences)
+35. district                       (8 occurrences)
+36. award                          (8 occurrences)
+37. period                         (8 occurrences)
+38. circumstance                   (8 occurrences)
+39. software                       (7 occurrences)
+40. information                    (7 occurrences)
+41. security                       (7 occurrences)
+42. impose                         (6 occurrences)
+43. appropriate                    (6 occurrences)
+44. apply                          (6 occurrences)
+45. privacy                        (6 occurrences)
+46. suit                           (6 occurrences)
+47. oppose                         (6 occurrences)
+48. rule                           (6 occurrences)
+49. injunctive                     (6 occurrences)
+50. loss                           (6 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. gatekeeper power
+ 2. app economy
+ 3. short title
+ 4. 1 app.--the term
+ 5. ` ` app
+ 6. software 
+ application
+ 7. electronic service
+ 8. mobile device
+ 9. 2 app
+10. software application
+11. 
+ electronic service
+12. party 
+ developer
+13. mobile device
+14. app store
+15. united states
+16. 
+ person
+17. app store
+18. user 
+ interface
+19. 
+ app
+20. non public datum
+21. app app store
+22. covered company
+23. 
+ course
+24. app store
+25. 
+ operating system
+26. competitive app market
+27. tying.--a covered company
+28. covered company
+29. 
+ business partner
+30. app 
+ store
+31. operating system
+32. app 
+ store
+33. price term
+34. app store
+35. app store
+36. punitive action
+37. 
+ favorable term
+38. different pricing term
+39. app payment system
+40. app 
+ store
+41. direct outreach
+42. legitimate business offer
+43. product service offering
+44. 
+ operating system
+45. operating system configuration
+46. app 
+ store
+47. readily accessible mean
+48. operating system
+49. party apps
+50. app stores

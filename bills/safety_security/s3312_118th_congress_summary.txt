@@ -1,0 +1,133 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: s3312_118th_congress
+================================================================================
+
+Document Information:
+  Title: s3312_118th_congress
+  Category: safety_security
+  Processed: 2026-01-21 02:36:52
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 65,379 characters
+Total tokens: 3,312
+Unique tokens: 750
+Total phrases: 693
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. impact                         (136 occurrences)
+ 2. critical                       (83 occurrences)
+ 3. standard                       (71 occurrences)
+ 4. risk                           (63 occurrences)
+ 5. organization                   (63 occurrences)
+ 6. high                           (47 occurrences)
+ 7. agency                         (44 occurrences)
+ 8. content                        (37 occurrences)
+ 9. deployer                       (36 occurrences)
+10. federal                        (34 occurrences)
+11. plan                           (33 occurrences)
+12. tevv                           (31 occurrences)
+13. information                    (30 occurrences)
+14. appropriate                    (30 occurrences)
+15. management                     (29 occurrences)
+16. issue                          (28 occurrences)
+17. developer                      (24 occurrences)
+18. committee                      (23 occurrences)
+19. oversight                      (22 occurrences)
+20. term                           (22 occurrences)
+21. government                     (21 occurrences)
+22. action                         (21 occurrences)
+23. process                        (20 occurrences)
+24. noncompliance                  (20 occurrences)
+25. assessment                     (19 occurrences)
+26. relate                         (19 occurrences)
+27. enactment                      (18 occurrences)
+28. develop                        (18 occurrences)
+29. consider                       (18 occurrences)
+30. describe                       (18 occurrences)
+31. year                           (18 occurrences)
+32. respect                        (18 occurrences)
+33. guideline                      (17 occurrences)
+34. iii                            (17 occurrences)
+35. online                         (16 occurrences)
+36. recommendation                 (16 occurrences)
+37. relevant                       (16 occurrences)
+38. public                         (16 occurrences)
+39. base                           (15 occurrences)
+40. later                          (15 occurrences)
+41. application                    (15 occurrences)
+42. national                       (15 occurrences)
+43. applicable                     (15 occurrences)
+44. model                          (14 occurrences)
+45. deploy                         (14 occurrences)
+46. purpose                        (13 occurrences)
+47. review                         (13 occurrences)
+48. development                    (12 occurrences)
+49. transparency                   (12 occurrences)
+50. education                      (12 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. artificial intelligence innovation
+ 2. short title
+ 3. accountability act
+ 4. 2 table
+ 5. short title
+ 6. 2 table
+ 7. artificial intelligence research
+ 8. innovation 
+ sec
+ 9. online content authenticity
+10. provenance standard
+11. anomalous behavior
+12. comptroller general study
+13. good practice
+14. title ii
+15. federal agency
+16. budget oversight
+17. agency oversight plan
+18. risk management assessment
+19. 208 enforcement
+20. developer deployer overlap
+21. artificial intelligence research
+22. innovation 
+ sec
+23. united states code
+24. data model
+25. data 
+ asset
+26. computer program
+27. artificial intelligence system
+28. 25 term
+29. explicit implicit objective
+30. authenticity provenance information
+31. digital 
+ content
+32. human author
+33. 2 elements.--the research
+34. secure mandatory method
+35. human content
+36. provenance information
+37. unique credential
+38. b method
+39. digital content provenance
+40. c methods
+41. digital content provenance
+42. d technologies
+43. e mechanism
+44. content producer
+45. f use
+46. related process
+47. research 
+ directive
+48. national 
+ institute
+49. 15 u.s.c. 278h-
+50. b technical assistance

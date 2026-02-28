@@ -1,0 +1,141 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: s1775_119th_congress
+================================================================================
+
+Document Information:
+  Title: s1775_119th_congress
+  Category: national_security
+  Processed: 2026-01-21 02:36:33
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 6,695 characters
+Total tokens: 396
+Unique tokens: 220
+Total phrases: 101
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. defense                        (17 occurrences)
+ 2. cloud                          (16 occurrences)
+ 3. term                           (13 occurrences)
+ 4. provider                       (11 occurrences)
+ 5. infrastructure                 (10 occurrences)
+ 6. foundation                     (10 occurrences)
+ 7. model                          (10 occurrences)
+ 8. national                       (6 occurrences)
+ 9. security                       (6 occurrences)
+10. exemption                      (6 occurrences)
+11. procurement                    (5 occurrences)
+12. government                     (5 occurrences)
+13. competition                    (4 occurrences)
+14. business                       (4 occurrences)
+15. public                         (4 occurrences)
+16. ensure                         (4 occurrences)
+17. meaning                        (3 occurrences)
+18. give                           (3 occurrences)
+19. computing                      (3 occurrences)
+20. company                        (3 occurrences)
+21. engage                         (3 occurrences)
+22. sale                           (3 occurrences)
+23. licensing                      (3 occurrences)
+24. customer                       (3 occurrences)
+25. individual                     (3 occurrences)
+26. congressional                  (3 occurrences)
+27. digital                        (3 occurrences)
+28. multi                          (3 occurrences)
+29. service                        (3 occurrences)
+30. appropriate                    (3 occurrences)
+31. acquisition                    (3 occurrences)
+32. purpose                        (3 occurrences)
+33. product                        (3 occurrences)
+34. issue                          (3 occurrences)
+35. protect                        (2 occurrences)
+36. committee                      (2 occurrences)
+37. contract                       (2 occurrences)
+38. year                           (2 occurrences)
+39. transmit                       (2 occurrences)
+40. process                        (2 occurrences)
+41. exhibit                        (2 occurrences)
+42. application                    (2 occurrences)
+43. program                        (2 occurrences)
+44. interoperability               (2 occurrences)
+45. resiliency                     (2 occurrences)
+46. solution                       (2 occurrences)
+47. competitive                    (2 occurrences)
+48. right                          (2 occurrences)
+49. prioritize                     (2 occurrences)
+50. open                           (2 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. certain requirement
+ 2. datum 
+ infrastructure
+ 3. foundation model procurement
+ 4. short title
+ 5. cloud competition
+ 6. defense act
+ 7. 2 ensuring
+ 8. artificial intelligence procurement
+ 9. definitions.--in section
+10. 1 artificial intelligence
+11. ` ` ai
+12. 2 cloud
+13. 
+ meaning
+14. special publication
+15. 
+ national institute
+16. 
+ successor document
+17. 
+ company
+18. cloud 
+ computing
+19. committees.--the term
+20. 
+ term
+21. united states code
+22. cloud provider
+23. datum infrastructure provider
+24. 
+ department
+25. underlie computer
+26. software system
+27. digital datum system
+28. 
+ provision
+29. datum infrastructure
+30. self supervision
+31. 1,000,000,000 parameter
+32. wide range
+33. national economic security
+34. national public health
+35. foundation model
+36. program portability
+37. host 
+ application
+38. multiple cloud provider
+39. operational management consistency
+40. comprehensive 
+ visibility
+41. b cloud
+42. data infrastructure
+43. foundation model procurement
+44. requirements.--the secretary
+45. contracting 
+ provision
+46. cloud provider
+47. foundation model provider
+48. 
+ procurement
+49. cloud computing
+50. datum 
+ infrastructure

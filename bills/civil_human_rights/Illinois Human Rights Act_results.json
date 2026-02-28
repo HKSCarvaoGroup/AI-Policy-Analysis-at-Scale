@@ -1,0 +1,480 @@
+{
+  "bill_info": {
+    "title": "Illinois Human Rights Act",
+    "category": "civil_human_rights",
+    "processed_date": "2026-01-21T02:35:47.477359"
+  },
+  "statistics": {
+    "raw_text_length": 1973,
+    "total_tokens": 114,
+    "total_phrases": 30,
+    "unique_tokens": 83
+  },
+  "tokens": [
+    "concern",
+    "business",
+    "base",
+    "explicit",
+    "implicit",
+    "objective",
+    "infer",
+    "input",
+    "receive",
+    "generate",
+    "output",
+    "prediction",
+    "content",
+    "recommendation",
+    "influence",
+    "physical",
+    "virtual",
+    "environment",
+    "generative",
+    "generative",
+    "generative",
+    "automate",
+    "computing",
+    "prompt",
+    "human",
+    "prompt",
+    "description",
+    "query",
+    "produce",
+    "output",
+    "simulate",
+    "human",
+    "produce",
+    "content",
+    "limit",
+    "following",
+    "textual",
+    "output",
+    "short",
+    "answer",
+    "essay",
+    "poetry",
+    "long",
+    "composition",
+    "answer",
+    "image",
+    "output",
+    "fine",
+    "photograph",
+    "conceptual",
+    "diagram",
+    "image",
+    "multimedia",
+    "output",
+    "audio",
+    "video",
+    "form",
+    "composition",
+    "song",
+    "short",
+    "form",
+    "long",
+    "form",
+    "audio",
+    "video",
+    "content",
+    "produce",
+    "human",
+    "respect",
+    "recruitment",
+    "hiring",
+    "promotion",
+    "renewal",
+    "employment",
+    "selection",
+    "training",
+    "apprenticeship",
+    "discharge",
+    "discipline",
+    "tenure",
+    "term",
+    "privilege",
+    "condition",
+    "employment",
+    "employer",
+    "effect",
+    "subject",
+    "employee",
+    "discrimination",
+    "basis",
+    "protect",
+    "class",
+    "zip",
+    "code",
+    "proxy",
+    "protect",
+    "class",
+    "employer",
+    "fail",
+    "employee",
+    "employer",
+    "purpose",
+    "describe",
+    "adopt",
+    "rule",
+    "necessary",
+    "implementation",
+    "enforcement",
+    "subdivision",
+    "limit",
+    "rule",
+    "circumstance",
+    "condition",
+    "period"
+  ],
+  "phrases": [
+    "m artificial intelligence",
+    "artificial intelligence",
+    "machine base system",
+    "artificial intelligence",
+    "generative artificial intelligence",
+    "automate computing system",
+    "human prompt",
+    "short answer",
+    "long composition",
+    "2 image output",
+    "fine art",
+    "conceptual art",
+    "\n image",
+    "3 multimedia output",
+    "\n form",
+    "4 content",
+    "human mean",
+    "l use",
+    "artificial intelligence",
+    "artificial \n intelligence",
+    "subject \n employee",
+    "protect \n class",
+    "zip code",
+    "\n proxy",
+    "protect class",
+    "\n employee",
+    "artificial \n intelligence",
+    "\n implementation",
+    "include limit rule",
+    "time period"
+  ],
+  "token_frequencies": {
+    "output": 5,
+    "content": 3,
+    "generative": 3,
+    "human": 3,
+    "produce": 3,
+    "form": 3,
+    "employer": 3,
+    "prompt": 2,
+    "limit": 2,
+    "short": 2,
+    "answer": 2,
+    "long": 2,
+    "composition": 2,
+    "image": 2,
+    "audio": 2,
+    "video": 2,
+    "employment": 2,
+    "condition": 2,
+    "employee": 2,
+    "protect": 2,
+    "class": 2,
+    "rule": 2,
+    "concern": 1,
+    "business": 1,
+    "base": 1,
+    "explicit": 1,
+    "implicit": 1,
+    "objective": 1,
+    "infer": 1,
+    "input": 1,
+    "receive": 1,
+    "generate": 1,
+    "prediction": 1,
+    "recommendation": 1,
+    "influence": 1,
+    "physical": 1,
+    "virtual": 1,
+    "environment": 1,
+    "automate": 1,
+    "computing": 1,
+    "description": 1,
+    "query": 1,
+    "simulate": 1,
+    "following": 1,
+    "textual": 1,
+    "essay": 1,
+    "poetry": 1,
+    "fine": 1,
+    "photograph": 1,
+    "conceptual": 1,
+    "diagram": 1,
+    "multimedia": 1,
+    "song": 1,
+    "respect": 1,
+    "recruitment": 1,
+    "hiring": 1,
+    "promotion": 1,
+    "renewal": 1,
+    "selection": 1,
+    "training": 1,
+    "apprenticeship": 1,
+    "discharge": 1,
+    "discipline": 1,
+    "tenure": 1,
+    "term": 1,
+    "privilege": 1,
+    "effect": 1,
+    "subject": 1,
+    "discrimination": 1,
+    "basis": 1,
+    "zip": 1,
+    "code": 1,
+    "proxy": 1,
+    "fail": 1,
+    "purpose": 1,
+    "describe": 1,
+    "adopt": 1,
+    "necessary": 1,
+    "implementation": 1,
+    "enforcement": 1,
+    "subdivision": 1,
+    "circumstance": 1,
+    "period": 1
+  },
+  "top_tokens": [
+    {
+      "token": "output",
+      "count": 5
+    },
+    {
+      "token": "content",
+      "count": 3
+    },
+    {
+      "token": "generative",
+      "count": 3
+    },
+    {
+      "token": "human",
+      "count": 3
+    },
+    {
+      "token": "produce",
+      "count": 3
+    },
+    {
+      "token": "form",
+      "count": 3
+    },
+    {
+      "token": "employer",
+      "count": 3
+    },
+    {
+      "token": "prompt",
+      "count": 2
+    },
+    {
+      "token": "limit",
+      "count": 2
+    },
+    {
+      "token": "short",
+      "count": 2
+    },
+    {
+      "token": "answer",
+      "count": 2
+    },
+    {
+      "token": "long",
+      "count": 2
+    },
+    {
+      "token": "composition",
+      "count": 2
+    },
+    {
+      "token": "image",
+      "count": 2
+    },
+    {
+      "token": "audio",
+      "count": 2
+    },
+    {
+      "token": "video",
+      "count": 2
+    },
+    {
+      "token": "employment",
+      "count": 2
+    },
+    {
+      "token": "condition",
+      "count": 2
+    },
+    {
+      "token": "employee",
+      "count": 2
+    },
+    {
+      "token": "protect",
+      "count": 2
+    },
+    {
+      "token": "class",
+      "count": 2
+    },
+    {
+      "token": "rule",
+      "count": 2
+    },
+    {
+      "token": "concern",
+      "count": 1
+    },
+    {
+      "token": "business",
+      "count": 1
+    },
+    {
+      "token": "base",
+      "count": 1
+    },
+    {
+      "token": "explicit",
+      "count": 1
+    },
+    {
+      "token": "implicit",
+      "count": 1
+    },
+    {
+      "token": "objective",
+      "count": 1
+    },
+    {
+      "token": "infer",
+      "count": 1
+    },
+    {
+      "token": "input",
+      "count": 1
+    },
+    {
+      "token": "receive",
+      "count": 1
+    },
+    {
+      "token": "generate",
+      "count": 1
+    },
+    {
+      "token": "prediction",
+      "count": 1
+    },
+    {
+      "token": "recommendation",
+      "count": 1
+    },
+    {
+      "token": "influence",
+      "count": 1
+    },
+    {
+      "token": "physical",
+      "count": 1
+    },
+    {
+      "token": "virtual",
+      "count": 1
+    },
+    {
+      "token": "environment",
+      "count": 1
+    },
+    {
+      "token": "automate",
+      "count": 1
+    },
+    {
+      "token": "computing",
+      "count": 1
+    },
+    {
+      "token": "description",
+      "count": 1
+    },
+    {
+      "token": "query",
+      "count": 1
+    },
+    {
+      "token": "simulate",
+      "count": 1
+    },
+    {
+      "token": "following",
+      "count": 1
+    },
+    {
+      "token": "textual",
+      "count": 1
+    },
+    {
+      "token": "essay",
+      "count": 1
+    },
+    {
+      "token": "poetry",
+      "count": 1
+    },
+    {
+      "token": "fine",
+      "count": 1
+    },
+    {
+      "token": "photograph",
+      "count": 1
+    },
+    {
+      "token": "conceptual",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "m artificial intelligence",
+    "artificial intelligence",
+    "machine base system",
+    "artificial intelligence",
+    "generative artificial intelligence",
+    "automate computing system",
+    "human prompt",
+    "short answer",
+    "long composition",
+    "2 image output",
+    "fine art",
+    "conceptual art",
+    "\n image",
+    "3 multimedia output",
+    "\n form",
+    "4 content",
+    "human mean",
+    "l use",
+    "artificial intelligence",
+    "artificial \n intelligence",
+    "subject \n employee",
+    "protect \n class",
+    "zip code",
+    "\n proxy",
+    "protect class",
+    "\n employee",
+    "artificial \n intelligence",
+    "\n implementation",
+    "include limit rule",
+    "time period"
+  ]
+}

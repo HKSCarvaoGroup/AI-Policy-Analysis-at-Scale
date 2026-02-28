@@ -1,0 +1,116 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: Illinois Human Rights Act
+================================================================================
+
+Document Information:
+  Title: Illinois Human Rights Act
+  Category: civil_human_rights
+  Processed: 2026-01-21 02:35:47
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,973 characters
+Total tokens: 114
+Unique tokens: 83
+Total phrases: 30
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. output                         (5 occurrences)
+ 2. content                        (3 occurrences)
+ 3. generative                     (3 occurrences)
+ 4. human                          (3 occurrences)
+ 5. produce                        (3 occurrences)
+ 6. form                           (3 occurrences)
+ 7. employer                       (3 occurrences)
+ 8. prompt                         (2 occurrences)
+ 9. limit                          (2 occurrences)
+10. short                          (2 occurrences)
+11. answer                         (2 occurrences)
+12. long                           (2 occurrences)
+13. composition                    (2 occurrences)
+14. image                          (2 occurrences)
+15. audio                          (2 occurrences)
+16. video                          (2 occurrences)
+17. employment                     (2 occurrences)
+18. condition                      (2 occurrences)
+19. employee                       (2 occurrences)
+20. protect                        (2 occurrences)
+21. class                          (2 occurrences)
+22. rule                           (2 occurrences)
+23. concern                        (1 occurrences)
+24. business                       (1 occurrences)
+25. base                           (1 occurrences)
+26. explicit                       (1 occurrences)
+27. implicit                       (1 occurrences)
+28. objective                      (1 occurrences)
+29. infer                          (1 occurrences)
+30. input                          (1 occurrences)
+31. receive                        (1 occurrences)
+32. generate                       (1 occurrences)
+33. prediction                     (1 occurrences)
+34. recommendation                 (1 occurrences)
+35. influence                      (1 occurrences)
+36. physical                       (1 occurrences)
+37. virtual                        (1 occurrences)
+38. environment                    (1 occurrences)
+39. automate                       (1 occurrences)
+40. computing                      (1 occurrences)
+41. description                    (1 occurrences)
+42. query                          (1 occurrences)
+43. simulate                       (1 occurrences)
+44. following                      (1 occurrences)
+45. textual                        (1 occurrences)
+46. essay                          (1 occurrences)
+47. poetry                         (1 occurrences)
+48. fine                           (1 occurrences)
+49. photograph                     (1 occurrences)
+50. conceptual                     (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. m artificial intelligence
+ 2. artificial intelligence
+ 3. machine base system
+ 4. artificial intelligence
+ 5. generative artificial intelligence
+ 6. automate computing system
+ 7. human prompt
+ 8. short answer
+ 9. long composition
+10. 2 image output
+11. fine art
+12. conceptual art
+13. 
+ image
+14. 3 multimedia output
+15. 
+ form
+16. 4 content
+17. human mean
+18. l use
+19. artificial intelligence
+20. artificial 
+ intelligence
+21. subject 
+ employee
+22. protect 
+ class
+23. zip code
+24. 
+ proxy
+25. protect class
+26. 
+ employee
+27. artificial 
+ intelligence
+28. 
+ implementation
+29. include limit rule
+30. time period

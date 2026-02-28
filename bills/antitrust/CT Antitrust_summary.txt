@@ -1,0 +1,109 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: CT Antitrust
+================================================================================
+
+Document Information:
+  Title: CT Antitrust
+  Category: antitrust
+  Processed: 2026-01-21 02:35:34
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,702 characters
+Total tokens: 112
+Unique tokens: 71
+Total phrases: 26
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. revenue                        (5 occurrences)
+ 2. management                     (5 occurrences)
+ 3. device                         (5 occurrences)
+ 4. rent                           (4 occurrences)
+ 5. occupancy                      (4 occurrences)
+ 6. level                          (4 occurrences)
+ 7. competitor                     (3 occurrences)
+ 8. unit                           (3 occurrences)
+ 9. rental                         (3 occurrences)
+10. information                    (3 occurrences)
+11. general                        (3 occurrences)
+12. nonpublic                      (2 occurrences)
+13. local                          (2 occurrences)
+14. state                          (2 occurrences)
+15. purpose                        (2 occurrences)
+16. landlord                       (2 occurrences)
+17. product                        (2 occurrences)
+18. rate                           (2 occurrences)
+19. lease                          (2 occurrences)
+20. program                        (2 occurrences)
+21. statute                        (2 occurrences)
+22. commonly                       (1 occurrences)
+23. know                           (1 occurrences)
+24. software                       (1 occurrences)
+25. programmed                     (1 occurrences)
+26. automate                       (1 occurrences)
+27. process                        (1 occurrences)
+28. perform                        (1 occurrences)
+29. calculation                    (1 occurrences)
+30. concern                        (1 occurrences)
+31. wide                           (1 occurrences)
+32. advise                         (1 occurrences)
+33. leave                          (1 occurrences)
+34. vacant                         (1 occurrences)
+35. obtain                         (1 occurrences)
+36. incorporate                    (1 occurrences)
+37. publish                        (1 occurrences)
+38. exist                          (1 occurrences)
+39. aggregated                     (1 occurrences)
+40. manner                         (1 occurrences)
+41. recommend                      (1 occurrences)
+42. future                         (1 occurrences)
+43. income                         (1 occurrences)
+44. limit                          (1 occurrences)
+45. accordance                     (1 occurrences)
+46. affordable                     (1 occurrences)
+47. housing                        (1 occurrences)
+48. guideline                      (1 occurrences)
+49. federal                        (1 occurrences)
+50. available                      (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. revenue management device
+ 2. revenue management software
+ 3. occupancy level
+ 4. 
+ purpose
+ 5. exist rental datum
+ 6. aggregated manner
+ 7. rental rate
+ 8. occupancy level
+ 9. future lease
+10. rent income limit
+11. nonpublic competitor datum
+12. general public
+13. occupancy level
+14. lease start
+15. similar 
+ datum
+16. 
+ specific competitor
+17. related 
+ market
+18. unlawful practice
+19. 
+ general statute
+20. revenue management device
+21. rental rate
+22. occupancy level
+23. residential dwelling unit
+24. c violation
+25. investigation enforcement provision
+26. 
+ general statute

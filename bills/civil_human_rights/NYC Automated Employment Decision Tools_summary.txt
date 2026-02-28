@@ -1,0 +1,128 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: NYC Automated Employment Decision Tools
+================================================================================
+
+Document Information:
+  Title: NYC Automated Employment Decision Tools
+  Category: civil_human_rights
+  Processed: 2026-01-21 02:35:48
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 23,791 characters
+Total tokens: 1,654
+Unique tokens: 346
+Total phrases: 405
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. employment                     (70 occurrences)
+ 2. aedt                           (68 occurrences)
+ 3. bias                           (55 occurrences)
+ 4. audit                          (55 occurrences)
+ 5. employer                       (51 occurrences)
+ 6. category                       (48 occurrences)
+ 7. agency                         (41 occurrences)
+ 8. candidate                      (33 occurrences)
+ 9. rate                           (30 occurrences)
+10. hispanic                       (28 occurrences)
+11. latino                         (26 occurrences)
+12. selection                      (25 occurrences)
+13. impact                         (25 occurrences)
+14. ratio                          (23 occurrences)
+15. historical                     (22 occurrences)
+16. conduct                        (21 occurrences)
+17. native                         (18 occurrences)
+18. american                       (16 occurrences)
+19. auditor                        (15 occurrences)
+20. individual                     (15 occurrences)
+21. scoring                        (15 occurrences)
+22. rely                           (14 occurrences)
+23. rule                           (13 occurrences)
+24. code                           (13 occurrences)
+25. clarify                        (13 occurrences)
+26. independent                    (13 occurrences)
+27. employee                       (12 occurrences)
+28. race                           (12 occurrences)
+29. calculation                    (12 occurrences)
+30. calculate                      (11 occurrences)
+31. result                         (11 occurrences)
+32. test                           (11 occurrences)
+33. city                           (10 occurrences)
+34. ethnicity                      (10 occurrences)
+35. sex                            (10 occurrences)
+36. select                         (10 occurrences)
+37. score                          (10 occurrences)
+38. number                         (10 occurrences)
+39. male                           (10 occurrences)
+40. female                         (10 occurrences)
+41. black                          (10 occurrences)
+42. african                        (10 occurrences)
+43. consider                       (9 occurrences)
+44. promotion                      (9 occurrences)
+45. tool                           (8 occurrences)
+46. year                           (8 occurrences)
+47. example                        (8 occurrences)
+48. output                         (8 occurrences)
+49. york                           (7 occurrences)
+50. law                            (7 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. worker protection
+ 2. 20 104(b
+ 3. new york
+ 4. initial version
+ 5. public hearing
+ 6. second version
+ 7. 
+ rule
+ 8. public hearing
+ 9. worker protection
+10. new legislation
+11. local law
+12. employment agency
+13. bias audit
+14. bias audit
+15. certain notice
+16. job candidate
+17. bias audit
+18. selection rate
+19. race ethnicity
+20. sex category
+21. selection rate
+22. select category
+23. impact ratio
+24. employee selection procedures
+25. employment agency
+26. new law
+27. new rule
+28. bias audit
+29. publish result
+30. require bias audit
+31. employment agency
+32. employer employment agency
+33. employment agency
+34. law firm
+35. aedt developer
+36. advocacy organization
+37. second version
+38. propose rule
+39. great focus
+40. independent auditor
+41. financial interest
+42. require calculation
+43. required impact ratio
+44. sex category
+45. race ethnicity category
+46. intersectional category
+47. bias audit
+48. multiple employer
+49. bias audit
+50. historical datum

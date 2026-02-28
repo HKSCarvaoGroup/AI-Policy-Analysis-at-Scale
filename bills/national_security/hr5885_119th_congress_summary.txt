@@ -1,0 +1,143 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: hr5885_119th_congress
+================================================================================
+
+Document Information:
+  Title: hr5885_119th_congress
+  Category: national_security
+  Processed: 2026-01-21 02:36:32
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 12,038 characters
+Total tokens: 632
+Unique tokens: 228
+Total phrases: 132
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. circuit                        (35 occurrences)
+ 2. advanced                       (31 occurrences)
+ 3. product                        (25 occurrences)
+ 4. country                        (16 occurrences)
+ 5. license                        (14 occurrences)
+ 6. application                    (14 occurrences)
+ 7. term                           (14 occurrences)
+ 8. export                         (11 occurrences)
+ 9. control                        (10 occurrences)
+10. right                          (10 occurrences)
+11. refusal                        (9 occurrences)
+12. performance                    (9 occurrences)
+13. commerce                       (8 occurrences)
+14. respect                        (8 occurrences)
+15. concern                        (7 occurrences)
+16. transfer                       (7 occurrences)
+17. total                          (7 occurrences)
+18. processing                     (7 occurrences)
+19. integrate                      (6 occurrences)
+20. security                       (6 occurrences)
+21. public                         (6 occurrences)
+22. exercise                       (6 occurrences)
+23. material                       (6 occurrences)
+24. production                     (6 occurrences)
+25. federal                        (6 occurrences)
+26. entity                         (5 occurrences)
+27. industry                       (5 occurrences)
+28. reexport                       (5 occurrences)
+29. describe                       (5 occurrences)
+30. information                    (5 occurrences)
+31. backlog                        (5 occurrences)
+32. iii                            (5 occurrences)
+33. trust                          (5 occurrences)
+34. purchase                       (5 occurrences)
+35. integrated                     (4 occurrences)
+36. headquarter                    (4 occurrences)
+37. certification                  (4 occurrences)
+38. timeframe                      (4 occurrences)
+39. code                           (4 occurrences)
+40. regulations                    (4 occurrences)
+41. density                        (4 occurrences)
+42. bandwidth                      (4 occurrences)
+43. list                           (4 occurrences)
+44. follow                         (3 occurrences)
+45. certain                        (3 occurrences)
+46. ultimate                       (3 occurrences)
+47. enactment                      (3 occurrences)
+48. guidance                       (3 occurrences)
+49. base                           (3 occurrences)
+50. transaction                    (3 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. short title
+ 2. 2 prohibition
+ 3. prioritize country
+ 4. 1758a. control
+ 5. ` ` license
+ 6. cover advanced circuit
+ 7. 
+ entity
+ 8. ultimate parent company
+ 9. united states customers
+10. united states person
+11. 120 day
+12. 
+ date
+13. certification requirement
+14. ` ` information
+15. 
+ application
+16. 
+ public notice
+17. united states person
+18. united states person
+19. public notice
+20. 
+ refusal
+21. 
+ application
+22. 
+ refusal
+23. good faith
+24. 
+ require timeframe
+25. ` e
+26. material fact
+27. united states person
+28. 
+ right
+29. material 
+ step
+30. 
+ require timeframe
+31. united states person
+32. 
+ license
+33. ` ` ii
+34. production line
+35. united states person
+36. advantageous pricing
+37. foreign person
+38. 
+ refusal
+39. federal official
+40. united states person
+41. united states person
+42. certain license requirement
+43. general.--the requirement
+44. federal 
+ regulations
+45. cover advanced circuit
+46. cover advanced circuit
+47. ` `
+48. 
+ country
+49. ` ` b
+50. 
+ ownership

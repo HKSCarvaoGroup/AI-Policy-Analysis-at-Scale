@@ -1,0 +1,136 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: s1792_119th_congress
+================================================================================
+
+Document Information:
+  Title: s1792_119th_congress
+  Category: safety_security
+  Processed: 2026-01-21 02:36:49
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 9,082 characters
+Total tokens: 452
+Unique tokens: 252
+Total phrases: 122
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. individual                     (20 occurrences)
+ 2. action                         (13 occurrences)
+ 3. security                       (11 occurrences)
+ 4. term                           (10 occurrences)
+ 5. commerce                       (9 occurrences)
+ 6. vulnerability                  (8 occurrences)
+ 7. labor                          (7 occurrences)
+ 8. complaint                      (7 occurrences)
+ 9. employer                       (6 occurrences)
+10. contractor                     (5 occurrences)
+11. bring                          (5 occurrences)
+12. employment                     (4 occurrences)
+13. law                            (4 occurrences)
+14. software                       (4 occurrences)
+15. activity                       (4 occurrences)
+16. industry                       (4 occurrences)
+17. independent                    (4 occurrences)
+18. respect                        (4 occurrences)
+19. work                           (4 occurrences)
+20. condition                      (4 occurrences)
+21. reasonably                     (4 occurrences)
+22. appropriate                    (4 occurrences)
+23. whistleblower                  (3 occurrences)
+24. emerge                         (3 occurrences)
+25. task                           (3 occurrences)
+26. human                          (3 occurrences)
+27. set                            (3 occurrences)
+28. design                         (3 occurrences)
+29. agency                         (3 occurrences)
+30. affect                         (3 occurrences)
+31. employee                       (3 occurrences)
+32. information                    (3 occurrences)
+33. believe                        (3 occurrences)
+34. regulatory                     (3 occurrences)
+35. describe                       (3 occurrences)
+36. court                          (3 occurrences)
+37. year                           (3 occurrences)
+38. purpose                        (2 occurrences)
+39. protection                     (2 occurrences)
+40. failure                        (2 occurrences)
+41. entity                         (2 occurrences)
+42. rule                           (2 occurrences)
+43. relate                         (2 occurrences)
+44. development                    (2 occurrences)
+45. deployment                     (2 occurrences)
+46. public                         (2 occurrences)
+47. circumstance                   (2 occurrences)
+48. performance                    (2 occurrences)
+49. develop                        (2 occurrences)
+50. physical                       (2 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. employment discrimination
+ 2. ai security vulnerability
+ 3. ai violation
+ 4. short title
+ 5. foreign 
+ entity
+ 6. federal law
+ 7. 
+ development
+ 8. artificial 
+ intelligence
+ 9. artificial intelligence
+10. public safety
+11. public health
+12. national security
+13. artificial system
+14. vary unpredictable circumstance
+15. significant human oversight
+16. datum 
+ set
+17. artificial system
+18. computer 
+ software
+19. physical hardware
+20. human like perception
+21. physical action
+22. artificial system
+23. cognitive architecture
+24. neural network
+25. machine 
+ learning
+26. cognitive 
+ task
+27. e artificial system
+28. intelligent software agent
+29. embody robot
+30. decision 
+ making
+31. data system
+32. artificial intelligence
+33. data system
+34. operational activity
+35. technology system
+36. common commercial product
+37. artificial intelligence
+38. word processor
+39. navigation system
+40. 5 commerce.--the term
+41. ` commerce
+42. ` ` industry
+43. labor dispute
+44. free flow
+45. ` commerce
+46. independent contractor
+47. 
+ independent contractor
+48. ai security vulnerability
+49. artificial system
+50. cover individual

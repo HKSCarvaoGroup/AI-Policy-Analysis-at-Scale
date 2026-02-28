@@ -1,0 +1,140 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: hr3826_117th_congress
+================================================================================
+
+Document Information:
+  Title: hr3826_117th_congress
+  Category: antitrust
+  Processed: 2026-01-21 02:35:41
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 14,764 characters
+Total tokens: 819
+Unique tokens: 336
+Total phrases: 202
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. platform                       (40 occurrences)
+ 2. commission                     (23 occurrences)
+ 3. state                          (14 occurrences)
+ 4. term                           (12 occurrences)
+ 5. court                          (12 occurrences)
+ 6. service                        (11 occurrences)
+ 7. justice                        (10 occurrences)
+ 8. designation                    (10 occurrences)
+ 9. foreign                        (10 occurrences)
+10. online                         (9 occurrences)
+11. operator                       (9 occurrences)
+12. sale                           (9 occurrences)
+13. attorney                       (9 occurrences)
+14. party                          (9 occurrences)
+15. competition                    (8 occurrences)
+16. product                        (7 occurrences)
+17. federal                        (7 occurrences)
+18. business                       (7 occurrences)
+19. issue                          (7 occurrences)
+20. damage                         (7 occurrences)
+21. covered                        (6 occurrences)
+22. antitrust                      (6 occurrences)
+23. trade                          (6 occurrences)
+24. control                        (6 occurrences)
+25. have                           (6 occurrences)
+26. year                           (6 occurrences)
+27. action                         (6 occurrences)
+28. district                       (6 occurrences)
+29. market                         (5 occurrences)
+30. directly                       (5 occurrences)
+31. activity                       (5 occurrences)
+32. respect                        (5 occurrences)
+33. purpose                        (5 occurrences)
+34. law                            (5 occurrences)
+35. percent                        (5 occurrences)
+36. base                           (5 occurrences)
+37. application                    (5 occurrences)
+38. period                         (5 occurrences)
+39. general                        (5 occurrences)
+40. subject                        (5 occurrences)
+41. relief                         (5 occurrences)
+42. suit                           (5 occurrences)
+43. claim                          (5 occurrences)
+44. acquisition                    (4 occurrences)
+45. unlawful                       (4 occurrences)
+46. acquire                        (4 occurrences)
+47. engage                         (4 occurrences)
+48. commerce                       (4 occurrences)
+49. clayton                        (4 occurrences)
+50. increase                       (4 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. economic opportunity
+ 2. digital market
+ 3. certain acquisition
+ 4. dominant online platform
+ 5. short title
+ 6. opportunity 
+ act
+ 7. 2 unlawful acquisitions
+ 8. share 
+ capital
+ 9. 
+ activity
+10. b exclusion.--an acquisition
+11. clayton act
+12. 2 acquire asset
+13. acquire stock
+14. cover platform
+15. covered platform
+16. cover platform operator
+17. cover platform
+18. product 
+ service
+19. cover 
+ platform
+20. cover platform
+21. platform operator ability
+22. 
+ market position
+23. cover platform
+24. nascent 
+ competition
+25. potential competition
+26. user attention
+27. d role
+28. data.--for purpose
+29. additional datum
+30. clayton act
+31. 15 
+ u.s.c.
+32. 25 percent
+33. right 25 percent
+34. right 25 percent
+35. person dissolution
+36. 25 percent
+37. substantial control
+38. 
+ person
+39. 
+ online platform--
+40. 2 that--
+41. 12 month
+42. 
+ complaint
+43. alleged violation
+44. 50,000,000 united states-
+45. monthly active user
+46. online 
+ platform
+47. 100,000 united states-
+48. 
+ platform
+49. market capitalization
+50. consumer price index

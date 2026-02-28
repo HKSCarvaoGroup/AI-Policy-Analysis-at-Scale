@@ -1,0 +1,137 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: s3339_119th_congress
+================================================================================
+
+Document Information:
+  Title: s3339_119th_congress
+  Category: industrial_policy
+  Processed: 2026-01-21 02:36:11
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 59,982 characters
+Total tokens: 3,107
+Unique tokens: 827
+Total phrases: 792
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. labor                          (52 occurrences)
+ 2. forecast                       (47 occurrences)
+ 3. occupation                     (46 occurrences)
+ 4. year                           (45 occurrences)
+ 5. program                        (41 occurrences)
+ 6. appropriate                    (38 occurrences)
+ 7. workforce                      (37 occurrences)
+ 8. impact                         (33 occurrences)
+ 9. describe                       (33 occurrences)
+10. enactment                      (30 occurrences)
+11. competition                    (28 occurrences)
+12. entity                         (27 occurrences)
+13. carry                          (26 occurrences)
+14. later                          (25 occurrences)
+15. individual                     (25 occurrences)
+16. prize                          (23 occurrences)
+17. evaluation                     (21 occurrences)
+18. period                         (21 occurrences)
+19. code                           (21 occurrences)
+20. employment                     (20 occurrences)
+21. benchmark                      (20 occurrences)
+22. worker                         (19 occurrences)
+23. information                    (19 occurrences)
+24. federal                        (19 occurrences)
+25. publish                        (19 occurrences)
+26. produce                        (18 occurrences)
+27. term                           (18 occurrences)
+28. training                       (17 occurrences)
+29. purpose                        (17 occurrences)
+30. collect                        (17 occurrences)
+31. bureau                         (16 occurrences)
+32. workshop                       (16 occurrences)
+33. respect                        (15 occurrences)
+34. question                       (15 occurrences)
+35. range                          (14 occurrences)
+36. research                       (13 occurrences)
+37. adjustment                     (13 occurrences)
+38. method                         (13 occurrences)
+39. iii                            (13 occurrences)
+40. forecasting                    (12 occurrences)
+41. list                           (12 occurrences)
+42. value                          (12 occurrences)
+43. grant                          (12 occurrences)
+44. support                        (12 occurrences)
+45. fiscal                         (12 occurrences)
+46. employee                       (12 occurrences)
+47. potential                      (11 occurrences)
+48. relate                         (11 occurrences)
+49. statistical                    (11 occurrences)
+50. series                         (11 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. artificial intelligence
+ 2. united states
+ 3. training program
+ 4. short title
+ 5. 2 finding
+ 6. 1 artificial intelligence
+ 7. significant shift
+ 8. increase demand
+ 9. 2 policymaker
+10. training provider
+11. well datum
+12. worker dislocation
+13. potential worker shortage
+14. artificial intelligence
+15. 
+ impact
+16. artificial intelligence
+17. united states
+18. 
+ workforce
+19. national security
+20. b purposes.--the purpose
+21. evolve capability
+22. artificial 
+ intelligence
+23. exist federal survey
+24. improve disclosure
+25. prediction interval
+26. artificial 
+ intelligence
+27. temporary hiring authority
+28. training program
+29. potential policy reform
+30. ` ` secretary
+31. workforce investment activity
+32. 
+ secretary
+33. data access
+34. information collection
+35. 45 day
+36. 
+ request
+37. interested person
+38. good mean
+39. interested person
+40. 60 day
+41. 3 topics.--in
+42. 
+ secretary
+43. write view
+44. datum 
+ collection
+45. new survey question
+46. prize competition
+47. 29 u.s.c.
+48. statistical series
+49. 
+ act
+50. develop 
+ tool

@@ -1,0 +1,136 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: Utah Artificial Intelligence Policy Act SB0149
+================================================================================
+
+Document Information:
+  Title: Utah Artificial Intelligence Policy Act SB0149
+  Category: civil_human_rights
+  Processed: 2026-01-21 02:35:52
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 24,799 characters
+Total tokens: 1,500
+Unique tokens: 582
+Total phrases: 369
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. consumer                       (77 occurrences)
+ 2. personal                       (31 occurrences)
+ 3. individual                     (29 occurrences)
+ 4. information                    (22 occurrences)
+ 5. supplier                       (20 occurrences)
+ 6. transaction                    (20 occurrences)
+ 7. controller                     (16 occurrences)
+ 8. term                           (15 occurrences)
+ 9. service                        (15 occurrences)
+10. define                         (13 occurrences)
+11. indicate                       (13 occurrences)
+12. state                          (12 occurrences)
+13. specific                       (12 occurrences)
+14. occupation                     (11 occurrences)
+15. business                       (11 occurrences)
+16. sale                           (11 occurrences)
+17. health                         (11 occurrences)
+18. policy                         (10 occurrences)
+19. disclosure                     (10 occurrences)
+20. subject                        (10 occurrences)
+21. describe                       (9 occurrences)
+22. repair                         (9 occurrences)
+23. instrument                     (9 occurrences)
+24. entity                         (9 occurrences)
+25. record                         (9 occurrences)
+26. process                        (9 occurrences)
+27. generative                     (8 occurrences)
+28. iii                            (8 occurrences)
+29. court                          (8 occurrences)
+30. right                          (8 occurrences)
+31. gift                           (8 occurrences)
+32. certificate                    (8 occurrences)
+33. control                        (8 occurrences)
+34. care                           (8 occurrences)
+35. interact                       (7 occurrences)
+36. payment                        (7 occurrences)
+37. buyer                          (7 occurrences)
+38. insurance                      (7 occurrences)
+39. product                        (7 occurrences)
+40. identify                       (7 occurrences)
+41. party                          (7 occurrences)
+42. protection                     (6 occurrences)
+43. law                            (6 occurrences)
+44. regulated                      (6 occurrences)
+45. generate                       (6 occurrences)
+46. write                          (6 occurrences)
+47. receive                        (6 occurrences)
+48. reasonable                     (6 occurrences)
+49. fail                           (6 occurrences)
+50. violate                        (5 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. highlighted provisions
+ 2. define term
+ 3. artificial intelligence
+ 4. artificial intelligence policy
+ 5. temporary mitigation
+ 6. regulatory impact
+ 7. ai pilot testing
+ 8. regulated occupation
+ 9. office rulemake authority
+10. ai program
+11. regulatory exemption
+12. generative artificial intelligence
+13. consumer protection law
+14. generative artificial intelligence
+15. artificial system
+16. visual communication
+17. non scripted output
+18. human oversight
+19. b license
+20. state grant authorization
+21. specified 
+ occupation
+22. personal qualification
+23. state law
+24. state law
+25. c regulated occupation
+26. license state certification
+27. state certification
+28. state grant authorization
+29. 
+ term state
+30. designate title
+31. specified 
+ occupation
+32. personal qualification
+33. state law
+34. state law
+35. noncertified person
+36. designate title
+37. 
+ noncertified person
+38. 
+ division
+39. violative statement
+40. violative act
+41. 3 person
+42. generative artificial intelligence
+43. 
+ division
+44. 
+ person
+45. generative artificial intelligence
+46. 
+ human
+47. 4 person
+48. regulated occupation
+49. generative artificial intelligence
+50. 
+ provision

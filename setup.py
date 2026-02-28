@@ -1,5 +1,5 @@
 """
-Setup script for TeamSpidergraph package.
+Setup script for AI Policy Analysis at Scale.
 
 This allows the package to be installed with: pip install -e .
 """
@@ -22,12 +22,12 @@ if requirements_file.exists():
     ]
 
 setup(
-    name="teamspidergraph",
+    name="ai-policy-analysis-at-scale",
     version="0.1.0",
-    description="Government bill data preprocessing and analysis toolkit",
+    description="Multi-method NLP pipeline for analyzing legislative bills across AI policy areas",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    author="Team Spidergraph",
+    author="HKS Carvao Group",
     packages=find_packages(exclude=["tests", "scripts", "*.tests", "*.tests.*"]),
     python_requires=">=3.8",
     install_requires=requirements,

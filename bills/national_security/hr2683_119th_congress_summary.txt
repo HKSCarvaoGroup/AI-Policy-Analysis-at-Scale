@@ -1,0 +1,136 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: hr2683_119th_congress
+================================================================================
+
+Document Information:
+  Title: hr2683_119th_congress
+  Category: national_security
+  Processed: 2026-01-21 02:36:31
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 7,371 characters
+Total tokens: 305
+Unique tokens: 89
+Total phrases: 69
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. country                        (40 occurrences)
+ 2. transfer                       (40 occurrences)
+ 3. access                         (34 occurrences)
+ 4. remote                         (28 occurrences)
+ 5. control                        (17 occurrences)
+ 6. export                         (12 occurrences)
+ 7. committee                      (6 occurrences)
+ 8. reform                         (5 occurrences)
+ 9. follow                         (5 occurrences)
+10. add                            (5 occurrences)
+11. remotely                       (5 occurrences)
+12. security                       (4 occurrences)
+13. foreign                        (4 occurrences)
+14. iii                            (4 occurrences)
+15. appropriate                    (4 occurrences)
+16. congressional                  (4 occurrences)
+17. risk                           (3 occurrences)
+18. national                       (3 occurrences)
+19. term                           (2 occurrences)
+20. subject                        (2 occurrences)
+21. construe                       (2 occurrences)
+22. matter                         (2 occurrences)
+23. precede                        (2 occurrences)
+24. period                         (2 occurrences)
+25. outside                        (2 occurrences)
+26. ensure                         (2 occurrences)
+27. inform                         (2 occurrences)
+28. address                        (2 occurrences)
+29. affairs                        (2 occurrences)
+30. short                          (1 occurrences)
+31. cite                           (1 occurrences)
+32. items                          (1 occurrences)
+33. purposeful                     (1 occurrences)
+34. knowing                        (1 occurrences)
+35. reckless                       (1 occurrences)
+36. negligent                      (1 occurrences)
+37. basis                          (1 occurrences)
+38. network                        (1 occurrences)
+39. connection                     (1 occurrences)
+40. internet                       (1 occurrences)
+41. cloud                          (1 occurrences)
+42. computing                      (1 occurrences)
+43. service                        (1 occurrences)
+44. location                       (1 occurrences)
+45. physically                     (1 occurrences)
+46. locate                         (1 occurrences)
+47. pose                           (1 occurrences)
+48. policy                         (1 occurrences)
+49. lower                          (1 occurrences)
+50. requisite                      (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. remote access
+ 2. short title
+ 3. 2 control
+ 4. remote access
+ 5. 15 remote
+ 6. ` remote access
+ 7. negligent basis
+ 8. item subject
+ 9. united states
+10. foreign person
+11. network 
+ connection
+12. united states
+13. requisite men rea
+14. criminal liability
+15. remote access
+16. remote access
+17. remote access
+18. remote access
+19. paragraph 2)(f
+20. 
+ period
+21. remote access
+22. 
+ jurisdiction
+23. united states
+24. foreign person
+25. 
+ b
+26. 
+ period
+27. remote access
+28. remote access
+29. ` ` subsection
+30. remote access
+31. remote access
+32. remote access
+33. ` ` control
+34. 
+ vii
+35. 
+ end
+36. remote access
+37. 
+ end
+38. remotely access
+39. remote access
+40. remote access
+41. remote access
+42. remote access
+43. ` ` control
+44. 50 u.s.c. 4815)--
+45. remote 
+ access
+46. remote access
+47. remote access
+48. ` ` control
+49. remote access
+50. remotely access

@@ -1,0 +1,25 @@
+Promote Mature Federal Capacity for AI Incident Response
+The proliferation of AI technologies means that prudent planning is required to
+ensure that, if systems fail, the impacts to critical services or infrastructure are
+minimized and response is imminent. To prepare for such an eventuality, the U.S.
+government should promote the development and incorporation of AI Incident
+Response actions into existing incident response doctrine and best-practices for
+both the public and private sectors.
+Recommended Policy Actions
+• Led by NIST at DOC, including CAISI, partner with the AI and
+cybersecurity industries to ensure AI is included in the establishment of
+standards, response frameworks, best-practices, and technical capabilities
+(e.g., fly-away kits) of incident response teams.
+• Modify the Cybersecurity and Infrastructure Security Agency’s
+Cybersecurity Incident & Vulnerability Response Playbooks to incorporate
+considerations for AI systems and to include requirements for Chief
+Information Security Officers to consult with Chief AI Officers, Senior
+Agency Officials for Privacy, CAISI at DOC, and other agency officials as
+appropriate. Agencies should update their subordinate playbooks
+accordingly.
+• Led by DOD, DHS, and ODNI, in coordination with OSTP, NSC, OMB, and
+the Office of the National Cyber Director, encourage the responsible
+sharing of AI vulnerability information as part of ongoing efforts to
+implement Executive Order 14306, “Sustaining Select Efforts to
+Strengthen the Nation’s Cybersecurity and Amending Executive Order
+13694 and Executive Order 14144.”30

@@ -1,0 +1,141 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: FLORIDA Artificial Intelligence Bill of2 Rights
+================================================================================
+
+Document Information:
+  Title: FLORIDA Artificial Intelligence Bill of2 Rights
+  Category: civil_human_rights
+  Processed: 2026-01-21 02:35:47
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 34,305 characters
+Total tokens: 1,983
+Unique tokens: 590
+Total phrases: 458
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. individual                     (45 occurrences)
+ 2. minor                          (41 occurrences)
+ 3. account                        (40 occurrences)
+ 4. chatbot                        (37 occurrences)
+ 5. companion                      (34 occurrences)
+ 6. platform                       (30 occurrences)
+ 7. create                         (26 occurrences)
+ 8. state                          (26 occurrences)
+ 9. holder                         (25 occurrences)
+10. entity                         (23 occurrences)
+11. action                         (22 occurrences)
+12. right                          (21 occurrences)
+13. image                          (21 occurrences)
+14. certain                        (20 occurrences)
+15. florida                        (20 occurrences)
+16. likeness                       (20 occurrences)
+17. contract                       (19 occurrences)
+18. consent                        (19 occurrences)
+19. court                          (19 occurrences)
+20. bring                          (18 occurrences)
+21. law                            (16 occurrences)
+22. purpose                        (16 occurrences)
+23. statutes                       (15 occurrences)
+24. company                        (13 occurrences)
+25. business                       (13 occurrences)
+26. matter                         (13 occurrences)
+27. trade                          (12 occurrences)
+28. engage                         (12 occurrences)
+29. subpoena                       (12 occurrences)
+30. product                        (11 occurrences)
+31. parent                         (11 occurrences)
+32. guardian                       (11 occurrences)
+33. information                    (11 occurrences)
+34. read                           (11 occurrences)
+35. survive                        (11 occurrences)
+36. relate                         (10 occurrences)
+37. deceptive                      (10 occurrences)
+38. unfair                         (10 occurrences)
+39. adopt                          (10 occurrences)
+40. commercial                     (10 occurrences)
+41. service                        (10 occurrences)
+42. child                          (10 occurrences)
+43. term                           (9 occurrences)
+44. governmental                   (9 occurrences)
+45. reasonable                     (9 occurrences)
+46. maintain                       (8 occurrences)
+47. practice                       (8 occurrences)
+48. know                           (8 occurrences)
+49. subject                        (8 occurrences)
+50. rule                           (8 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. artificial intelligence bill
+ 2. governmental 
+ entity
+ 3. specify entity
+ 4. certain action
+ 5. certain requirement
+ 6. 
+ governmental entity
+ 7. artificial intelligence technology
+ 8. certain condition
+ 9. law revision
+10. short title
+11. artificial intelligence
+12. certain right
+13. s. 501.9983
+14. define term
+15. s. 501.9984
+16. companion chatbot platform
+17. exist account
+18. minor parent
+19. guardian consent
+20. companion chatbot platform
+21. minor 
+ parent
+22. guardian certain option
+23. companion chatbot platform
+24. certain 
+ account
+25. certain option
+26. companion chatbot platform
+27. certain 
+ disclosure
+28. certain measure
+29. companion chatbot
+30. legal affairs
+31. know reckless violation
+32. 
+ department
+33. certain circumstance
+34. civil 
+ penalty
+35. punitive damage
+36. certain 
+ circumstance
+37. private cause
+38. 
+ specify timeframe
+39. state court
+40. specify requirement
+41. contract 
+ formation
+42. 
+ department
+43. s. 501.9985
+44. bot operator
+45. 
+ certain notification
+46. 
+ department
+47. civil investigative demand
+48. certain 
+ circumstance
+49. civil penalty
+50. certain bot operator

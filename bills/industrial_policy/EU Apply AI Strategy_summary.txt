@@ -1,0 +1,134 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: EU Apply AI Strategy
+================================================================================
+
+Document Information:
+  Title: EU Apply AI Strategy
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:59
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 52,475 characters
+Total tokens: 3,954
+Unique tokens: 1,219
+Total phrases: 895
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. sector                         (62 occurrences)
+ 2. european                       (59 occurrences)
+ 3. support                        (58 occurrences)
+ 4. commission                     (46 occurrences)
+ 5. development                    (38 occurrences)
+ 6. model                          (35 occurrences)
+ 7. strategy                       (31 occurrences)
+ 8. public                         (26 occurrences)
+ 9. solution                       (26 occurrences)
+10. action                         (23 occurrences)
+11. potential                      (23 occurrences)
+12. energy                         (23 occurrences)
+13. innovation                     (22 occurrences)
+14. policy                         (22 occurrences)
+15. digital                        (21 occurrences)
+16. europe                         (21 occurrences)
+17. initiative                     (21 occurrences)
+18. defence                        (21 occurrences)
+19. security                       (21 occurrences)
+20. need                           (20 occurrences)
+21. ensure                         (19 occurrences)
+22. strategic                      (18 occurrences)
+23. enable                         (18 occurrences)
+24. impact                         (18 occurrences)
+25. tool                           (18 occurrences)
+26. apply                          (17 occurrences)
+27. adoption                       (17 occurrences)
+28. base                           (17 occurrences)
+29. healthcare                     (17 occurrences)
+30. sectoral                       (17 occurrences)
+31. integration                    (16 occurrences)
+32. service                        (16 occurrences)
+33. frontier                       (16 occurrences)
+34. uptake                         (16 occurrences)
+35. address                        (16 occurrences)
+36. deployment                     (16 occurrences)
+37. market                         (15 occurrences)
+38. open                           (15 occurrences)
+39. improve                        (15 occurrences)
+40. industry                       (14 occurrences)
+41. enhance                        (14 occurrences)
+42. foster                         (14 occurrences)
+43. research                       (14 occurrences)
+44. accelerate                     (13 occurrences)
+45. promote                        (13 occurrences)
+46. challenge                      (13 occurrences)
+47. infrastructure                 (13 occurrences)
+48. relevant                       (13 occurrences)
+49. application                    (13 occurrences)
+50. manufacturing                  (13 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. ai strategy
+ 2. unprecedented pace
+ 3. entire industry
+ 4. public sector1
+ 5. ai technology
+ 6. ai agent
+ 7. digital twin
+ 8. unique window
+ 9. productivity growth
+10. competitive strength
+11. technological sovereignty
+12. strong industrial base
+13. vibrant startup ecosystem
+14. 
+ development
+15. eu economy
+16. eu commitment
+17. human 
+ centric
+18. trustworthy ai
+19. ai act
+20. 
+ transformative potential
+21. increase vertical integration
+22. small mid
+23. ai 
+ integration
+24. european industry
+25. broad societal benefit
+26. public service
+27. eu 
+ capability
+28. frontier ai
+29. ai policy
+30. ai building
+31. european solution
+32. potential 
+ benefit
+33. european company
+34. transformative impact
+35. workplace organisation
+36. training need
+37. business success
+38. european strategic presence
+39. ai stacks4
+40. public consultation5
+41. sectoral discussions6
+42. recent month
+43. apply ai strategy
+44. main sections7
+45. sectoral flagship
+46. ai use
+47. key industrial sector
+48. eu 
+ economy
+49. public sector
+50. cross cutting challenge

@@ -1,0 +1,27 @@
+Sec. 32. (NEW) (Effective January 1, 2026) (a) As used in this section:
+(1) "Revenue management device" means a device commonly known
+as revenue management software that uses one or more programmed or
+automated processes to perform calculations of nonpublic competitor
+data concerning local or state-wide rents or occupancy levels, for the
+purpose of advising a landlord on (A) whether to leave a unit vacant; or
+(B) the amount of rent that the landlord may obtain for a unit. "Revenue
+management device" includes a product that incorporates a revenue
+management device, but does not include: (i) A report that publishes
+existing rental data in an aggregated manner but does not recommend
+rental rates or occupancy levels for future leases; or (ii) a product used
+for the purpose of establishing rent or income limits in accordance with
+the affordable housing program guidelines of a local, state or federal
+program.
+(2) "Nonpublic competitor data" means information that is not
+available to the general public, including information about actual rent
+amounts, occupancy levels, lease start and end dates and other similar
+data, regardless of whether the information is (A) attributable to a
+specific competitor or anonymized, and (B) derived from or otherwise
+provided by another person that competes in the same or a related
+market.
+(b) It shall be an unlawful practice in violation of chapter 624 of the
+general statutes for any person to use a revenue management device to
+set rental rates or occupancy levels for residential dwelling units.
+(c) Any violation of subsection (b) of this section shall be subject to
+the investigation and enforcement provisions of chapter 624 of the
+general statutes.

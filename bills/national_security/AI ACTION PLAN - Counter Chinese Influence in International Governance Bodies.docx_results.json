@@ -1,0 +1,425 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Counter Chinese Influence in International Governance Bodies.docx",
+    "category": "national_security",
+    "processed_date": "2026-01-21T02:36:11.387393"
+  },
+  "statistics": {
+    "raw_text_length": 1072,
+    "total_tokens": 86,
+    "total_phrases": 25,
+    "unique_tokens": 66
+  },
+  "tokens": [
+    "counter",
+    "chinese",
+    "influence",
+    "international",
+    "governance",
+    "bodies",
+    "large",
+    "number",
+    "international",
+    "body",
+    "nations",
+    "organisation",
+    "economic",
+    "co",
+    "operation",
+    "development",
+    "international",
+    "telecommunication",
+    "union",
+    "internet",
+    "corporation",
+    "assigned",
+    "names",
+    "number",
+    "propose",
+    "governance",
+    "framework",
+    "development",
+    "strategy",
+    "support",
+    "like",
+    "minded",
+    "nation",
+    "work",
+    "encourage",
+    "development",
+    "line",
+    "share",
+    "value",
+    "effort",
+    "advocate",
+    "burdensome",
+    "vague",
+    "code",
+    "conduct",
+    "promote",
+    "cultural",
+    "agenda",
+    "align",
+    "american",
+    "value",
+    "influence",
+    "chinese",
+    "company",
+    "attempt",
+    "shape",
+    "standard",
+    "facial",
+    "recognition",
+    "surveillance",
+    "recommend",
+    "policy",
+    "actions",
+    "lead",
+    "dos",
+    "doc",
+    "leverage",
+    "position",
+    "international",
+    "diplomatic",
+    "standard",
+    "set",
+    "body",
+    "vigorously",
+    "advocate",
+    "international",
+    "governance",
+    "approach",
+    "promote",
+    "innovation",
+    "reflect",
+    "american",
+    "value",
+    "counter",
+    "authoritarian",
+    "influence"
+  ],
+  "phrases": [
+    "counter chinese influence",
+    "international governance bodies",
+    "large number",
+    "international body",
+    "united nations",
+    "\n organisation",
+    "economic co",
+    "international telecommunication union",
+    "internet corporation",
+    "assigned names",
+    "ai governance framework",
+    "united states",
+    "like minded nation",
+    "share value",
+    "burdensome regulation",
+    "vague \n code",
+    "cultural agenda",
+    "american \n value",
+    "chinese company",
+    "facial recognition",
+    "recommend policy actions",
+    "u.s. position",
+    "international ai governance",
+    "american value",
+    "authoritarian influence"
+  ],
+  "token_frequencies": {
+    "international": 5,
+    "influence": 3,
+    "governance": 3,
+    "development": 3,
+    "value": 3,
+    "counter": 2,
+    "chinese": 2,
+    "number": 2,
+    "body": 2,
+    "advocate": 2,
+    "promote": 2,
+    "american": 2,
+    "standard": 2,
+    "bodies": 1,
+    "large": 1,
+    "nations": 1,
+    "organisation": 1,
+    "economic": 1,
+    "co": 1,
+    "operation": 1,
+    "telecommunication": 1,
+    "union": 1,
+    "internet": 1,
+    "corporation": 1,
+    "assigned": 1,
+    "names": 1,
+    "propose": 1,
+    "framework": 1,
+    "strategy": 1,
+    "support": 1,
+    "like": 1,
+    "minded": 1,
+    "nation": 1,
+    "work": 1,
+    "encourage": 1,
+    "line": 1,
+    "share": 1,
+    "effort": 1,
+    "burdensome": 1,
+    "vague": 1,
+    "code": 1,
+    "conduct": 1,
+    "cultural": 1,
+    "agenda": 1,
+    "align": 1,
+    "company": 1,
+    "attempt": 1,
+    "shape": 1,
+    "facial": 1,
+    "recognition": 1,
+    "surveillance": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "lead": 1,
+    "dos": 1,
+    "doc": 1,
+    "leverage": 1,
+    "position": 1,
+    "diplomatic": 1,
+    "set": 1,
+    "vigorously": 1,
+    "approach": 1,
+    "innovation": 1,
+    "reflect": 1,
+    "authoritarian": 1
+  },
+  "top_tokens": [
+    {
+      "token": "international",
+      "count": 5
+    },
+    {
+      "token": "influence",
+      "count": 3
+    },
+    {
+      "token": "governance",
+      "count": 3
+    },
+    {
+      "token": "development",
+      "count": 3
+    },
+    {
+      "token": "value",
+      "count": 3
+    },
+    {
+      "token": "counter",
+      "count": 2
+    },
+    {
+      "token": "chinese",
+      "count": 2
+    },
+    {
+      "token": "number",
+      "count": 2
+    },
+    {
+      "token": "body",
+      "count": 2
+    },
+    {
+      "token": "advocate",
+      "count": 2
+    },
+    {
+      "token": "promote",
+      "count": 2
+    },
+    {
+      "token": "american",
+      "count": 2
+    },
+    {
+      "token": "standard",
+      "count": 2
+    },
+    {
+      "token": "bodies",
+      "count": 1
+    },
+    {
+      "token": "large",
+      "count": 1
+    },
+    {
+      "token": "nations",
+      "count": 1
+    },
+    {
+      "token": "organisation",
+      "count": 1
+    },
+    {
+      "token": "economic",
+      "count": 1
+    },
+    {
+      "token": "co",
+      "count": 1
+    },
+    {
+      "token": "operation",
+      "count": 1
+    },
+    {
+      "token": "telecommunication",
+      "count": 1
+    },
+    {
+      "token": "union",
+      "count": 1
+    },
+    {
+      "token": "internet",
+      "count": 1
+    },
+    {
+      "token": "corporation",
+      "count": 1
+    },
+    {
+      "token": "assigned",
+      "count": 1
+    },
+    {
+      "token": "names",
+      "count": 1
+    },
+    {
+      "token": "propose",
+      "count": 1
+    },
+    {
+      "token": "framework",
+      "count": 1
+    },
+    {
+      "token": "strategy",
+      "count": 1
+    },
+    {
+      "token": "support",
+      "count": 1
+    },
+    {
+      "token": "like",
+      "count": 1
+    },
+    {
+      "token": "minded",
+      "count": 1
+    },
+    {
+      "token": "nation",
+      "count": 1
+    },
+    {
+      "token": "work",
+      "count": 1
+    },
+    {
+      "token": "encourage",
+      "count": 1
+    },
+    {
+      "token": "line",
+      "count": 1
+    },
+    {
+      "token": "share",
+      "count": 1
+    },
+    {
+      "token": "effort",
+      "count": 1
+    },
+    {
+      "token": "burdensome",
+      "count": 1
+    },
+    {
+      "token": "vague",
+      "count": 1
+    },
+    {
+      "token": "code",
+      "count": 1
+    },
+    {
+      "token": "conduct",
+      "count": 1
+    },
+    {
+      "token": "cultural",
+      "count": 1
+    },
+    {
+      "token": "agenda",
+      "count": 1
+    },
+    {
+      "token": "align",
+      "count": 1
+    },
+    {
+      "token": "company",
+      "count": 1
+    },
+    {
+      "token": "attempt",
+      "count": 1
+    },
+    {
+      "token": "shape",
+      "count": 1
+    },
+    {
+      "token": "facial",
+      "count": 1
+    },
+    {
+      "token": "recognition",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "counter chinese influence",
+    "international governance bodies",
+    "large number",
+    "international body",
+    "united nations",
+    "\n organisation",
+    "economic co",
+    "international telecommunication union",
+    "internet corporation",
+    "assigned names",
+    "ai governance framework",
+    "united states",
+    "like minded nation",
+    "share value",
+    "burdensome regulation",
+    "vague \n code",
+    "cultural agenda",
+    "american \n value",
+    "chinese company",
+    "facial recognition",
+    "recommend policy actions",
+    "u.s. position",
+    "international ai governance",
+    "american value",
+    "authoritarian influence"
+  ]
+}

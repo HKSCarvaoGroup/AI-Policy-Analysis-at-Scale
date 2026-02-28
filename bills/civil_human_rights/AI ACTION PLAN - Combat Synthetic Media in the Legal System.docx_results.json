@@ -1,0 +1,461 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Combat Synthetic Media in the Legal System.docx",
+    "category": "civil_human_rights",
+    "processed_date": "2026-01-21T02:35:43.287667"
+  },
+  "statistics": {
+    "raw_text_length": 1308,
+    "total_tokens": 108,
+    "total_phrases": 24,
+    "unique_tokens": 82
+  },
+  "tokens": [
+    "combat",
+    "synthetic",
+    "medium",
+    "legal",
+    "risk",
+    "apparent",
+    "americans",
+    "malicious",
+    "deepfake",
+    "audio",
+    "recording",
+    "video",
+    "photo",
+    "president",
+    "trump",
+    "sign",
+    "champion",
+    "lady",
+    "melania",
+    "trump",
+    "intend",
+    "protect",
+    "sexually",
+    "explicit",
+    "non",
+    "consensual",
+    "deepfake",
+    "additional",
+    "action",
+    "need",
+    "particular",
+    "generate",
+    "medium",
+    "present",
+    "novel",
+    "challenge",
+    "legal",
+    "example",
+    "fake",
+    "evidence",
+    "attempt",
+    "deny",
+    "justice",
+    "plaintiff",
+    "defendant",
+    "court",
+    "law",
+    "enforcement",
+    "tool",
+    "need",
+    "overcome",
+    "challenge",
+    "recommend",
+    "policy",
+    "actions",
+    "lead",
+    "nist",
+    "doc",
+    "consider",
+    "develop",
+    "nist",
+    "guardians",
+    "forensic",
+    "evidence",
+    "deepfake",
+    "evaluation",
+    "program",
+    "formal",
+    "guideline",
+    "companion",
+    "voluntary",
+    "forensic",
+    "lead",
+    "justice",
+    "doj",
+    "issue",
+    "guidance",
+    "agency",
+    "engage",
+    "explore",
+    "adopt",
+    "deepfake",
+    "standard",
+    "similar",
+    "propose",
+    "federal",
+    "rules",
+    "evidence",
+    "rule",
+    "consideration",
+    "advisory",
+    "committee",
+    "evidence",
+    "rules",
+    "lead",
+    "doj",
+    "office",
+    "legal",
+    "policy",
+    "formal",
+    "comment",
+    "propose",
+    "deepfake",
+    "relate",
+    "addition",
+    "federal",
+    "rules",
+    "evidence"
+  ],
+  "phrases": [
+    "combat synthetic medium",
+    "legal system",
+    "malicious \n deepfake",
+    "audio recording",
+    "president trump",
+    "lady melania trump",
+    "additional action",
+    "novel challenge",
+    "legal \n system",
+    "fake evidence",
+    "law \n enforcement",
+    "new challenge",
+    "recommend policy actions",
+    "nist guardians",
+    "formal guideline",
+    "deepfake standard",
+    "propose federal rules",
+    "evidence rule 901(c",
+    "advisory committee",
+    "evidence rules",
+    "doj office",
+    "legal policy",
+    "formal comment",
+    "federal rules"
+  ],
+  "token_frequencies": {
+    "deepfake": 5,
+    "evidence": 5,
+    "legal": 3,
+    "lead": 3,
+    "rules": 3,
+    "medium": 2,
+    "trump": 2,
+    "need": 2,
+    "challenge": 2,
+    "justice": 2,
+    "policy": 2,
+    "nist": 2,
+    "forensic": 2,
+    "formal": 2,
+    "doj": 2,
+    "propose": 2,
+    "federal": 2,
+    "combat": 1,
+    "synthetic": 1,
+    "risk": 1,
+    "apparent": 1,
+    "americans": 1,
+    "malicious": 1,
+    "audio": 1,
+    "recording": 1,
+    "video": 1,
+    "photo": 1,
+    "president": 1,
+    "sign": 1,
+    "champion": 1,
+    "lady": 1,
+    "melania": 1,
+    "intend": 1,
+    "protect": 1,
+    "sexually": 1,
+    "explicit": 1,
+    "non": 1,
+    "consensual": 1,
+    "additional": 1,
+    "action": 1,
+    "particular": 1,
+    "generate": 1,
+    "present": 1,
+    "novel": 1,
+    "example": 1,
+    "fake": 1,
+    "attempt": 1,
+    "deny": 1,
+    "plaintiff": 1,
+    "defendant": 1,
+    "court": 1,
+    "law": 1,
+    "enforcement": 1,
+    "tool": 1,
+    "overcome": 1,
+    "recommend": 1,
+    "actions": 1,
+    "doc": 1,
+    "consider": 1,
+    "develop": 1,
+    "guardians": 1,
+    "evaluation": 1,
+    "program": 1,
+    "guideline": 1,
+    "companion": 1,
+    "voluntary": 1,
+    "issue": 1,
+    "guidance": 1,
+    "agency": 1,
+    "engage": 1,
+    "explore": 1,
+    "adopt": 1,
+    "standard": 1,
+    "similar": 1,
+    "rule": 1,
+    "consideration": 1,
+    "advisory": 1,
+    "committee": 1,
+    "office": 1,
+    "comment": 1,
+    "relate": 1,
+    "addition": 1
+  },
+  "top_tokens": [
+    {
+      "token": "deepfake",
+      "count": 5
+    },
+    {
+      "token": "evidence",
+      "count": 5
+    },
+    {
+      "token": "legal",
+      "count": 3
+    },
+    {
+      "token": "lead",
+      "count": 3
+    },
+    {
+      "token": "rules",
+      "count": 3
+    },
+    {
+      "token": "medium",
+      "count": 2
+    },
+    {
+      "token": "trump",
+      "count": 2
+    },
+    {
+      "token": "need",
+      "count": 2
+    },
+    {
+      "token": "challenge",
+      "count": 2
+    },
+    {
+      "token": "justice",
+      "count": 2
+    },
+    {
+      "token": "policy",
+      "count": 2
+    },
+    {
+      "token": "nist",
+      "count": 2
+    },
+    {
+      "token": "forensic",
+      "count": 2
+    },
+    {
+      "token": "formal",
+      "count": 2
+    },
+    {
+      "token": "doj",
+      "count": 2
+    },
+    {
+      "token": "propose",
+      "count": 2
+    },
+    {
+      "token": "federal",
+      "count": 2
+    },
+    {
+      "token": "combat",
+      "count": 1
+    },
+    {
+      "token": "synthetic",
+      "count": 1
+    },
+    {
+      "token": "risk",
+      "count": 1
+    },
+    {
+      "token": "apparent",
+      "count": 1
+    },
+    {
+      "token": "americans",
+      "count": 1
+    },
+    {
+      "token": "malicious",
+      "count": 1
+    },
+    {
+      "token": "audio",
+      "count": 1
+    },
+    {
+      "token": "recording",
+      "count": 1
+    },
+    {
+      "token": "video",
+      "count": 1
+    },
+    {
+      "token": "photo",
+      "count": 1
+    },
+    {
+      "token": "president",
+      "count": 1
+    },
+    {
+      "token": "sign",
+      "count": 1
+    },
+    {
+      "token": "champion",
+      "count": 1
+    },
+    {
+      "token": "lady",
+      "count": 1
+    },
+    {
+      "token": "melania",
+      "count": 1
+    },
+    {
+      "token": "intend",
+      "count": 1
+    },
+    {
+      "token": "protect",
+      "count": 1
+    },
+    {
+      "token": "sexually",
+      "count": 1
+    },
+    {
+      "token": "explicit",
+      "count": 1
+    },
+    {
+      "token": "non",
+      "count": 1
+    },
+    {
+      "token": "consensual",
+      "count": 1
+    },
+    {
+      "token": "additional",
+      "count": 1
+    },
+    {
+      "token": "action",
+      "count": 1
+    },
+    {
+      "token": "particular",
+      "count": 1
+    },
+    {
+      "token": "generate",
+      "count": 1
+    },
+    {
+      "token": "present",
+      "count": 1
+    },
+    {
+      "token": "novel",
+      "count": 1
+    },
+    {
+      "token": "example",
+      "count": 1
+    },
+    {
+      "token": "fake",
+      "count": 1
+    },
+    {
+      "token": "attempt",
+      "count": 1
+    },
+    {
+      "token": "deny",
+      "count": 1
+    },
+    {
+      "token": "plaintiff",
+      "count": 1
+    },
+    {
+      "token": "defendant",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "combat synthetic medium",
+    "legal system",
+    "malicious \n deepfake",
+    "audio recording",
+    "president trump",
+    "lady melania trump",
+    "additional action",
+    "novel challenge",
+    "legal \n system",
+    "fake evidence",
+    "law \n enforcement",
+    "new challenge",
+    "recommend policy actions",
+    "nist guardians",
+    "formal guideline",
+    "deepfake standard",
+    "propose federal rules",
+    "evidence rule 901(c",
+    "advisory committee",
+    "evidence rules",
+    "doj office",
+    "legal policy",
+    "formal comment",
+    "federal rules"
+  ]
+}

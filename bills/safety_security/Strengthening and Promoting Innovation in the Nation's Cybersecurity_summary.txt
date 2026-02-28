@@ -1,0 +1,135 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: Strengthening and Promoting Innovation in the Nation's Cybersecurity
+================================================================================
+
+Document Information:
+  Title: Strengthening and Promoting Innovation in the Nation's Cybersecurity
+  Category: safety_security
+  Processed: 2026-01-21 02:36:48
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 61,814 characters
+Total tokens: 4,086
+Unique tokens: 1,001
+Total phrases: 879
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. agency                         (111 occurrences)
+ 2. security                       (99 occurrences)
+ 3. national                       (54 occurrences)
+ 4. software                       (54 occurrences)
+ 5. federal                        (54 occurrences)
+ 6. cisa                           (49 occurrences)
+ 7. information                    (46 occurrences)
+ 8. cybersecurity                  (42 occurrences)
+ 9. government                     (38 occurrences)
+10. identity                       (38 occurrences)
+11. appropriate                    (37 occurrences)
+12. service                        (35 occurrences)
+13. cyber                          (33 occurrences)
+14. omb                            (31 occurrences)
+15. defense                        (31 occurrences)
+16. term                           (31 occurrences)
+17. nist                           (30 occurrences)
+18. describe                       (29 occurrences)
+19. program                        (29 occurrences)
+20. practice                       (28 occurrences)
+21. commerce                       (24 occurrences)
+22. homeland                       (24 occurrences)
+23. threat                         (23 occurrences)
+24. far                            (23 occurrences)
+25. consistent                     (23 occurrences)
+26. access                         (23 occurrences)
+27. law                            (22 occurrences)
+28. network                        (22 occurrences)
+29. provider                       (22 occurrences)
+30. fceb                           (22 occurrences)
+31. secure                         (21 occurrences)
+32. guidance                       (21 occurrences)
+33. support                        (21 occurrences)
+34. council                        (21 occurrences)
+35. critical                       (20 occurrences)
+36. digital                        (20 occurrences)
+37. management                     (20 occurrences)
+38. development                    (20 occurrences)
+39. space                          (20 occurrences)
+40. step                           (19 occurrences)
+41. policy                         (18 occurrences)
+42. address                        (18 occurrences)
+43. computer                       (18 occurrences)
+44. risk                           (18 occurrences)
+45. update                         (18 occurrences)
+46. enable                         (18 occurrences)
+47. internet                       (18 occurrences)
+48. infrastructure                 (17 occurrences)
+49. executive                      (17 occurrences)
+50. develop                        (17 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. nation cybersecurity
+ 2. united 
+ states
+ 3. section 212(f
+ 4. 8 u.s.c. 1182(f
+ 5. united states code
+ 6. adversarial country
+ 7. cyber campaign
+ 8. united states
+ 9. people republic
+10. united states government
+11. private sector
+12. critical service
+13. 
+ nation
+14. americans security
+15. nation cybersecurity
+16. foundational step
+17. executive order
+18. nation cybersecurity
+19. additional action
+20. nation cybersecurity
+21. digital infrastructure
+22. digital 
+ domain
+23. key threat
+24. people 
+ republic
+25. service provider
+26. innovative development
+27. emerge technology
+28. executive department
+29. private sector
+30. nation cybersecurity
+31. federal government
+32. nation critical infrastructure
+33. software provider
+34. federal 
+ government
+35. critical infrastructure system
+36. malicious cyber incident
+37. 
+ federal government
+38. software provider
+39. number 
+ severity
+40. federal government ability
+41. executive order
+42. 
+ development
+43. computer record
+44. automated mean
+45. federal government
+46. cybersecurity practice
+47. know exploitable vulnerability
+48. federal government
+49. great assurance
+50. software provider

@@ -1,0 +1,139 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: License Exception Artificial Intelligence Authorization (AIA) (§ 740.27)
+================================================================================
+
+Document Information:
+  Title: License Exception Artificial Intelligence Authorization (AIA) (§ 740.27)
+  Category: national_security
+  Processed: 2026-01-21 02:36:28
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 7,743 characters
+Total tokens: 390
+Unique tokens: 123
+Total phrases: 76
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. exception                      (18 occurrences)
+ 2. ultimate                       (17 occurrences)
+ 3. license                        (16 occurrences)
+ 4. consignee                      (13 occurrences)
+ 5. country                        (11 occurrences)
+ 6. certification                  (11 occurrences)
+ 7. export                         (10 occurrences)
+ 8. aia                            (9 occurrences)
+ 9. transfer                       (9 occurrences)
+10. headquarter                    (9 occurrences)
+11. outside                        (9 occurrences)
+12. specify                        (9 occurrences)
+13. commodity                      (9 occurrences)
+14. identify                       (8 occurrences)
+15. entity                         (8 occurrences)
+16. exporter                       (8 occurrences)
+17. reexporter                     (8 occurrences)
+18. transferor                     (8 occurrences)
+19. software                       (8 occurrences)
+20. reexport                       (7 occurrences)
+21. supplement                     (7 occurrences)
+22. control                        (7 occurrences)
+23. additional                     (6 occurrences)
+24. locate                         (5 occurrences)
+25. destination                    (5 occurrences)
+26. model                          (5 occurrences)
+27. eligible                       (5 occurrences)
+28. describe                       (5 occurrences)
+29. shipment                       (5 occurrences)
+30. parent                         (4 occurrences)
+31. company                        (4 occurrences)
+32. subject                        (4 occurrences)
+33. obtain                         (4 occurrences)
+34. bis                            (4 occurrences)
+35. receive                        (4 occurrences)
+36. list                           (3 occurrences)
+37. design                         (3 occurrences)
+38. integrate                      (3 occurrences)
+39. circuit                        (3 occurrences)
+40. designer                       (3 occurrences)
+41. note                           (3 occurrences)
+42. applicable                     (3 occurrences)
+43. weight                         (2 occurrences)
+44. approved                       (2 occurrences)
+45. facility                       (2 occurrences)
+46. furnish                        (2 occurrences)
+47. reexporte                      (2 occurrences)
+48. ear                            (2 occurrences)
+49. agree                          (2 occurrences)
+50. sign                           (2 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. license exception
+ 2. 
+ item
+ 3. ultimate parent company
+ 4. 
+ destination
+ 5. additional 
+ authorization
+ 6. certain model weight
+ 7. additional 
+ condition
+ 8. license exception
+ 9. supplement 
+
+10. ai model
+11. eccn 4e091
+12. eligible item
+13. eligible commodity
+14. 2 eligible software
+15. z.2.a 
+ commodity
+16. ai model weights
+17. eccn 4e091
+18. additional requirement
+19. 3 additional authorization
+20. ai model weight
+21. paragraph a)(2)(ii
+22. license exception
+23. ultimate parent company
+24. 
+ destination
+25. 
+ guideline
+26. license exception
+27. eligible commodity
+28. ultimate consignee
+29. 
+ section
+30. particular ultimate consignee
+31. ultimate consignee
+32. 
+ additional export
+33. additional export
+34. 
+ license exception
+35. ultimate consignee
+36. eligible item(s
+37. 2)ultimate consignee certification
+38. license exception
+39. ultimate 
+ consignee
+40. time certification
+41. ultimate consignee
+42. license exception
+43. ultimate consignee(s
+44. export administration regulations
+45. 15 cfr part
+46. end use
+47. end user
+48. bis authorization
+49. license exception
+50. prior authorization

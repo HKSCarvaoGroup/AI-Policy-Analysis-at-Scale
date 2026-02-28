@@ -1,0 +1,136 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: s2342_119th_congress
+================================================================================
+
+Document Information:
+  Title: s2342_119th_congress
+  Category: national_security
+  Processed: 2026-01-21 02:36:33
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 12,838 characters
+Total tokens: 641
+Unique tokens: 268
+Total phrases: 159
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. community                      (26 occurrences)
+ 2. model                          (17 occurrences)
+ 3. impact                         (16 occurrences)
+ 4. high                           (15 occurrences)
+ 5. ensure                         (14 occurrences)
+ 6. vendor                         (9 occurrences)
+ 7. case                           (9 occurrences)
+ 8. term                           (8 occurrences)
+ 9. information                    (8 occurrences)
+10. chief                          (8 occurrences)
+11. officer                        (8 occurrences)
+12. available                      (7 occurrences)
+13. test                           (7 occurrences)
+14. appropriate                    (7 occurrences)
+15. testing                        (7 occurrences)
+16. policy                         (7 occurrences)
+17. performance                    (7 occurrences)
+18. contractual                    (6 occurrences)
+19. guidance                       (6 occurrences)
+20. year                           (5 occurrences)
+21. purpose                        (5 occurrences)
+22. function                       (5 occurrences)
+23. researcher                     (5 occurrences)
+24. access                         (5 occurrences)
+25. party                          (5 occurrences)
+26. limitation                     (5 occurrences)
+27. federal                        (5 occurrences)
+28. associate                      (5 occurrences)
+29. national                       (5 occurrences)
+30. common                         (5 occurrences)
+31. product                        (5 occurrences)
+32. service                        (5 occurrences)
+33. capability                     (5 occurrences)
+34. definition                     (5 occurrences)
+35. follow                         (4 occurrences)
+36. bed                            (4 occurrences)
+37. proprietary                    (4 occurrences)
+38. cost                           (4 occurrences)
+39. consider                       (4 occurrences)
+40. development                    (4 occurrences)
+41. train                          (4 occurrences)
+42. mission                        (4 occurrences)
+43. maintain                       (4 occurrences)
+44. fiscal                         (3 occurrences)
+45. relate                         (3 occurrences)
+46. management                     (3 occurrences)
+47. agency                         (3 occurrences)
+48. research                       (3 occurrences)
+49. environment                    (3 occurrences)
+50. extent                         (3 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. fiscal year
+ 2. united states government
+ 3. additional function
+ 4. intelligence authorization act
+ 5. fiscal year
+ 6. division f
+ 7. public law
+ 8. c)-- 
+
+ 9. research test bed
+10. private 
+ sector
+11. academic researcher
+12. subsidized basis
+13. secure provision
+14. secure environment
+15. proprietary party model
+16. 
+ vendor
+17. researcher access
+18. test bed
+19. researcher publication
+20. 
+ extent
+21. classified information
+22. proprietary information
+23. party model
+24. model vendor
+25. test bed
+26. 
+ federal agency
+27. cost recovery basis
+28. certain infrastructure
+29. exist 
+ infrastructure
+30. proprietary models.--in
+31. potential contractual incentive
+32. 
+ provision
+33. proprietary model
+34. commercial model vendor
+35. associate resource
+36. intelligence community
+37. intelligence community
+38. artificial intelligence system
+39. great potential
+40. b sharing
+41. identified applications
+42. contractual obligation
+43. intelligence source
+44. artificial intelligence system
+45. 
+ element
+46. intelligence community
+47. custom develop code
+48. model 
+ weight
+49. intelligence community
+50. federal datum

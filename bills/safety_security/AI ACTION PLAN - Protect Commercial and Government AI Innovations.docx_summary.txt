@@ -1,0 +1,93 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Protect Commercial and Government AI Innovations.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Protect Commercial and Government AI Innovations.docx
+  Category: safety_security
+  Processed: 2026-01-21 02:36:33
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 709 characters
+Total tokens: 59
+Unique tokens: 49
+Total phrases: 15
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. government                     (3 occurrences)
+ 2. american                       (3 occurrences)
+ 3. security                       (3 occurrences)
+ 4. protect                        (2 occurrences)
+ 5. innovation                     (2 occurrences)
+ 6. risk                           (2 occurrences)
+ 7. lead                           (2 occurrences)
+ 8. commercial                     (1 occurrences)
+ 9. maintain                       (1 occurrences)
+10. leadership                     (1 occurrences)
+11. necessitate                    (1 occurrences)
+12. work                           (1 occurrences)
+13. closely                        (1 occurrences)
+14. industry                       (1 occurrences)
+15. appropriately                  (1 occurrences)
+16. balance                        (1 occurrences)
+17. dissemination                  (1 occurrences)
+18. cut                            (1 occurrences)
+19. edge                           (1 occurrences)
+20. national                       (1 occurrences)
+21. concern                        (1 occurrences)
+22. essential                      (1 occurrences)
+23. effectively                    (1 occurrences)
+24. address                        (1 occurrences)
+25. company                        (1 occurrences)
+26. talent                         (1 occurrences)
+27. intellectual                   (1 occurrences)
+28. property                       (1 occurrences)
+29. recommend                      (1 occurrences)
+30. policy                         (1 occurrences)
+31. actions                        (1 occurrences)
+32. dod                            (1 occurrences)
+33. dhs                            (1 occurrences)
+34. caisi                          (1 occurrences)
+35. doc                            (1 occurrences)
+36. appropriate                    (1 occurrences)
+37. member                         (1 occurrences)
+38. ic                             (1 occurrences)
+39. collaborate                    (1 occurrences)
+40. developer                      (1 occurrences)
+41. enable                         (1 occurrences)
+42. private                        (1 occurrences)
+43. sector                         (1 occurrences)
+44. actively                       (1 occurrences)
+45. malicious                      (1 occurrences)
+46. cyber                          (1 occurrences)
+47. actor                          (1 occurrences)
+48. insider                        (1 occurrences)
+49. threat                         (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. american leadership
+ 2. ai necessitate
+ 3. u.s. government
+ 4. national security concern
+ 5. u.s. government
+ 6. security risk
+ 7. intellectual property
+ 8. recommend policy actions
+ 9. appropriate member
+10. 
+ ic
+11. private 
+ sector
+12. ai innovation
+13. security risk
+14. malicious cyber actor
+15. insider threat

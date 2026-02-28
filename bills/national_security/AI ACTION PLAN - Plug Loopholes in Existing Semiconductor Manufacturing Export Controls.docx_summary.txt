@@ -1,0 +1,98 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Plug Loopholes in Existing Semiconductor Manufacturing Export Controls.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Plug Loopholes in Existing Semiconductor Manufacturing Export Controls.docx
+  Category: national_security
+  Processed: 2026-01-21 02:36:11
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 963 characters
+Total tokens: 72
+Unique tokens: 51
+Total phrases: 18
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. semiconductor                  (6 occurrences)
+ 2. manufacturing                  (6 occurrences)
+ 3. export                         (4 occurrences)
+ 4. control                        (4 occurrences)
+ 5. invention                      (2 occurrences)
+ 6. ally                           (2 occurrences)
+ 7. component                      (2 occurrences)
+ 8. lead                           (2 occurrences)
+ 9. sub                            (2 occurrences)
+10. plug                           (1 occurrences)
+11. loopholes                      (1 occurrences)
+12. existing                       (1 occurrences)
+13. controls                       (1 occurrences)
+14. semiconductors                 (1 occurrences)
+15. complex                        (1 occurrences)
+16. conceive                       (1 occurrences)
+17. man                            (1 occurrences)
+18. america                        (1 occurrences)
+19. close                          (1 occurrences)
+20. hold                           (1 occurrences)
+21. near                           (1 occurrences)
+22. monopoly                       (1 occurrences)
+23. critical                       (1 occurrences)
+24. process                        (1 occurrences)
+25. pipeline                       (1 occurrences)
+26. continue                       (1 occurrences)
+27. world                          (1 occurrences)
+28. pathbreake                     (1 occurrences)
+29. research                       (1 occurrences)
+30. prevent                        (1 occurrences)
+31. adversary                      (1 occurrences)
+32. innovation                     (1 occurrences)
+33. way                            (1 occurrences)
+34. undermine                      (1 occurrences)
+35. national                       (1 occurrences)
+36. security                       (1 occurrences)
+37. measure                        (1 occurrences)
+38. address                        (1 occurrences)
+39. gap                            (1 occurrences)
+40. couple                         (1 occurrences)
+41. enhance                        (1 occurrences)
+42. enforcement                    (1 occurrences)
+43. recommend                      (1 occurrences)
+44. policy                         (1 occurrences)
+45. actions                        (1 occurrences)
+46. doc                            (1 occurrences)
+47. develop                        (1 occurrences)
+48. currently                      (1 occurrences)
+49. impose                         (1 occurrences)
+50. major                          (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. plug loopholes
+ 2. complex invention
+ 3. close ally
+ 4. near monopoly
+ 5. critical component
+ 6. semiconductor manufacturing pipeline
+ 7. new invention
+ 8. semiconductor 
+ manufacturing
+ 9. united states
+10. national 
+ security
+11. new measure
+12. enhance enforcement
+13. recommend policy actions
+14. new export control
+15. united states
+16. export control
+17. major system
+18. semiconductor 
+ manufacturing

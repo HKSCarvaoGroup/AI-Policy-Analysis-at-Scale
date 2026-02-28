@@ -1,0 +1,112 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Ensure that the U.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Ensure that the U.docx
+  Category: safety_security
+  Processed: 2026-01-21 02:36:33
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,860 characters
+Total tokens: 148
+Unique tokens: 94
+Total phrases: 29
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. security                       (9 occurrences)
+ 2. national                       (7 occurrences)
+ 3. risk                           (5 occurrences)
+ 4. frontier                       (4 occurrences)
+ 5. lead                           (4 occurrences)
+ 6. caisi                          (4 occurrences)
+ 7. doc                            (4 occurrences)
+ 8. agency                         (4 occurrences)
+ 9. evaluate                       (3 occurrences)
+10. foreign                        (3 occurrences)
+11. adversary                      (3 occurrences)
+12. collaboration                  (3 occurrences)
+13. evaluation                     (3 occurrences)
+14. ensure                         (2 occurrences)
+15. government                     (2 occurrences)
+16. novel                          (2 occurrences)
+17. near                           (2 occurrences)
+18. future                         (2 occurrences)
+19. cbrne                          (2 occurrences)
+20. vulnerability                  (2 occurrences)
+21. capability                     (2 occurrences)
+22. american                       (2 occurrences)
+23. relevant                       (2 occurrences)
+24. federal                        (2 occurrences)
+25. forefront                      (1 occurrences)
+26. risks                          (1 occurrences)
+27. models                         (1 occurrences)
+28. powerful                       (1 occurrences)
+29. pose                           (1 occurrences)
+30. area                           (1 occurrences)
+31. cyberattack                    (1 occurrences)
+32. development                    (1 occurrences)
+33. chemical                       (1 occurrences)
+34. biological                     (1 occurrences)
+35. radiological                   (1 occurrences)
+36. nuclear                        (1 occurrences)
+37. explosive                      (1 occurrences)
+38. weapon                         (1 occurrences)
+39. america                        (1 occurrences)
+40. currently                      (1 occurrences)
+41. present                        (1 occurrences)
+42. model                          (1 occurrences)
+43. likely                         (1 occurrences)
+44. preview                        (1 occurrences)
+45. possess                        (1 occurrences)
+46. understand                     (1 occurrences)
+47. nature                         (1 occurrences)
+48. emerge                         (1 occurrences)
+49. vital                          (1 occurrences)
+50. defense                        (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. u.s. government
+ 2. national security risks
+ 3. frontier models
+ 4. powerful ai system
+ 5. near 
+ future
+ 6. ai capability
+ 7. american frontier model
+ 8. foreign 
+ adversary
+ 9. near future
+10. 
+ risk
+11. recommend policy actions
+12. national security risk
+13. frontier ai developer
+14. 
+ agency
+15. relevant expertise
+16. cyber risk
+17. national security agency
+18. potential security vulnerability
+19. adversary ai system
+20. critical 
+ infrastructure
+21. american economy
+22. 
+ possibility
+23. malicious behavior
+24. foreign ai system
+25. lead ai researcher
+26. federal agency
+27. federal government
+28. cutting edge evaluation
+29. ai system

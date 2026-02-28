@@ -1,0 +1,138 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: hr3825_117th_congress
+================================================================================
+
+Document Information:
+  Title: hr3825_117th_congress
+  Category: antitrust
+  Processed: 2026-01-21 02:35:41
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 10,905 characters
+Total tokens: 591
+Unique tokens: 242
+Total phrases: 148
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. platform                       (52 occurrences)
+ 2. commission                     (21 occurrences)
+ 3. business                       (19 occurrences)
+ 4. term                           (15 occurrences)
+ 5. online                         (13 occurrences)
+ 6. service                        (13 occurrences)
+ 7. control                        (12 occurrences)
+ 8. justice                        (10 occurrences)
+ 9. designation                    (9 occurrences)
+10. operator                       (8 occurrences)
+11. interest                       (7 occurrences)
+12. covered                        (7 occurrences)
+13. product                        (7 occurrences)
+14. percent                        (7 occurrences)
+15. conflict                       (6 occurrences)
+16. line                           (6 occurrences)
+17. federal                        (6 occurrences)
+18. year                           (6 occurrences)
+19. sale                           (5 occurrences)
+20. access                         (5 occurrences)
+21. trade                          (5 occurrences)
+22. have                           (5 occurrences)
+23. application                    (5 occurrences)
+24. competition                    (4 occurrences)
+25. unlawful                       (4 occurrences)
+26. utilize                        (4 occurrences)
+27. purpose                        (4 occurrences)
+28. own                            (4 occurrences)
+29. partner                        (4 occurrences)
+30. affiliate                      (4 occurrences)
+31. law                            (4 occurrences)
+32. precede                        (4 occurrences)
+33. critical                       (4 occurrences)
+34. trading                        (4 occurrences)
+35. ownership                      (3 occurrences)
+36. beneficial                     (3 occurrences)
+37. give                           (3 occurrences)
+38. ability                        (3 occurrences)
+39. constitute                     (3 occurrences)
+40. power                          (3 occurrences)
+41. clayton                        (3 occurrences)
+42. appropriate                    (3 occurrences)
+43. individual                     (3 occurrences)
+44. officer                        (3 occurrences)
+45. employee                       (3 occurrences)
+46. affect                         (3 occurrences)
+47. period                         (3 occurrences)
+48. district                       (3 occurrences)
+49. court                          (3 occurrences)
+50. antitrust                      (3 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. economic opportunity
+ 2. digital market
+ 3. online platform
+ 4. certain business
+ 5. short title
+ 6. 2 unlawful conflict
+ 7. online platform
+ 8. covered platform
+ 9. beneficial 
+ interest
+10. cover platform that--
+11. cover platform
+12. cover platform
+13. business user
+14. cover platform
+15. preferred status
+16. cover platform
+17. b conflict
+18. interest.--for purpose
+19. ` ` conflict
+20. covered platform operator
+21. cover platform
+22. 
+ line
+23. cover 
+ platform
+24. compete business
+25. 
+ business
+26. cover platform operator
+27. cover platform
+28. compete business
+29. general.--the commission
+30. 
+ jurisdiction
+31. applicable term
+32. clayton act
+33. b unfair methods
+34. competition.--a violation
+35. unfair method
+36. 
+ officer
+37. 
+ commission
+38. cover platform
+39. united states
+40. civil 
+ penalty
+41. previous calendar year
+42. 2 30 percent
+43. unlawful conduct
+44. 
+ unlawful conduct
+45. cover platform
+46. 
+ commission
+47. civil action
+48. 
+ attorney
+49. civil penalty
+50. appropriate relief

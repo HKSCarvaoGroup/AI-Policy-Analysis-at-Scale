@@ -1,0 +1,145 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: Sherman Act
+================================================================================
+
+Document Information:
+  Title: Sherman Act
+  Category: antitrust
+  Processed: 2026-01-21 02:35:40
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 6,345 characters
+Total tokens: 295
+Unique tokens: 115
+Total phrases: 52
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. trade                          (13 occurrences)
+ 2. commerce                       (13 occurrences)
+ 3. foreign                        (12 occurrences)
+ 4. court                          (11 occurrences)
+ 5. nation                         (10 occurrences)
+ 6. district                       (10 occurrences)
+ 7. exceed                         (8 occurrences)
+ 8. monopolize                     (6 occurrences)
+ 9. territory                      (6 occurrences)
+10. columbia                       (6 occurrences)
+11. state                          (6 occurrences)
+12. law                            (6 occurrences)
+13. contract                       (5 occurrences)
+14. combination                    (5 occurrences)
+15. conspiracy                     (5 occurrences)
+16. corporation                    (5 occurrences)
+17. import                         (5 occurrences)
+18. restraint                      (4 occurrences)
+19. guilty                         (4 occurrences)
+20. felony                         (4 occurrences)
+21. conviction                     (4 occurrences)
+22. punish                         (4 occurrences)
+23. fine                           (4 occurrences)
+24. imprisonment                   (4 occurrences)
+25. year                           (4 occurrences)
+26. say                            (4 occurrences)
+27. punishment                     (4 occurrences)
+28. discretion                     (4 occurrences)
+29. conduct                        (4 occurrences)
+30. declare                        (3 occurrences)
+31. illegal                        (3 occurrences)
+32. engage                         (3 occurrences)
+33. territories                    (3 occurrences)
+34. petition                       (3 occurrences)
+35. apply                          (3 occurrences)
+36. export                         (3 occurrences)
+37. sherman                        (2 occurrences)
+38. form                           (2 occurrences)
+39. trust                          (2 occurrences)
+40. attempt                        (2 occurrences)
+41. combine                        (2 occurrences)
+42. conspire                       (2 occurrences)
+43. prevent                        (2 occurrences)
+44. restrain                       (2 occurrences)
+45. attorney                       (2 occurrences)
+46. case                           (2 occurrences)
+47. party                          (2 occurrences)
+48. pende                          (2 occurrences)
+49. property                       (2 occurrences)
+50. country                        (2 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. sherman act
+ 2. unlawful restraint
+ 3. sherman act
+ 4. foreign 
+ nation
+ 5. 
+ contract
+ 6. 
+ person
+ 7. 10 year
+ 8. foreign nation
+ 9. 10 year
+10. 
+ discretion
+11. united states
+12. 
+ district
+13. 
+ territory
+14. 
+ state
+15. foreign nation
+16. 
+ felony
+17. 10 year
+18. 
+ discretion
+19. united states
+20. 
+ territory
+21. foreign nation
+22. 
+ corporation
+23. 10 year
+24. 
+ court
+25. circuit court
+26. united states
+27. district attorney
+28. united states
+29. 
+ respective district
+30. attorney general
+31. institute proceeding
+32. 
+ proceeding
+33. final decree
+34. temporary restraining order
+35. 
+ premise
+36. foreign country
+37. united states
+38. 
+ forfeiture
+39. united 
+ states
+40. import 
+ trade
+41. foreign nation
+42. foreign nation
+43. import trade
+44. import commerce
+45. foreign nation
+46. export trade
+47. export commerce
+48. foreign nation
+49. united states
+50. united states

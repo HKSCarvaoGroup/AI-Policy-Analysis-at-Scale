@@ -62,7 +62,7 @@ Then add your keys:
 
 ```
 CONGRESS_API_KEY=your-congress-api-key    # For fetching bill text (https://api.congress.gov/sign-up)
-OPENAI_API_KEY=your-openai-api-key        # For embedding analysis (optional, used in src/analysis/)
+OPENAI_API_KEY=your-openai-api-key        # For LLM benchmarking (optional, used in the Colab notebook)
 ```
 
 ---
@@ -110,17 +110,19 @@ tokens = fetcher.fetch_and_preprocess(
 )
 ```
 
-### Batch processing scripts
+### Batch processing script
 
 ```bash
-# Recommended: smart fetcher (API first, PDF fallback)
-python scripts/process_bills_smart.py
+# Fetch a bill from the Congress API and save to bills/<policy_area>/
+python scripts/fetch_bills.py --congress 118 --bill-type hr --bill-number 1 \
+    --policy-area safety_security
 
-# Or process from a specific source
-python scripts/process_bills_from_source.py
+# Or extract from a local PDF
+python scripts/fetch_bills.py --pdf path/to/bill.pdf --name "My Bill" \
+    --policy-area antitrust
 ```
 
-Policy-area-specific scripts are also available in `scripts/` (e.g., `process_national_security_bills.py`, `process_safety_security_bills.py`).
+Run `python scripts/fetch_bills.py --help` for all options.
 
 ---
 
@@ -134,18 +136,15 @@ Policy-area-specific scripts are also available in `scripts/` (e.g., `process_na
 
 #### How to run
 
-```python
-from src.analysis.tfidf_analysis import run_tfidf_analysis
-
-# Run on a single policy area
-# Expects preprocessed bill token files in output/bills/<policy_area>/
-run_tfidf_analysis(policy_area="antitrust", results_dir="tfidf_results")
-```
-
-Or reprocess all bills and run the full pipeline:
-
 ```bash
-python scripts/reprocess_and_analyze.py
+# Run TF-IDF on a single policy area
+python scripts/run_tfidf.py --policy-area antitrust
+
+# Run on all policy areas at once
+python scripts/run_tfidf.py --all
+
+# Custom input/output directories
+python scripts/run_tfidf.py --all --bills-dir bills --output-dir tfidf_results
 ```
 
 #### What it does
@@ -175,14 +174,14 @@ Results are saved to `tfidf_results/<policy_area>/`:
 
 **Purpose:** Discover latent thematic topics within each policy area using transformer-based embeddings and clustering, going beyond bag-of-words to capture semantic meaning.
 
-**Where:** The BERTopic analysis is run in the Colab notebook [`kalm_rubric_validation_refactored.ipynb`](kalm_rubric_validation_refactored.ipynb). Cells 46–109 contain the BERTopic pipeline. A standalone module is also available at `src/analysis/bertopic_analysis.py` for reference.
+**Where:** The BERTopic analysis is run in the Colab notebook [`kalm_rubric_validation_refactored.ipynb`](kalm_rubric_validation_refactored.ipynb). Cells 29–41 contain the BERTopic pipeline.
 
 #### How to run
 
 1. Open `kalm_rubric_validation_refactored.ipynb` in Google Colab (GPU runtime recommended).
-2. Run the setup cells (Cells 0, 3) to install dependencies and mount Google Drive.
-3. Run Cells 6–12 to load bills, chunk them, and generate embeddings with the KaLM model.
-4. Run the BERTopic cells (starting around Cell 62) to train topic models.
+2. Run the setup cells (Cells 0, 2) to install dependencies and mount Google Drive.
+3. Run Cells 5–11 to load bills, chunk them, and generate embeddings with the KaLM model.
+4. Run the BERTopic cells (starting at Cell 30) to train topic models.
 
 #### What it does
 
@@ -204,19 +203,19 @@ Results are saved to `tfidf_results/<policy_area>/`:
 
 **Purpose:** Score each bill against every rubric variable by measuring semantic similarity between bill text and detailed rubric definitions, producing a quantitative relevance score per variable.
 
-**Where:** The primary embedding pipeline is in [`kalm_rubric_validation_refactored.ipynb`](kalm_rubric_validation_refactored.ipynb) (Cells 4–23). An earlier OpenAI-based version is available at `src/analysis/rubric_validation.py`.
+**Where:** The embedding pipeline is in [`kalm_rubric_validation_refactored.ipynb`](kalm_rubric_validation_refactored.ipynb) (Cells 3–21).
 
 #### How to run
 
 1. Open `kalm_rubric_validation_refactored.ipynb` in Google Colab with a GPU runtime.
 2. Run Cell 0 to install dependencies.
-3. Run Cell 3 to mount Google Drive and verify bill files are accessible.
-4. Run Cell 4 to load the verbose rubric definitions (31 variables across 5 policy areas).
-5. Run Cell 5 to load the focused rubric definitions (28 query-based definitions).
-6. Run Cell 6 to load the embedding model (`tencent/KaLM-Embedding-Gemma3-12B-2511`).
-7. Run Cells 8–12 to chunk bills, embed rubrics, and embed bill chunks.
-8. Run Cell 13 to compute cosine similarity scores using the max-chunk strategy.
-9. Run Cell 15 to normalize scores into Z-scores.
+3. Run Cell 2 to mount Google Drive and verify bill files are accessible.
+4. Run Cell 3 to load the verbose rubric definitions (31 variables across 5 policy areas).
+5. Run Cell 4 to load the focused rubric definitions (28 query-based definitions).
+6. Run Cell 5 to load the embedding model (`tencent/KaLM-Embedding-Gemma3-12B-2511`).
+7. Run Cells 7–11 to chunk bills, embed rubrics, and embed bill chunks.
+8. Run Cell 12 to compute cosine similarity scores using the max-chunk strategy.
+9. Run Cell 14 to normalize scores into Z-scores.
 
 #### What it does
 
@@ -228,7 +227,7 @@ Results are saved to `tfidf_results/<policy_area>/`:
 
 #### LLM Benchmarking (validation)
 
-A subset of bills is also scored using LLMs (GPT-5.2 and Claude Sonnet 4.5) for validation. The LLMs provide granular 0–100 scores for every rubric variable along with justifications, serving as a "gold standard" comparison. This code is in Cells 28–45 and 100–115 of the notebook.
+A subset of bills is also scored using LLMs (GPT-5.2 and Claude Sonnet 4.5) for validation. The LLMs provide granular 0–100 scores for every rubric variable along with justifications, serving as a "gold standard" comparison. This code is in Cells 22–28 and 38–39 of the notebook.
 
 #### How to evaluate
 
@@ -244,6 +243,7 @@ A subset of bills is also scored using LLMs (GPT-5.2 and Claude Sonnet 4.5) for 
 ```
 AI-Policy-Analysis-at-Scale/
 ├── README.md                                    # This file
+├── LICENSE                                      # MIT License
 ├── requirements.txt                             # Python dependencies
 ├── setup.py                                     # Package setup
 ├── env.example                                  # Template for API keys
@@ -255,34 +255,24 @@ AI-Policy-Analysis-at-Scale/
 │   │   ├── pdf_extractor.py                     #   PDF text extraction
 │   │   ├── bill_fetcher.py                      #   Smart fetcher (API + PDF fallback)
 │   │   ├── bill_processor.py                    #   Shared processing utilities
-│   │   ├── preprocess_bills.py                  #   Tokenization & stop word removal (spaCy)
-│   │   └── subsection_parser.py                 #   Section/subsection parsing
+│   │   └── preprocess_bills.py                  #   Tokenization & stop word removal (spaCy)
 │   │
-│   ├── analysis/                                # Analysis methods
-│   │   ├── tfidf_analysis.py                    #   TF-IDF term extraction & similarity
-│   │   ├── bertopic_analysis.py                 #   BERTopic topic modeling
-│   │   ├── embedding_analysis.py                #   OpenAI embedding analysis
-│   │   ├── rubric_validation.py                 #   Rubric scoring via embeddings
-│   │   ├── lda_analysis.py                      #   LDA topic modeling
-│   │   ├── cross_policy_bertopic.py             #   Cross-policy topic comparison
-│   │   ├── policy_area_classification.py        #   Policy area classification
-│   │   └── policy_attribute_distribution.py     #   Attribute distribution analysis
-│   │
-│   └── visualization/                           # Plotting & visualization
-│       └── visualize_embeddings.py              #   Heatmaps, networks, clustering plots
+│   └── analysis/                                # Analysis methods
+│       └── tfidf_analysis.py                    #   TF-IDF term extraction & similarity
 │
-├── scripts/                                     # Runnable processing scripts
-│   ├── process_bills_smart.py                   #   Recommended: smart bill fetcher
-│   ├── process_bills_from_source.py             #   Process from API or PDF
-│   ├── reprocess_and_analyze.py                 #   Full reprocess + analysis pipeline
-│   └── ...                                      #   Policy-area-specific processing scripts
+├── scripts/                                     # Runnable CLI scripts
+│   ├── fetch_bills.py                           #   Fetch & preprocess bills (API or PDF)
+│   └── run_tfidf.py                             #   Run TF-IDF analysis on a policy area
 │
-└── tfidf_results/                               # Pre-computed TF-IDF output
-    ├── antitrust/
-    ├── industrial_policy/
-    ├── national_security/
-    ├── public_interest/
-    └── safety_security/
+├── bills/                                       # Raw & preprocessed bill text
+│   ├── antitrust/
+│   ├── civil_human_rights/
+│   ├── industrial_policy/
+│   ├── national_security/
+│   └── safety_security/
+│
+└── tfidf_results/                               # Generated TF-IDF output (created by scripts/run_tfidf.py)
+    └── <policy_area>/
 ```
 
 ---
@@ -299,4 +289,4 @@ The rubric defines **31 policy variables** across **5 policy areas**. Each varia
 | **Civil & Human Rights** | 6 | Consumer Protection, Privacy & Data Rights, Bias & Fairness, Explainability, Labor & Workforce, Intellectual Property |
 | **Industrial Policy** | 6 | R&D Funding, Workforce Development, Compute & Infrastructure, Standards & Governance, International Competitiveness, Sector-Specific Programs |
 
-Full definitions are in `kalm_rubric_validation_refactored.ipynb` (Cell 4) and `src/analysis/rubric_validation.py`.
+Full definitions are in `kalm_rubric_validation_refactored.ipynb` (Cell 3).

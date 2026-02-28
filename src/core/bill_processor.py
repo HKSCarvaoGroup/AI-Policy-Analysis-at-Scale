@@ -56,14 +56,14 @@ def process_bill(
         )
         
         if not bill_text:
-            print(f"   ✗ No text returned from API")
+            print(f"   [ERROR] No text returned from API")
             return None
         
-        print(f"   ✓ Successfully fetched {len(bill_text):,} characters")
+        print(f"   [OK] Successfully fetched {len(bill_text):,} characters")
         print(f"   Preview (first 200 chars): {bill_text[:200]}...")
         
     except Exception as e:
-        print(f"   ✗ Error fetching bill: {e}")
+        print(f"   [ERROR] Error fetching bill: {e}")
         return None
     
     # Get bill metadata for context
@@ -87,18 +87,18 @@ def process_bill(
     print(f"\n3. Preprocessing bill text...")
     try:
         tokens = preprocessor.preprocess(bill_text)
-        print(f"   ✓ Generated {len(tokens):,} tokens")
+        print(f"   [OK] Generated {len(tokens):,} tokens")
         
         # Extract phrases
         phrases = preprocessor.get_phrases(bill_text, min_count=2, max_length=3)
-        print(f"   ✓ Extracted {len(phrases):,} phrases")
+        print(f"   [OK] Extracted {len(phrases):,} phrases")
         
         # Count token frequencies
         token_counts = Counter(tokens)
-        print(f"   ✓ Found {len(token_counts):,} unique tokens")
+        print(f"   [OK] Found {len(token_counts):,} unique tokens")
         
     except Exception as e:
-        print(f"   ✗ Error preprocessing: {e}")
+        print(f"   [ERROR] Error preprocessing: {e}")
         return None
     
     # Return results dictionary
@@ -235,7 +235,7 @@ def save_results(
         for i, phrase in enumerate(phrases[:50], 1):
             f.write(f"{i:2d}. {phrase}\n")
     
-    print(f"   ✓ Results saved:")
+    print(f"   [OK] Results saved:")
     print(f"     - {json_file_path}")
     print(f"     - {raw_text_file}")
     print(f"     - {summary_file}")

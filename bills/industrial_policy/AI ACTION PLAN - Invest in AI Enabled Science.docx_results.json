@@ -1,0 +1,546 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Invest in AI Enabled Science.docx",
+    "category": "industrial_policy",
+    "processed_date": "2026-01-21T02:35:53.996384"
+  },
+  "statistics": {
+    "raw_text_length": 1869,
+    "total_tokens": 146,
+    "total_phrases": 34,
+    "unique_tokens": 109
+  },
+  "tokens": [
+    "invest",
+    "enable",
+    "science",
+    "like",
+    "domain",
+    "science",
+    "transform",
+    "generate",
+    "model",
+    "protein",
+    "structure",
+    "novel",
+    "material",
+    "increasingly",
+    "powerful",
+    "general",
+    "purpose",
+    "model",
+    "promise",
+    "formulate",
+    "hypothesis",
+    "design",
+    "experiment",
+    "nascent",
+    "capability",
+    "promise",
+    "accelerate",
+    "scientific",
+    "advancement",
+    "critical",
+    "change",
+    "way",
+    "science",
+    "conduct",
+    "enable",
+    "scientific",
+    "infrastructure",
+    "enable",
+    "prediction",
+    "little",
+    "scientist",
+    "increase",
+    "scale",
+    "experimentation",
+    "basic",
+    "science",
+    "today",
+    "labor",
+    "intensive",
+    "process",
+    "era",
+    "scientific",
+    "engineering",
+    "research",
+    "transform",
+    "theory",
+    "industrial",
+    "scale",
+    "enterprise",
+    "turn",
+    "necessitate",
+    "infrastructure",
+    "support",
+    "kind",
+    "scientific",
+    "organization",
+    "recommend",
+    "policy",
+    "actions",
+    "nsf",
+    "doe",
+    "nist",
+    "doc",
+    "federal",
+    "partner",
+    "invest",
+    "automate",
+    "cloud",
+    "enable",
+    "lab",
+    "range",
+    "scientific",
+    "field",
+    "engineering",
+    "material",
+    "science",
+    "chemistry",
+    "biology",
+    "neuroscience",
+    "build",
+    "appropriate",
+    "private",
+    "sector",
+    "federal",
+    "agency",
+    "research",
+    "institution",
+    "coordination",
+    "collaboration",
+    "doe",
+    "national",
+    "laboratories",
+    "long",
+    "term",
+    "agreement",
+    "support",
+    "focused",
+    "research",
+    "organizations",
+    "similar",
+    "entity",
+    "emerge",
+    "fundamental",
+    "scientific",
+    "advancement",
+    "incentivize",
+    "researcher",
+    "release",
+    "high",
+    "quality",
+    "dataset",
+    "publicly",
+    "consider",
+    "impact",
+    "scientific",
+    "engineering",
+    "dataset",
+    "researcher",
+    "fund",
+    "effort",
+    "review",
+    "proposal",
+    "project",
+    "federally",
+    "fund",
+    "researcher",
+    "disclose",
+    "non",
+    "proprietary",
+    "non",
+    "sensitive",
+    "dataset",
+    "model",
+    "course",
+    "research",
+    "experimentation"
+  ],
+  "phrases": [
+    "ai enable science",
+    "ai system",
+    "protein structure",
+    "novel material",
+    "formulate \n hypothesis",
+    "nascent capability",
+    "scientific advancement",
+    "critical \n change",
+    "ai enable prediction",
+    "little use",
+    "basic science",
+    "ai era",
+    "industrial scale enterprise",
+    "new infrastructure",
+    "new kind",
+    "scientific \n organization",
+    "recommend policy actions",
+    "federal partner",
+    "scientific field",
+    "material science",
+    "private sector",
+    "federal agency",
+    "research \n institution",
+    "focused research organizations",
+    "similar entity",
+    "emerge technology",
+    "fundamental scientific advancement",
+    "incentivize researcher",
+    "high quality dataset",
+    "scientific engineering dataset",
+    "\n researcher",
+    "prior fund effort",
+    "new \n project",
+    "ai model"
+  ],
+  "token_frequencies": {
+    "scientific": 7,
+    "science": 5,
+    "enable": 4,
+    "research": 4,
+    "model": 3,
+    "engineering": 3,
+    "researcher": 3,
+    "dataset": 3,
+    "invest": 2,
+    "transform": 2,
+    "material": 2,
+    "promise": 2,
+    "advancement": 2,
+    "infrastructure": 2,
+    "scale": 2,
+    "experimentation": 2,
+    "support": 2,
+    "doe": 2,
+    "federal": 2,
+    "fund": 2,
+    "non": 2,
+    "like": 1,
+    "domain": 1,
+    "generate": 1,
+    "protein": 1,
+    "structure": 1,
+    "novel": 1,
+    "increasingly": 1,
+    "powerful": 1,
+    "general": 1,
+    "purpose": 1,
+    "formulate": 1,
+    "hypothesis": 1,
+    "design": 1,
+    "experiment": 1,
+    "nascent": 1,
+    "capability": 1,
+    "accelerate": 1,
+    "critical": 1,
+    "change": 1,
+    "way": 1,
+    "conduct": 1,
+    "prediction": 1,
+    "little": 1,
+    "scientist": 1,
+    "increase": 1,
+    "basic": 1,
+    "today": 1,
+    "labor": 1,
+    "intensive": 1,
+    "process": 1,
+    "era": 1,
+    "theory": 1,
+    "industrial": 1,
+    "enterprise": 1,
+    "turn": 1,
+    "necessitate": 1,
+    "kind": 1,
+    "organization": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "nsf": 1,
+    "nist": 1,
+    "doc": 1,
+    "partner": 1,
+    "automate": 1,
+    "cloud": 1,
+    "lab": 1,
+    "range": 1,
+    "field": 1,
+    "chemistry": 1,
+    "biology": 1,
+    "neuroscience": 1,
+    "build": 1,
+    "appropriate": 1,
+    "private": 1,
+    "sector": 1,
+    "agency": 1,
+    "institution": 1,
+    "coordination": 1,
+    "collaboration": 1,
+    "national": 1,
+    "laboratories": 1,
+    "long": 1,
+    "term": 1,
+    "agreement": 1,
+    "focused": 1,
+    "organizations": 1,
+    "similar": 1,
+    "entity": 1,
+    "emerge": 1,
+    "fundamental": 1,
+    "incentivize": 1,
+    "release": 1,
+    "high": 1,
+    "quality": 1,
+    "publicly": 1,
+    "consider": 1,
+    "impact": 1,
+    "effort": 1,
+    "review": 1,
+    "proposal": 1,
+    "project": 1,
+    "federally": 1,
+    "disclose": 1,
+    "proprietary": 1,
+    "sensitive": 1,
+    "course": 1
+  },
+  "top_tokens": [
+    {
+      "token": "scientific",
+      "count": 7
+    },
+    {
+      "token": "science",
+      "count": 5
+    },
+    {
+      "token": "enable",
+      "count": 4
+    },
+    {
+      "token": "research",
+      "count": 4
+    },
+    {
+      "token": "model",
+      "count": 3
+    },
+    {
+      "token": "engineering",
+      "count": 3
+    },
+    {
+      "token": "researcher",
+      "count": 3
+    },
+    {
+      "token": "dataset",
+      "count": 3
+    },
+    {
+      "token": "invest",
+      "count": 2
+    },
+    {
+      "token": "transform",
+      "count": 2
+    },
+    {
+      "token": "material",
+      "count": 2
+    },
+    {
+      "token": "promise",
+      "count": 2
+    },
+    {
+      "token": "advancement",
+      "count": 2
+    },
+    {
+      "token": "infrastructure",
+      "count": 2
+    },
+    {
+      "token": "scale",
+      "count": 2
+    },
+    {
+      "token": "experimentation",
+      "count": 2
+    },
+    {
+      "token": "support",
+      "count": 2
+    },
+    {
+      "token": "doe",
+      "count": 2
+    },
+    {
+      "token": "federal",
+      "count": 2
+    },
+    {
+      "token": "fund",
+      "count": 2
+    },
+    {
+      "token": "non",
+      "count": 2
+    },
+    {
+      "token": "like",
+      "count": 1
+    },
+    {
+      "token": "domain",
+      "count": 1
+    },
+    {
+      "token": "generate",
+      "count": 1
+    },
+    {
+      "token": "protein",
+      "count": 1
+    },
+    {
+      "token": "structure",
+      "count": 1
+    },
+    {
+      "token": "novel",
+      "count": 1
+    },
+    {
+      "token": "increasingly",
+      "count": 1
+    },
+    {
+      "token": "powerful",
+      "count": 1
+    },
+    {
+      "token": "general",
+      "count": 1
+    },
+    {
+      "token": "purpose",
+      "count": 1
+    },
+    {
+      "token": "formulate",
+      "count": 1
+    },
+    {
+      "token": "hypothesis",
+      "count": 1
+    },
+    {
+      "token": "design",
+      "count": 1
+    },
+    {
+      "token": "experiment",
+      "count": 1
+    },
+    {
+      "token": "nascent",
+      "count": 1
+    },
+    {
+      "token": "capability",
+      "count": 1
+    },
+    {
+      "token": "accelerate",
+      "count": 1
+    },
+    {
+      "token": "critical",
+      "count": 1
+    },
+    {
+      "token": "change",
+      "count": 1
+    },
+    {
+      "token": "way",
+      "count": 1
+    },
+    {
+      "token": "conduct",
+      "count": 1
+    },
+    {
+      "token": "prediction",
+      "count": 1
+    },
+    {
+      "token": "little",
+      "count": 1
+    },
+    {
+      "token": "scientist",
+      "count": 1
+    },
+    {
+      "token": "increase",
+      "count": 1
+    },
+    {
+      "token": "basic",
+      "count": 1
+    },
+    {
+      "token": "today",
+      "count": 1
+    },
+    {
+      "token": "labor",
+      "count": 1
+    },
+    {
+      "token": "intensive",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "ai enable science",
+    "ai system",
+    "protein structure",
+    "novel material",
+    "formulate \n hypothesis",
+    "nascent capability",
+    "scientific advancement",
+    "critical \n change",
+    "ai enable prediction",
+    "little use",
+    "basic science",
+    "ai era",
+    "industrial scale enterprise",
+    "new infrastructure",
+    "new kind",
+    "scientific \n organization",
+    "recommend policy actions",
+    "federal partner",
+    "scientific field",
+    "material science",
+    "private sector",
+    "federal agency",
+    "research \n institution",
+    "focused research organizations",
+    "similar entity",
+    "emerge technology",
+    "fundamental scientific advancement",
+    "incentivize researcher",
+    "high quality dataset",
+    "scientific engineering dataset",
+    "\n researcher",
+    "prior fund effort",
+    "new \n project",
+    "ai model"
+  ]
+}

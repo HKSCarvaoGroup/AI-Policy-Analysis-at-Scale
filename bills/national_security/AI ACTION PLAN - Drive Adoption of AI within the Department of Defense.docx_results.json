@@ -1,0 +1,556 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Drive Adoption of AI within the Department of Defense.docx",
+    "category": "national_security",
+    "processed_date": "2026-01-21T02:36:11.472244"
+  },
+  "statistics": {
+    "raw_text_length": 1980,
+    "total_tokens": 153,
+    "total_phrases": 31,
+    "unique_tokens": 118
+  },
+  "tokens": [
+    "drive",
+    "adoption",
+    "defense",
+    "potential",
+    "transform",
+    "warfighting",
+    "office",
+    "operation",
+    "dod",
+    "aggressively",
+    "adopt",
+    "armed",
+    "forces",
+    "maintain",
+    "global",
+    "military",
+    "preeminence",
+    "ensure",
+    "outline",
+    "action",
+    "plan",
+    "secure",
+    "reliable",
+    "dod",
+    "unique",
+    "operational",
+    "need",
+    "federal",
+    "government",
+    "merit",
+    "specific",
+    "policy",
+    "action",
+    "drive",
+    "adoption",
+    "recommend",
+    "policy",
+    "actions",
+    "identify",
+    "talent",
+    "skill",
+    "dod",
+    "workforce",
+    "leverage",
+    "scale",
+    "base",
+    "identification",
+    "implement",
+    "talent",
+    "development",
+    "program",
+    "meet",
+    "workforce",
+    "drive",
+    "employment",
+    "enable",
+    "capability",
+    "autonomous",
+    "virtual",
+    "prove",
+    "ground",
+    "dod",
+    "begin",
+    "scope",
+    "technical",
+    "geographic",
+    "security",
+    "resource",
+    "necessary",
+    "facility",
+    "develop",
+    "streamlined",
+    "process",
+    "dod",
+    "classifying",
+    "evaluate",
+    "optimize",
+    "workflow",
+    "involve",
+    "major",
+    "operational",
+    "enable",
+    "function",
+    "aim",
+    "develop",
+    "list",
+    "priority",
+    "workflow",
+    "automation",
+    "workflow",
+    "successfully",
+    "automate",
+    "dod",
+    "strive",
+    "permanently",
+    "transition",
+    "workflow",
+    "base",
+    "implementation",
+    "quickly",
+    "practicable",
+    "prioritize",
+    "dod",
+    "lead",
+    "agreement",
+    "cloud",
+    "service",
+    "provider",
+    "operator",
+    "computing",
+    "infrastructure",
+    "relevant",
+    "private",
+    "sector",
+    "entity",
+    "codify",
+    "priority",
+    "access",
+    "compute",
+    "resource",
+    "event",
+    "national",
+    "emergency",
+    "dod",
+    "prepared",
+    "fully",
+    "leverage",
+    "significant",
+    "conflict",
+    "grow",
+    "senior",
+    "military",
+    "colleges",
+    "hub",
+    "research",
+    "development",
+    "talent",
+    "building",
+    "teach",
+    "skill",
+    "literacy",
+    "future",
+    "generation",
+    "foster",
+    "specific",
+    "curriculum",
+    "development",
+    "infrastructure",
+    "management",
+    "senior",
+    "military",
+    "colleges",
+    "major"
+  ],
+  "phrases": [
+    "drive adoption",
+    "warfighting office operation",
+    "united states",
+    "armed \n forces",
+    "global military preeminence",
+    "action plan",
+    "unique operational need",
+    "federal government",
+    "specific policy action",
+    "ai adoption",
+    "dod workforce",
+    "ai workforce requirement",
+    "effective \n employment",
+    "ai enable capability",
+    "streamlined process",
+    "priority workflow",
+    "permanently transition",
+    "ai base implementation",
+    "dod lead agreement",
+    "cloud service provider",
+    "computing infrastructure",
+    "priority access",
+    "national \n emergency",
+    "significant conflict",
+    "senior military colleges",
+    "ai research",
+    "talent building",
+    "core ai skill",
+    "future \n generation",
+    "ai use",
+    "infrastructure management"
+  ],
+  "token_frequencies": {
+    "dod": 8,
+    "workflow": 4,
+    "drive": 3,
+    "military": 3,
+    "talent": 3,
+    "development": 3,
+    "adoption": 2,
+    "action": 2,
+    "operational": 2,
+    "specific": 2,
+    "policy": 2,
+    "skill": 2,
+    "workforce": 2,
+    "leverage": 2,
+    "base": 2,
+    "enable": 2,
+    "resource": 2,
+    "develop": 2,
+    "major": 2,
+    "priority": 2,
+    "infrastructure": 2,
+    "senior": 2,
+    "colleges": 2,
+    "defense": 1,
+    "potential": 1,
+    "transform": 1,
+    "warfighting": 1,
+    "office": 1,
+    "operation": 1,
+    "aggressively": 1,
+    "adopt": 1,
+    "armed": 1,
+    "forces": 1,
+    "maintain": 1,
+    "global": 1,
+    "preeminence": 1,
+    "ensure": 1,
+    "outline": 1,
+    "plan": 1,
+    "secure": 1,
+    "reliable": 1,
+    "unique": 1,
+    "need": 1,
+    "federal": 1,
+    "government": 1,
+    "merit": 1,
+    "recommend": 1,
+    "actions": 1,
+    "identify": 1,
+    "scale": 1,
+    "identification": 1,
+    "implement": 1,
+    "program": 1,
+    "meet": 1,
+    "employment": 1,
+    "capability": 1,
+    "autonomous": 1,
+    "virtual": 1,
+    "prove": 1,
+    "ground": 1,
+    "begin": 1,
+    "scope": 1,
+    "technical": 1,
+    "geographic": 1,
+    "security": 1,
+    "necessary": 1,
+    "facility": 1,
+    "streamlined": 1,
+    "process": 1,
+    "classifying": 1,
+    "evaluate": 1,
+    "optimize": 1,
+    "involve": 1,
+    "function": 1,
+    "aim": 1,
+    "list": 1,
+    "automation": 1,
+    "successfully": 1,
+    "automate": 1,
+    "strive": 1,
+    "permanently": 1,
+    "transition": 1,
+    "implementation": 1,
+    "quickly": 1,
+    "practicable": 1,
+    "prioritize": 1,
+    "lead": 1,
+    "agreement": 1,
+    "cloud": 1,
+    "service": 1,
+    "provider": 1,
+    "operator": 1,
+    "computing": 1,
+    "relevant": 1,
+    "private": 1,
+    "sector": 1,
+    "entity": 1,
+    "codify": 1,
+    "access": 1,
+    "compute": 1,
+    "event": 1,
+    "national": 1,
+    "emergency": 1,
+    "prepared": 1,
+    "fully": 1,
+    "significant": 1,
+    "conflict": 1,
+    "grow": 1,
+    "hub": 1,
+    "research": 1,
+    "building": 1,
+    "teach": 1,
+    "literacy": 1,
+    "future": 1,
+    "generation": 1,
+    "foster": 1,
+    "curriculum": 1,
+    "management": 1
+  },
+  "top_tokens": [
+    {
+      "token": "dod",
+      "count": 8
+    },
+    {
+      "token": "workflow",
+      "count": 4
+    },
+    {
+      "token": "drive",
+      "count": 3
+    },
+    {
+      "token": "military",
+      "count": 3
+    },
+    {
+      "token": "talent",
+      "count": 3
+    },
+    {
+      "token": "development",
+      "count": 3
+    },
+    {
+      "token": "adoption",
+      "count": 2
+    },
+    {
+      "token": "action",
+      "count": 2
+    },
+    {
+      "token": "operational",
+      "count": 2
+    },
+    {
+      "token": "specific",
+      "count": 2
+    },
+    {
+      "token": "policy",
+      "count": 2
+    },
+    {
+      "token": "skill",
+      "count": 2
+    },
+    {
+      "token": "workforce",
+      "count": 2
+    },
+    {
+      "token": "leverage",
+      "count": 2
+    },
+    {
+      "token": "base",
+      "count": 2
+    },
+    {
+      "token": "enable",
+      "count": 2
+    },
+    {
+      "token": "resource",
+      "count": 2
+    },
+    {
+      "token": "develop",
+      "count": 2
+    },
+    {
+      "token": "major",
+      "count": 2
+    },
+    {
+      "token": "priority",
+      "count": 2
+    },
+    {
+      "token": "infrastructure",
+      "count": 2
+    },
+    {
+      "token": "senior",
+      "count": 2
+    },
+    {
+      "token": "colleges",
+      "count": 2
+    },
+    {
+      "token": "defense",
+      "count": 1
+    },
+    {
+      "token": "potential",
+      "count": 1
+    },
+    {
+      "token": "transform",
+      "count": 1
+    },
+    {
+      "token": "warfighting",
+      "count": 1
+    },
+    {
+      "token": "office",
+      "count": 1
+    },
+    {
+      "token": "operation",
+      "count": 1
+    },
+    {
+      "token": "aggressively",
+      "count": 1
+    },
+    {
+      "token": "adopt",
+      "count": 1
+    },
+    {
+      "token": "armed",
+      "count": 1
+    },
+    {
+      "token": "forces",
+      "count": 1
+    },
+    {
+      "token": "maintain",
+      "count": 1
+    },
+    {
+      "token": "global",
+      "count": 1
+    },
+    {
+      "token": "preeminence",
+      "count": 1
+    },
+    {
+      "token": "ensure",
+      "count": 1
+    },
+    {
+      "token": "outline",
+      "count": 1
+    },
+    {
+      "token": "plan",
+      "count": 1
+    },
+    {
+      "token": "secure",
+      "count": 1
+    },
+    {
+      "token": "reliable",
+      "count": 1
+    },
+    {
+      "token": "unique",
+      "count": 1
+    },
+    {
+      "token": "need",
+      "count": 1
+    },
+    {
+      "token": "federal",
+      "count": 1
+    },
+    {
+      "token": "government",
+      "count": 1
+    },
+    {
+      "token": "merit",
+      "count": 1
+    },
+    {
+      "token": "recommend",
+      "count": 1
+    },
+    {
+      "token": "actions",
+      "count": 1
+    },
+    {
+      "token": "identify",
+      "count": 1
+    },
+    {
+      "token": "scale",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "drive adoption",
+    "warfighting office operation",
+    "united states",
+    "armed \n forces",
+    "global military preeminence",
+    "action plan",
+    "unique operational need",
+    "federal government",
+    "specific policy action",
+    "ai adoption",
+    "dod workforce",
+    "ai workforce requirement",
+    "effective \n employment",
+    "ai enable capability",
+    "streamlined process",
+    "priority workflow",
+    "permanently transition",
+    "ai base implementation",
+    "dod lead agreement",
+    "cloud service provider",
+    "computing infrastructure",
+    "priority access",
+    "national \n emergency",
+    "significant conflict",
+    "senior military colleges",
+    "ai research",
+    "talent building",
+    "core ai skill",
+    "future \n generation",
+    "ai use",
+    "infrastructure management"
+  ]
+}

@@ -1,0 +1,33 @@
+Build World-Class Scientific Datasets
+High-quality data has become a national strategic asset as governments pursue
+AI innovation goals and capitalize on the technology’s economic benefits. Other
+countries, including our adversaries, have raced ahead of us in amassing vast
+troves of scientific data. The United States must lead the creation of the world’s
+largest and highest quality AI-ready scientific datasets, while maintaining respect
+for individual rights and ensuring civil liberties, privacy, and confidentiality
+protections.
+Recommended Policy Actions
+• Direct the National Science and Technology Council (NSTC) Machine
+Learning and AI Subcommittee to make recommendations on minimum
+data quality standards for the use of biological, materials science,
+chemical, physical, and other scientific data modalities in AI model
+training.
+Promulgate the OMB regulations required in the Confidential Information
+Protection and Statistical Efficiency Act of 2018 on presumption of
+accessibility and expanding secure access, which will lower barriers and
+break down silos to accessing Federal data, ultimately facilitating the
+improved use of AI for evidence building by statistical agencies while
+protecting confidential data from inappropriate access and use.16
+• Establish secure compute environments within NSF and DOE to enable
+secure AI use-cases for controlled access to restricted Federal data.
+• Create an online portal for NSF’s National Secure Data Service (NSDS)
+demonstration project to provide the public and Federal agencies with a
+front door to AI use-cases involving controlled access to restricted Federal
+data.
+• Explore the creation of a whole-genome sequencing program for life on
+Federal lands, led by the NSTC and including members of the U.S.
+Department of Agriculture, DOE, NIH, NSF, the Department of Interior, and
+Cooperative Ecosystem Studies Units to collaborate on the development
+of an initiative to establish a whole genome sequencing program for life on
+Federal lands (to include all biological domains). This new data would be a
+valuable resource in training future biological foundation models.

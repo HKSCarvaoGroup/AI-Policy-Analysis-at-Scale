@@ -1,0 +1,136 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: hr4346_117th_congress
+================================================================================
+
+Document Information:
+  Title: hr4346_117th_congress
+  Category: industrial_policy
+  Processed: 2026-01-21 02:36:08
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 75,487 characters
+Total tokens: 3,733
+Unique tokens: 661
+Total phrases: 912
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. year                           (108 occurrences)
+ 2. entity                         (78 occurrences)
+ 3. fiscal                         (76 occurrences)
+ 4. semiconductor                  (66 occurrences)
+ 5. available                      (63 occurrences)
+ 6. fund                           (49 occurrences)
+ 7. amount                         (47 occurrences)
+ 8. national                       (45 occurrences)
+ 9. purpose                        (44 occurrences)
+10. allocation                     (44 occurrences)
+11. code                           (44 occurrences)
+12. project                        (43 occurrences)
+13. manufacturing                  (43 occurrences)
+14. program                        (42 occurrences)
+15. defense                        (39 occurrences)
+16. account                        (39 occurrences)
+17. alternate                      (35 occurrences)
+18. public                         (31 occurrences)
+19. credit                         (31 occurrences)
+20. appropriate                    (30 occurrences)
+21. loan                           (30 occurrences)
+22. financial                      (30 occurrences)
+23. assistance                     (29 occurrences)
+24. payment                        (29 occurrences)
+25. law                            (28 occurrences)
+26. iii                            (27 occurrences)
+27. applicable                     (27 occurrences)
+28. term                           (27 occurrences)
+29. respect                        (27 occurrences)
+30. taxpayer                       (27 occurrences)
+31. commerce                       (24 occurrences)
+32. william                        (24 occurrences)
+33. mac                            (24 occurrences)
+34. thornberry                     (24 occurrences)
+35. remain                         (24 occurrences)
+36. carry                          (23 occurrences)
+37. follow                         (22 occurrences)
+38. advanced                       (22 occurrences)
+39. budget                         (21 occurrences)
+40. transaction                    (21 occurrences)
+41. chips                          (20 occurrences)
+42. president                      (20 occurrences)
+43. agreement                      (20 occurrences)
+44. produce                        (19 occurrences)
+45. supply                         (19 occurrences)
+46. taxable                        (19 occurrences)
+47. federal                        (18 occurrences)
+48. security                       (18 occurrences)
+49. property                       (18 occurrences)
+50. incentive                      (17 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. legislative branch
+ 2. fiscal year
+ 3. chips act
+ 4. 2022 
+ sec
+ 5. short title
+ 6. produce semiconductors
+ 7. america fund
+ 8. america fund.--
+ 9. 
+ united states
+10. helpful 
+ incentive
+11. america fund
+12. ` ` fund
+13. fiscal year
+14. public law
+15. public law
+16. public 
+ law
+17. 2 appropriation.-- 
+
+18. 
+ purpose
+19. 
+ appropriated--
+20. fiscal year
+21. public law
+22. public law
+23. public law
+24. public 
+ law
+25. fiscal year
+26. $ 5,000,000,000
+27. public law
+28. public law
+29. fiscal year
+30. $ 5,000,000,000
+31. public law
+32. public law
+33. fiscal year
+34. $ 5,000,000,000
+35. public law
+36. public law
+37. fiscal year
+38. $ 5,000,000,000
+39. public law
+40. public law
+41. b direct loan
+42. loan guarantees.--the
+43. fiscal year
+44. public law
+45. direct loan
+46. loan guarantee
+47. public law
+48. loan guarantee
+49. congressional budget act
+50. gross 
+ obligation

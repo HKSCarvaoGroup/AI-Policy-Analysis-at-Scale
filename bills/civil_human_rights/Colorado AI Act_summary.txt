@@ -1,0 +1,136 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: Colorado AI Act
+================================================================================
+
+Document Information:
+  Title: Colorado AI Act
+  Category: civil_human_rights
+  Processed: 2026-01-21 02:35:45
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 40,337 characters
+Total tokens: 2,267
+Unique tokens: 624
+Total phrases: 439
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. risk                           (121 occurrences)
+ 2. high                           (100 occurrences)
+ 3. deployer                       (97 occurrences)
+ 4. developer                      (54 occurrences)
+ 5. consumer                       (34 occurrences)
+ 6. federal                        (33 occurrences)
+ 7. state                          (31 occurrences)
+ 8. attorney                       (30 occurrences)
+ 9. general                        (30 occurrences)
+10. discrimination                 (26 occurrences)
+11. information                    (26 occurrences)
+12. impact                         (23 occurrences)
+13. assessment                     (23 occurrences)
+14. statement                      (21 occurrences)
+15. reasonably                     (20 occurrences)
+16. management                     (18 occurrences)
+17. consequential                  (17 occurrences)
+18. available                      (17 occurrences)
+19. substantial                    (16 occurrences)
+20. credit                         (16 occurrences)
+21. union                          (16 occurrences)
+22. law                            (15 occurrences)
+23. concern                        (14 occurrences)
+24. foreseeable                    (14 occurrences)
+25. documentation                  (14 occurrences)
+26. set                            (13 occurrences)
+27. iii                            (13 occurrences)
+28. forth                          (12 occurrences)
+29. factor                         (12 occurrences)
+30. complete                       (12 occurrences)
+31. policy                         (12 occurrences)
+32. disclose                       (12 occurrences)
+33. bank                           (12 occurrences)
+34. deploy                         (11 occurrences)
+35. substantially                  (11 occurrences)
+36. subject                        (11 occurrences)
+37. risks                          (11 occurrences)
+38. disclosure                     (11 occurrences)
+39. compliance                     (10 occurrences)
+40. making                         (10 occurrences)
+41. contract                       (10 occurrences)
+42. intended                       (10 occurrences)
+43. deployment                     (10 occurrences)
+44. colorado                       (9 occurrences)
+45. known                          (9 occurrences)
+46. action                         (9 occurrences)
+47. manner                         (9 occurrences)
+48. standards                      (9 occurrences)
+49. agency                         (9 occurrences)
+50. health                         (8 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. consumer protection
+ 2. algorithmic discrimination
+ 3. artificial intelligence system
+ 4. genetic information
+ 5. limited proficiency
+ 6. english language
+ 7. national origin
+ 8. reproductive health
+ 9. veteran statu
+10. 
+ classification
+11. b algorithmic discrimination
+12. developer deployer
+13. sole 
+ purpose
+14. prevent discrimination
+15. state federal law
+16. participant pool
+17. redress historical discrimination
+18. set 
+ forth
+19. title ii
+20. implicit objective
+21. virtual 
+ environment
+22. 3 consequential decision
+23. provision 
+ denial
+24. b employment
+25. employment opportunity
+26. f housing
+27. 
+ g insurance
+28. legal service
+29. colorado 
+ resident
+30. 5 deploy mean
+31. 6 deployer
+32. 7 developer
+33. 42 u.s.c. sec
+34. 
+ substantial factor
+35. consequential decision
+36. artificial intelligence system
+37. narrow procedural task
+38. decision make patterns
+39. sufficient human review
+40. substantial factor
+41. 
+ consequential decision
+42. anti fraud technology
+43. b anti
+44. c anti virus
+45. e calculators
+46. f cybersecurity
+47. g database
+48. h data storage
+49. l networking
+50. m spam-

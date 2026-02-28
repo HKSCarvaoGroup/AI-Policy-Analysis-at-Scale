@@ -1,0 +1,82 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Build High Security Data Centers.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Build High Security Data Centers.docx
+  Category: safety_security
+  Processed: 2026-01-21 02:36:33
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 850 characters
+Total tokens: 64
+Unique tokens: 60
+Total phrases: 5
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. high                           (2 occurrences)
+ 2. security                       (2 occurrences)
+ 3. centers                        (2 occurrences)
+ 4. center                         (2 occurrences)
+ 5. build                          (1 occurrences)
+ 6. military                       (1 occurrences)
+ 7. community                      (1 occurrences)
+ 8. usage                          (1 occurrences)
+ 9. particularly                   (1 occurrences)
+10. suit                           (1 occurrences)
+11. process                        (1 occurrences)
+12. raw                            (1 occurrences)
+13. today                          (1 occurrences)
+14. vastly                         (1 occurrences)
+15. expand                         (1 occurrences)
+16. capability                     (1 occurrences)
+17. future                         (1 occurrences)
+18. likely                         (1 occurrences)
+19. government                     (1 occurrences)
+20. sensitive                      (1 occurrences)
+21. model                          (1 occurrences)
+22. deploy                         (1 occurrences)
+23. resistant                      (1 occurrences)
+24. attack                         (1 occurrences)
+25. determined                     (1 occurrences)
+26. capable                        (1 occurrences)
+27. nation                         (1 occurrences)
+28. state                          (1 occurrences)
+29. actor                          (1 occurrences)
+30. recommend                      (1 occurrences)
+31. policy                         (1 occurrences)
+32. actions                        (1 occurrences)
+33. create                         (1 occurrences)
+34. technical                      (1 occurrences)
+35. standard                       (1 occurrences)
+36. lead                           (1 occurrences)
+37. dod                            (1 occurrences)
+38. ic                             (1 occurrences)
+39. nsc                            (1 occurrences)
+40. nist                           (1 occurrences)
+41. doc                            (1 occurrences)
+42. caisi                          (1 occurrences)
+43. collaboration                  (1 occurrences)
+44. industry                       (1 occurrences)
+45. appropriate                    (1 occurrences)
+46. relevant                       (1 occurrences)
+47. federally                      (1 occurrences)
+48. funded                         (1 occurrences)
+49. research                       (1 occurrences)
+50. development                    (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. ai system
+ 2. data center
+ 3. new technical standard
+ 4. advance agency adoption
+ 5. classified compute environment

@@ -1,0 +1,11 @@
+Protect Commercial and Government AI Innovations
+Maintaining American leadership in AI necessitates that the U.S. government
+work closely with industry to appropriately balance the dissemination of
+cutting-edge AI technologies with national security concerns. It is also essential
+for the U.S. government to effectively address security risks to American AI
+companies, talent, intellectual property, and systems.
+Recommended Policy Actions
+• Led by DOD, DHS, CAISI at DOC, and other appropriate members of the
+IC, collaborate with leading American AI developers to enable the private
+sector to actively protect AI innovations from security risks, including
+malicious cyber actors, insider threats, and others.

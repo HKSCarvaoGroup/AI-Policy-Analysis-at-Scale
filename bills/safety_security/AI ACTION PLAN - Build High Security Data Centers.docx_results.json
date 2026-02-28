@@ -1,0 +1,357 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Build High Security Data Centers.docx",
+    "category": "safety_security",
+    "processed_date": "2026-01-21T02:36:33.724342"
+  },
+  "statistics": {
+    "raw_text_length": 850,
+    "total_tokens": 64,
+    "total_phrases": 5,
+    "unique_tokens": 60
+  },
+  "tokens": [
+    "build",
+    "high",
+    "security",
+    "centers",
+    "military",
+    "community",
+    "usage",
+    "particularly",
+    "suit",
+    "process",
+    "raw",
+    "today",
+    "vastly",
+    "expand",
+    "capability",
+    "future",
+    "likely",
+    "government",
+    "sensitive",
+    "center",
+    "model",
+    "deploy",
+    "resistant",
+    "attack",
+    "determined",
+    "capable",
+    "nation",
+    "state",
+    "actor",
+    "recommend",
+    "policy",
+    "actions",
+    "create",
+    "technical",
+    "standard",
+    "high",
+    "security",
+    "center",
+    "lead",
+    "dod",
+    "ic",
+    "nsc",
+    "nist",
+    "doc",
+    "caisi",
+    "collaboration",
+    "industry",
+    "appropriate",
+    "relevant",
+    "federally",
+    "funded",
+    "research",
+    "development",
+    "centers",
+    "advance",
+    "agency",
+    "adoption",
+    "classified",
+    "compute",
+    "environment",
+    "support",
+    "scalable",
+    "secure",
+    "workload"
+  ],
+  "phrases": [
+    "ai system",
+    "data center",
+    "new technical standard",
+    "advance agency adoption",
+    "classified compute environment"
+  ],
+  "token_frequencies": {
+    "high": 2,
+    "security": 2,
+    "centers": 2,
+    "center": 2,
+    "build": 1,
+    "military": 1,
+    "community": 1,
+    "usage": 1,
+    "particularly": 1,
+    "suit": 1,
+    "process": 1,
+    "raw": 1,
+    "today": 1,
+    "vastly": 1,
+    "expand": 1,
+    "capability": 1,
+    "future": 1,
+    "likely": 1,
+    "government": 1,
+    "sensitive": 1,
+    "model": 1,
+    "deploy": 1,
+    "resistant": 1,
+    "attack": 1,
+    "determined": 1,
+    "capable": 1,
+    "nation": 1,
+    "state": 1,
+    "actor": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "create": 1,
+    "technical": 1,
+    "standard": 1,
+    "lead": 1,
+    "dod": 1,
+    "ic": 1,
+    "nsc": 1,
+    "nist": 1,
+    "doc": 1,
+    "caisi": 1,
+    "collaboration": 1,
+    "industry": 1,
+    "appropriate": 1,
+    "relevant": 1,
+    "federally": 1,
+    "funded": 1,
+    "research": 1,
+    "development": 1,
+    "advance": 1,
+    "agency": 1,
+    "adoption": 1,
+    "classified": 1,
+    "compute": 1,
+    "environment": 1,
+    "support": 1,
+    "scalable": 1,
+    "secure": 1,
+    "workload": 1
+  },
+  "top_tokens": [
+    {
+      "token": "high",
+      "count": 2
+    },
+    {
+      "token": "security",
+      "count": 2
+    },
+    {
+      "token": "centers",
+      "count": 2
+    },
+    {
+      "token": "center",
+      "count": 2
+    },
+    {
+      "token": "build",
+      "count": 1
+    },
+    {
+      "token": "military",
+      "count": 1
+    },
+    {
+      "token": "community",
+      "count": 1
+    },
+    {
+      "token": "usage",
+      "count": 1
+    },
+    {
+      "token": "particularly",
+      "count": 1
+    },
+    {
+      "token": "suit",
+      "count": 1
+    },
+    {
+      "token": "process",
+      "count": 1
+    },
+    {
+      "token": "raw",
+      "count": 1
+    },
+    {
+      "token": "today",
+      "count": 1
+    },
+    {
+      "token": "vastly",
+      "count": 1
+    },
+    {
+      "token": "expand",
+      "count": 1
+    },
+    {
+      "token": "capability",
+      "count": 1
+    },
+    {
+      "token": "future",
+      "count": 1
+    },
+    {
+      "token": "likely",
+      "count": 1
+    },
+    {
+      "token": "government",
+      "count": 1
+    },
+    {
+      "token": "sensitive",
+      "count": 1
+    },
+    {
+      "token": "model",
+      "count": 1
+    },
+    {
+      "token": "deploy",
+      "count": 1
+    },
+    {
+      "token": "resistant",
+      "count": 1
+    },
+    {
+      "token": "attack",
+      "count": 1
+    },
+    {
+      "token": "determined",
+      "count": 1
+    },
+    {
+      "token": "capable",
+      "count": 1
+    },
+    {
+      "token": "nation",
+      "count": 1
+    },
+    {
+      "token": "state",
+      "count": 1
+    },
+    {
+      "token": "actor",
+      "count": 1
+    },
+    {
+      "token": "recommend",
+      "count": 1
+    },
+    {
+      "token": "policy",
+      "count": 1
+    },
+    {
+      "token": "actions",
+      "count": 1
+    },
+    {
+      "token": "create",
+      "count": 1
+    },
+    {
+      "token": "technical",
+      "count": 1
+    },
+    {
+      "token": "standard",
+      "count": 1
+    },
+    {
+      "token": "lead",
+      "count": 1
+    },
+    {
+      "token": "dod",
+      "count": 1
+    },
+    {
+      "token": "ic",
+      "count": 1
+    },
+    {
+      "token": "nsc",
+      "count": 1
+    },
+    {
+      "token": "nist",
+      "count": 1
+    },
+    {
+      "token": "doc",
+      "count": 1
+    },
+    {
+      "token": "caisi",
+      "count": 1
+    },
+    {
+      "token": "collaboration",
+      "count": 1
+    },
+    {
+      "token": "industry",
+      "count": 1
+    },
+    {
+      "token": "appropriate",
+      "count": 1
+    },
+    {
+      "token": "relevant",
+      "count": 1
+    },
+    {
+      "token": "federally",
+      "count": 1
+    },
+    {
+      "token": "funded",
+      "count": 1
+    },
+    {
+      "token": "research",
+      "count": 1
+    },
+    {
+      "token": "development",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "ai system",
+    "data center",
+    "new technical standard",
+    "advance agency adoption",
+    "classified compute environment"
+  ]
+}

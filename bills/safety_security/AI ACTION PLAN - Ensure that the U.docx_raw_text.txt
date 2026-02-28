@@ -1,0 +1,28 @@
+Ensure that the U.S. Government is at the Forefront of
+Evaluating National Security Risks in Frontier Models
+The most powerful AI systems may pose novel national security risks in the near
+future in areas such as cyberattacks and the development of chemical, biological,
+radiological, nuclear, or explosives (CBRNE) weapons, as well as novel security
+vulnerabilities. Because America currently leads on AI capabilities, the risks
+present in American frontier models are likely to be a preview for what foreign
+adversaries will possess in the near future. Understanding the nature of these
+risks as they emerge is vital for national defense and homeland security.
+Recommended Policy Actions
+• Evaluate frontier AI systems for national security risks in partnership with
+frontier AI developers, led by CAISI at DOC in collaboration with other
+agencies with relevant expertise in CBRNE and cyber risks.
+• Led by CAISI at DOC in collaboration with national security agencies,
+evaluate and assess potential security vulnerabilities and malign foreign
+influence arising from the use of adversaries’ AI systems in critical
+infrastructure and elsewhere in the American economy, including the
+possibility of backdoors and other malicious behavior. These evaluations
+should include assessments of the capabilities of U.S. and adversary AI
+systems, the adoption of foreign AI systems, and the state of international
+AI competition.
+• Prioritize the recruitment of leading AI researchers at Federal agencies,
+including NIST and CAISI within DOC, DOE, DOD, and the IC, to ensure
+that the Federal government can continue to offer cutting-edge evaluations
+and analysis of AI systems.
+• Build, maintain, and update as necessary national security-related AI
+evaluations through collaboration between CAISI at DOC, national security
+agencies, and relevant research institutions.

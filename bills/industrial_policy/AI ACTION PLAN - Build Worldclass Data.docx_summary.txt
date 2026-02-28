@@ -1,0 +1,121 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Build Worldclass Data.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Build Worldclass Data.docx
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:53
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 2,129 characters
+Total tokens: 161
+Unique tokens: 118
+Total phrases: 37
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. federal                        (6 occurrences)
+ 2. access                         (5 occurrences)
+ 3. scientific                     (4 occurrences)
+ 4. secure                         (4 occurrences)
+ 5. quality                        (3 occurrences)
+ 6. national                       (3 occurrences)
+ 7. biological                     (3 occurrences)
+ 8. nsf                            (3 occurrences)
+ 9. build                          (2 occurrences)
+10. world                          (2 occurrences)
+11. high                           (2 occurrences)
+12. lead                           (2 occurrences)
+13. creation                       (2 occurrences)
+14. protection                     (2 occurrences)
+15. science                        (2 occurrences)
+16. nstc                           (2 occurrences)
+17. model                          (2 occurrences)
+18. statistical                    (2 occurrences)
+19. agency                         (2 occurrences)
+20. doe                            (2 occurrences)
+21. case                           (2 occurrences)
+22. control                        (2 occurrences)
+23. restricted                     (2 occurrences)
+24. genome                         (2 occurrences)
+25. sequence                       (2 occurrences)
+26. program                        (2 occurrences)
+27. life                           (2 occurrences)
+28. land                           (2 occurrences)
+29. class                          (1 occurrences)
+30. datasets                       (1 occurrences)
+31. strategic                      (1 occurrences)
+32. asset                          (1 occurrences)
+33. government                     (1 occurrences)
+34. pursue                         (1 occurrences)
+35. innovation                     (1 occurrences)
+36. goal                           (1 occurrences)
+37. capitalize                     (1 occurrences)
+38. economic                       (1 occurrences)
+39. benefit                        (1 occurrences)
+40. country                        (1 occurrences)
+41. adversary                      (1 occurrences)
+42. race                           (1 occurrences)
+43. ahead                          (1 occurrences)
+44. amass                          (1 occurrences)
+45. vast                           (1 occurrences)
+46. trove                          (1 occurrences)
+47. large                          (1 occurrences)
+48. ready                          (1 occurrences)
+49. dataset                        (1 occurrences)
+50. maintain                       (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. national strategic asset
+ 2. ai innovation goal
+ 3. technology economic benefit
+ 4. 
+ country
+ 5. vast 
+ trove
+ 6. scientific datum
+ 7. united states
+ 8. individual right
+ 9. civil liberty
+10. confidentiality 
+ protection
+11. recommend policy actions
+12. ai subcommittee
+13. material science
+14. scientific data modality
+15. omb regulation
+16. secure access
+17. federal datum
+18. 
+ improve use
+19. statistical agency
+20. confidential datum
+21. inappropriate access
+22. ai use case
+23. control access
+24. restricted federal datum
+25. online portal
+26. public federal agency
+27. 
+ door
+28. ai use case
+29. control access
+30. genome sequence program
+31. federal land
+32. u.s. 
+ department
+33. genome sequence program
+34. federal land
+35. biological domain
+36. new datum
+37. 
+ valuable resource

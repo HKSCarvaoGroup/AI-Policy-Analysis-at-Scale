@@ -1,0 +1,133 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: TRUMP EO - Preventing Woke AI in the Federal Government – The White House
+================================================================================
+
+Document Information:
+  Title: TRUMP EO - Preventing Woke AI in the Federal Government – The White House
+  Category: civil_human_rights
+  Processed: 2026-01-21 02:35:49
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 6,737 characters
+Total tokens: 449
+Unique tokens: 267
+Total phrases: 107
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. model                          (13 occurrences)
+ 2. agency                         (12 occurrences)
+ 3. llm                            (8 occurrences)
+ 4. term                           (7 occurrences)
+ 5. unbiased                       (7 occurrences)
+ 6. federal                        (6 occurrences)
+ 7. ideological                    (6 occurrences)
+ 8. comply                         (6 occurrences)
+ 9. llms                           (6 occurrences)
+10. dei                            (5 occurrences)
+11. race                           (5 occurrences)
+12. prompt                         (5 occurrences)
+13. principle                      (5 occurrences)
+14. law                            (5 occurrences)
+15. guidance                       (5 occurrences)
+16. government                     (4 occurrences)
+17. information                    (4 occurrences)
+18. output                         (4 occurrences)
+19. accuracy                       (4 occurrences)
+20. policy                         (4 occurrences)
+21. consistent                     (4 occurrences)
+22. issue                          (4 occurrences)
+23. vendor                         (4 occurrences)
+24. contract                       (4 occurrences)
+25. reliable                       (3 occurrences)
+26. context                        (3 occurrences)
+27. sex                            (3 occurrences)
+28. cost                           (3 occurrences)
+29. procure                        (3 occurrences)
+30. executive                      (3 occurrences)
+31. language                       (3 occurrences)
+32. meaning                        (3 occurrences)
+33. administrator                  (3 occurrences)
+34. applicable                     (3 occurrences)
+35. follow                         (3 occurrences)
+36. principles                     (3 occurrences)
+37. judgment                       (3 occurrences)
+38. office                         (3 occurrences)
+39. omb                            (3 occurrences)
+40. general                        (3 occurrences)
+41. purpose                        (2 occurrences)
+42. critical                       (2 occurrences)
+43. americans                      (2 occurrences)
+44. bias                           (2 occurrences)
+45. agenda                         (2 occurrences)
+46. build                          (2 occurrences)
+47. equity                         (2 occurrences)
+48. factual                        (2 occurrences)
+49. truth                          (2 occurrences)
+50. favor                          (2 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. woke ai
+ 2. artificial intelligence
+ 3. critical role
+ 4. new skill
+ 5. daily life
+ 6. reliable output
+ 7. ideological bias
+ 8. social agenda
+ 9. ai model
+10. call diversity
+11. ai context
+12. factual 
+ information
+13. racial sexual representation
+14. model output
+15. critical race theory
+16. unconscious bias
+17. systemic racism
+18. dei displace
+19. preferred outcome
+20. recent history illustrate
+21. 
+ existential threat
+22. reliable ai
+23. major ai model
+24. historical figure
+25. found father
+26. dei requirement
+27. ai model
+28. white people
+29. 
+ race
+30. ai model
+31. nuclear apocalypse
+32. federal government
+33. ai model
+34. 
+ private marketplace
+35. federal procurement
+36. ideological agenda
+37. executive order
+38. trustworthy artificial intelligence
+39. federal 
+ government
+40. large language model
+41. term agency
+42. executive department
+43. military department
+44. independent 
+ establishment
+45. 5 u.s.c.
+46. 31 u.s.c.
+47. c term
+48. large language model
+49. generative ai model
+50. natural language response

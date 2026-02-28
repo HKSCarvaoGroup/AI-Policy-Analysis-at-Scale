@@ -1,0 +1,26 @@
+Build an AI Evaluations Ecosystem
+Evaluations are how the AI industry assesses the performance and reliability of
+AI systems. Rigorous evaluations can be a critical tool in defining and measuring
+AI reliability and performance in regulated industries. Over time, regulators
+should explore the use of evaluations in their application of existing law to AI
+systems.
+Recommended Policy Actions
+• Publish guidelines and resources through NIST at DOC, including CAISI,
+for Federal agencies to conduct their own evaluations of AI systems for
+their distinct missions and operations and for compliance with existing law.
+• Support the development of the science of measuring and evaluating AI
+models, led by NIST at DOC, DOE, NSF, and other Federal science
+agencies.
+• Convene meetings at least twice per year under the auspices of CAISI at
+DOC for Federal agencies and the research community to share learnings
+and best practices on building AI evaluations.
+• Invest, via DOE and NSF, in the development of AI testbeds for piloting AI
+systems in secure, real-world settings, allowing researchers to prototype
+new AI systems and translate them to the market. Such testbeds would
+encourage participation by broad multistakeholder teams and span a wide
+variety of economic verticals touched by AI, including agriculture,
+transportation, and healthcare delivery.
+• Led by DOC, convene the NIST AI Consortium to empower the
+collaborative establishment of new measurement science that will enable
+the identification of proven, scalable, and interoperable techniques and
+metrics to promote the development of AI.

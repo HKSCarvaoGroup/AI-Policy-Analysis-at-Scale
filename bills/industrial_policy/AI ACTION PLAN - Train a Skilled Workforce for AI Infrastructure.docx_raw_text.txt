@@ -1,0 +1,54 @@
+Train a Skilled Workforce for AI Infrastructure
+To build the infrastructure needed to power America’s AI future, we must also
+invest in the workforce that will build, operate, and maintain it—including roles
+such as electricians, advanced HVAC technicians, and a host of other
+high-paying occupations. To address the shortages in many of these critical jobs,
+the Trump Administration should identify the priority roles that underpin AI
+infrastructure, develop modern skills frameworks, support industry-driven training,
+and expand early pipelines through general education, CTE, and Registered
+Apprenticeships to fuel American AI leadership.
+Recommended Policy Actions
+• Led by DOL and DOC, create a national initiative to identify high-priority
+occupations essential to the buildout of AI-related infrastructure. This effort
+would convene employers, industry groups, and other workforce
+stakeholders to develop or identify national skill frameworks and
+competency models for these roles. These frameworks would provide
+voluntary guidance that may inform curriculum design, credential
+development, and alignment of workforce investments.
+• Through DOL, DOE, ED, NSF, and DOC, partner with state and local
+governments and workforce system stakeholders to support the creation of
+industry-driven training programs that address workforce needs tied to
+priority AI infrastructure occupations. These programs should be
+co-developed by employers and training partners to ensure individuals
+who complete the program are job-ready and directly connected to the
+hiring process. Models could also be explored that incentivize employer
+upskilling of incumbent workers into priority occupations. DOC should
+integrate these training models as a core workforce component of its
+infrastructure investment programs. Funding for this strategy will be
+prioritized based on a program’s ability to address identified pipeline gaps
+and deliver talent outcomes aligned to employer demand.
+• Led by DOL, ED, and NSF, partner with education and workforce system
+stakeholders to expand early career exposure programs and
+pre-apprenticeships that engage middle and high school students in
+priority AI infrastructure occupations. These efforts should focus on
+creating awareness and excitement about these jobs, aligning with local
+employer needs, and providing on-ramps into high-quality training and
+Registered Apprenticeship programs.
+• Through the ED Office of Career, Technical, and Adult Education, provide
+guidance to state and local CTE systems about how to update programs of
+study to align with priority AI infrastructure occupations. This includes
+refreshing curriculum, expanding dual enrollment options, and
+strengthening connections between CTE programs, employers, and
+training providers serving AI infrastructure occupations.
+• Led by DOL, expand the use of Registered Apprenticeships in occupations
+
+critical to AI infrastructure. Efforts should focus on streamlining the launch
+of new programs in priority industries and occupations and removing
+barriers to employer adoption, including simplifying registration, supporting
+intermediaries, and aligning program design with employer needs.
+• Led by DOE, expand the hands-on research training and development
+opportunities for undergraduate, graduate, and postgraduate students and
+educators, leveraging expertise and capabilities in AI across its national
+laboratories. This should include partnering with community colleges and
+technical/career colleges to prepare new workers and help transition the
+existing workforce to fill critical AI roles.

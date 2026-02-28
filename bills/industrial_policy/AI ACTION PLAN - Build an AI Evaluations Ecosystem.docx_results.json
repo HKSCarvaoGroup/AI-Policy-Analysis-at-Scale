@@ -1,0 +1,491 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Build an AI Evaluations Ecosystem.docx",
+    "category": "industrial_policy",
+    "processed_date": "2026-01-21T02:35:53.277309"
+  },
+  "statistics": {
+    "raw_text_length": 1598,
+    "total_tokens": 121,
+    "total_phrases": 28,
+    "unique_tokens": 91
+  },
+  "tokens": [
+    "build",
+    "evaluations",
+    "ecosystem",
+    "evaluation",
+    "industry",
+    "assess",
+    "performance",
+    "reliability",
+    "rigorous",
+    "evaluation",
+    "critical",
+    "tool",
+    "define",
+    "measure",
+    "reliability",
+    "performance",
+    "regulated",
+    "industry",
+    "regulator",
+    "explore",
+    "evaluation",
+    "application",
+    "exist",
+    "law",
+    "recommend",
+    "policy",
+    "actions",
+    "publish",
+    "guideline",
+    "resource",
+    "nist",
+    "doc",
+    "caisi",
+    "federal",
+    "agency",
+    "conduct",
+    "evaluation",
+    "distinct",
+    "mission",
+    "operation",
+    "compliance",
+    "exist",
+    "law",
+    "support",
+    "development",
+    "science",
+    "measure",
+    "evaluate",
+    "model",
+    "lead",
+    "nist",
+    "doc",
+    "doe",
+    "nsf",
+    "federal",
+    "science",
+    "agency",
+    "convene",
+    "meeting",
+    "twice",
+    "year",
+    "auspex",
+    "caisi",
+    "doc",
+    "federal",
+    "agency",
+    "research",
+    "community",
+    "share",
+    "good",
+    "practice",
+    "build",
+    "evaluation",
+    "invest",
+    "doe",
+    "nsf",
+    "development",
+    "testbed",
+    "pilot",
+    "secure",
+    "real",
+    "world",
+    "setting",
+    "researcher",
+    "prototype",
+    "translate",
+    "market",
+    "testbed",
+    "encourage",
+    "participation",
+    "broad",
+    "multistakeholder",
+    "team",
+    "span",
+    "wide",
+    "variety",
+    "economic",
+    "vertical",
+    "touch",
+    "agriculture",
+    "transportation",
+    "healthcare",
+    "delivery",
+    "lead",
+    "doc",
+    "convene",
+    "nist",
+    "consortium",
+    "empower",
+    "collaborative",
+    "measurement",
+    "science",
+    "enable",
+    "identification",
+    "prove",
+    "scalable",
+    "interoperable",
+    "technique",
+    "metric",
+    "promote",
+    "development"
+  ],
+  "phrases": [
+    "ai industry",
+    "ai system",
+    "rigorous evaluation",
+    "critical tool",
+    "ai reliability",
+    "regulated industry",
+    "exist law",
+    "ai \n system",
+    "recommend policy actions",
+    "publish guideline",
+    "federal agency",
+    "ai system",
+    "distinct mission",
+    "exist law",
+    "ai \n model",
+    "convene meeting",
+    "federal agency",
+    "research community",
+    "good practice",
+    "ai evaluation",
+    "new ai system",
+    "broad multistakeholder team",
+    "wide \n variety",
+    "economic vertical",
+    "healthcare delivery",
+    "nist ai consortium",
+    "\n collaborative establishment",
+    "new measurement science"
+  ],
+  "token_frequencies": {
+    "evaluation": 5,
+    "doc": 4,
+    "nist": 3,
+    "federal": 3,
+    "agency": 3,
+    "development": 3,
+    "science": 3,
+    "build": 2,
+    "industry": 2,
+    "performance": 2,
+    "reliability": 2,
+    "measure": 2,
+    "exist": 2,
+    "law": 2,
+    "caisi": 2,
+    "lead": 2,
+    "doe": 2,
+    "nsf": 2,
+    "convene": 2,
+    "testbed": 2,
+    "evaluations": 1,
+    "ecosystem": 1,
+    "assess": 1,
+    "rigorous": 1,
+    "critical": 1,
+    "tool": 1,
+    "define": 1,
+    "regulated": 1,
+    "regulator": 1,
+    "explore": 1,
+    "application": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "publish": 1,
+    "guideline": 1,
+    "resource": 1,
+    "conduct": 1,
+    "distinct": 1,
+    "mission": 1,
+    "operation": 1,
+    "compliance": 1,
+    "support": 1,
+    "evaluate": 1,
+    "model": 1,
+    "meeting": 1,
+    "twice": 1,
+    "year": 1,
+    "auspex": 1,
+    "research": 1,
+    "community": 1,
+    "share": 1,
+    "good": 1,
+    "practice": 1,
+    "invest": 1,
+    "pilot": 1,
+    "secure": 1,
+    "real": 1,
+    "world": 1,
+    "setting": 1,
+    "researcher": 1,
+    "prototype": 1,
+    "translate": 1,
+    "market": 1,
+    "encourage": 1,
+    "participation": 1,
+    "broad": 1,
+    "multistakeholder": 1,
+    "team": 1,
+    "span": 1,
+    "wide": 1,
+    "variety": 1,
+    "economic": 1,
+    "vertical": 1,
+    "touch": 1,
+    "agriculture": 1,
+    "transportation": 1,
+    "healthcare": 1,
+    "delivery": 1,
+    "consortium": 1,
+    "empower": 1,
+    "collaborative": 1,
+    "measurement": 1,
+    "enable": 1,
+    "identification": 1,
+    "prove": 1,
+    "scalable": 1,
+    "interoperable": 1,
+    "technique": 1,
+    "metric": 1,
+    "promote": 1
+  },
+  "top_tokens": [
+    {
+      "token": "evaluation",
+      "count": 5
+    },
+    {
+      "token": "doc",
+      "count": 4
+    },
+    {
+      "token": "nist",
+      "count": 3
+    },
+    {
+      "token": "federal",
+      "count": 3
+    },
+    {
+      "token": "agency",
+      "count": 3
+    },
+    {
+      "token": "development",
+      "count": 3
+    },
+    {
+      "token": "science",
+      "count": 3
+    },
+    {
+      "token": "build",
+      "count": 2
+    },
+    {
+      "token": "industry",
+      "count": 2
+    },
+    {
+      "token": "performance",
+      "count": 2
+    },
+    {
+      "token": "reliability",
+      "count": 2
+    },
+    {
+      "token": "measure",
+      "count": 2
+    },
+    {
+      "token": "exist",
+      "count": 2
+    },
+    {
+      "token": "law",
+      "count": 2
+    },
+    {
+      "token": "caisi",
+      "count": 2
+    },
+    {
+      "token": "lead",
+      "count": 2
+    },
+    {
+      "token": "doe",
+      "count": 2
+    },
+    {
+      "token": "nsf",
+      "count": 2
+    },
+    {
+      "token": "convene",
+      "count": 2
+    },
+    {
+      "token": "testbed",
+      "count": 2
+    },
+    {
+      "token": "evaluations",
+      "count": 1
+    },
+    {
+      "token": "ecosystem",
+      "count": 1
+    },
+    {
+      "token": "assess",
+      "count": 1
+    },
+    {
+      "token": "rigorous",
+      "count": 1
+    },
+    {
+      "token": "critical",
+      "count": 1
+    },
+    {
+      "token": "tool",
+      "count": 1
+    },
+    {
+      "token": "define",
+      "count": 1
+    },
+    {
+      "token": "regulated",
+      "count": 1
+    },
+    {
+      "token": "regulator",
+      "count": 1
+    },
+    {
+      "token": "explore",
+      "count": 1
+    },
+    {
+      "token": "application",
+      "count": 1
+    },
+    {
+      "token": "recommend",
+      "count": 1
+    },
+    {
+      "token": "policy",
+      "count": 1
+    },
+    {
+      "token": "actions",
+      "count": 1
+    },
+    {
+      "token": "publish",
+      "count": 1
+    },
+    {
+      "token": "guideline",
+      "count": 1
+    },
+    {
+      "token": "resource",
+      "count": 1
+    },
+    {
+      "token": "conduct",
+      "count": 1
+    },
+    {
+      "token": "distinct",
+      "count": 1
+    },
+    {
+      "token": "mission",
+      "count": 1
+    },
+    {
+      "token": "operation",
+      "count": 1
+    },
+    {
+      "token": "compliance",
+      "count": 1
+    },
+    {
+      "token": "support",
+      "count": 1
+    },
+    {
+      "token": "evaluate",
+      "count": 1
+    },
+    {
+      "token": "model",
+      "count": 1
+    },
+    {
+      "token": "meeting",
+      "count": 1
+    },
+    {
+      "token": "twice",
+      "count": 1
+    },
+    {
+      "token": "year",
+      "count": 1
+    },
+    {
+      "token": "auspex",
+      "count": 1
+    },
+    {
+      "token": "research",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "ai industry",
+    "ai system",
+    "rigorous evaluation",
+    "critical tool",
+    "ai reliability",
+    "regulated industry",
+    "exist law",
+    "ai \n system",
+    "recommend policy actions",
+    "publish guideline",
+    "federal agency",
+    "ai system",
+    "distinct mission",
+    "exist law",
+    "ai \n model",
+    "convene meeting",
+    "federal agency",
+    "research community",
+    "good practice",
+    "ai evaluation",
+    "new ai system",
+    "broad multistakeholder team",
+    "wide \n variety",
+    "economic vertical",
+    "healthcare delivery",
+    "nist ai consortium",
+    "\n collaborative establishment",
+    "new measurement science"
+  ]
+}

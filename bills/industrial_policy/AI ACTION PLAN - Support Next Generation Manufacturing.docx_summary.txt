@@ -1,0 +1,106 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Support Next Generation Manufacturing.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Support Next Generation Manufacturing.docx
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:54
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,271 characters
+Total tokens: 99
+Unique tokens: 79
+Total phrases: 24
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. manufacturing                  (4 occurrences)
+ 2. innovation                     (3 occurrences)
+ 3. robotic                        (3 occurrences)
+ 4. program                        (3 occurrences)
+ 5. generation                     (2 occurrences)
+ 6. world                          (2 occurrences)
+ 7. drone                          (2 occurrences)
+ 8. defense                        (2 occurrences)
+ 9. federal                        (2 occurrences)
+10. government                     (2 occurrences)
+11. doc                            (2 occurrences)
+12. small                          (2 occurrences)
+13. business                       (2 occurrences)
+14. research                       (2 occurrences)
+15. authority                      (2 occurrences)
+16. support                        (1 occurrences)
+17. enable                         (1 occurrences)
+18. wide                           (1 occurrences)
+19. range                          (1 occurrences)
+20. physical                       (1 occurrences)
+21. autonomous                     (1 occurrences)
+22. self                           (1 occurrences)
+23. drive                          (1 occurrences)
+24. car                            (1 occurrences)
+25. invention                      (1 occurrences)
+26. terminology                    (1 occurrences)
+27. exist                          (1 occurrences)
+28. crucial                        (1 occurrences)
+29. america                        (1 occurrences)
+30. trust                          (1 occurrences)
+31. ally                           (1 occurrences)
+32. class                          (1 occurrences)
+33. manufacturer                   (1 occurrences)
+34. related                        (1 occurrences)
+35. create                         (1 occurrences)
+36. opportunity                    (1 occurrences)
+37. novel                          (1 occurrences)
+38. capability                     (1 occurrences)
+39. logistic                       (1 occurrences)
+40. one                            (1 occurrences)
+41. application                    (1 occurrences)
+42. national                       (1 occurrences)
+43. security                       (1 occurrences)
+44. prioritize                     (1 occurrences)
+45. investment                     (1 occurrences)
+46. emerge                         (1 occurrences)
+47. usher                          (1 occurrences)
+48. industrial                     (1 occurrences)
+49. renaissance                    (1 occurrences)
+50. recommend                      (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. wide range
+ 2. new innovation
+ 3. physical world
+ 4. autonomous 
+ drone
+ 5. self drive car
+ 6. trust ally
+ 7. generation technology
+ 8. related 
+ technology
+ 9. novel capability
+10. national security
+11. 
+ federal government
+12. emerge technology
+13. new industrial renaissance
+14. recommend policy actions
+15. federal 
+ agency
+16. research grant
+17. title iii
+18. defense production act
+19. transaction authority
+20. convene industry
+21. government 
+ stakeholder
+22. supply chain challenge
+23. american robotic
+24. drone manufacturing

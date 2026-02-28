@@ -1,0 +1,49 @@
+Create Streamlined Permitting for Data Centers,
+Semiconductor Manufacturing Facilities, and Energy
+Infrastructure while Guaranteeing Security
+Like most general-purpose technologies of the past, AI will require new
+infrastructure—factories to produce chips, data centers to run those chips, and
+new sources of energy to power it all. America’s environmental permitting system
+and other regulations make it almost impossible to build this infrastructure in the
+United States with the speed that is required. Additionally, this infrastructure must
+also not be built with any adversarial technology that could undermine U.S. AI
+dominance.
+Fortunately, the Trump Administration has made unprecedented progress in
+reforming this system. Since taking office, President Trump has already reformed
+National Environmental Policy Act (NEPA) regulations across almost every
+relevant Federal agency, jumpstarted a permitting technology modernization
+program, created the National Energy Dominance Council (NEDC), and launched
+the United States Investment Accelerator.21, 22, 23, 24 Now is the time to build on that
+momentum.
+Recommended Policy Actions
+• Establish new Categorical Exclusions under NEPA to cover data
+center-related actions that normally do not have a significant effect on the
+environment. Where possible, adopt Categorical Exclusions already
+established by other agencies so that each relevant agency can proceed
+with maximum efficiency.
+• Expand the use of the FAST-41 process to cover all data center and data
+center energy projects eligible under the Fixing America’s Surface
+Transportation Act of 2015.25
+• Explore the need for a nationwide Clean Water Act Section 404 permit for
+data centers, and, if adopted, ensure that this permit does not require a
+Pre-Construction Notification and covers development sites consistent with
+the size of a modern AI data center. 26
+• Expedite environmental permitting by streamlining or reducing regulations
+promulgated under the Clean Air Act, the Clean Water Act, the
+Comprehensive Environmental Response, Compensation, and Liability
+Act, and other relevant related
+laws.27, 28
+• Make Federal lands available for data center construction and the
+construction of power generation infrastructure for those data centers by
+directing agencies with significant land portfolios to identify sites suited to
+large-scale development.
+• Maintain security guardrails to prohibit adversaries from inserting sensitive
+inputs to this infrastructure. Ensure that the domestic AI computing stack is
+built on American products and that the infrastructure that supports AI
+
+development such as energy and telecommunications are free from
+foreign adversary information and communications technology and
+services (ICTS)—including software and relevant hardware.
+• Expand efforts to apply AI to accelerate and improve environmental
+reviews, such as through expanding the number of agencies participating
+in DOE’s PermitAI project.29

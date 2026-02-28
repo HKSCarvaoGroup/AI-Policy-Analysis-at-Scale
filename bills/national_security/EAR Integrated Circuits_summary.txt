@@ -1,0 +1,136 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: EAR Integrated Circuits
+================================================================================
+
+Document Information:
+  Title: EAR Integrated Circuits
+  Category: national_security
+  Processed: 2026-01-21 02:36:28
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 12,053 characters
+Total tokens: 829
+Unique tokens: 224
+Total phrases: 188
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. circuit                        (33 occurrences)
+ 2. transistor                     (27 occurrences)
+ 3. processing                     (19 occurrences)
+ 4. fabricator                     (18 occurrences)
+ 5. package                        (18 occurrences)
+ 6. performance                    (17 occurrences)
+ 7. company                        (17 occurrences)
+ 8. integrate                      (17 occurrences)
+ 9. ic                             (17 occurrences)
+10. integrated                     (16 occurrences)
+11. osat                           (16 occurrences)
+12. die                            (14 occurrences)
+13. density                        (13 occurrences)
+14. designer                       (13 occurrences)
+15. memory                         (13 occurrences)
+16. specify                        (12 occurrences)
+17. total                          (11 occurrences)
+18. count                          (11 occurrences)
+19. bandwidth                      (11 occurrences)
+20. note                           (10 occurrences)
+21. country                        (10 occurrences)
+22. final                          (10 occurrences)
+23. design                         (9 occurrences)
+24. approve                        (9 occurrences)
+25. approximate                    (9 occurrences)
+26. billion                        (9 occurrences)
+27. high                           (9 occurrences)
+28. tpp                            (9 occurrences)
+29. unit                           (7 occurrences)
+30. export                         (7 occurrences)
+31. reexport                       (7 occurrences)
+32. transfer                       (7 occurrences)
+33. applicable                     (7 occurrences)
+34. logic                          (7 occurrences)
+35. presumption                    (7 occurrences)
+36. area                           (7 occurrences)
+37. mactops                        (7 occurrences)
+38. market                         (6 occurrences)
+39. datacenter                     (6 occurrences)
+40. supplement                     (6 occurrences)
+41. complete                       (6 occurrences)
+42. multiply                       (6 occurrences)
+43. square                         (6 occurrences)
+44. millimeter                     (6 occurrences)
+45. number                         (6 occurrences)
+46. processor                      (6 occurrences)
+47. bit                            (6 occurrences)
+48. operation                      (6 occurrences)
+49. value                          (6 occurrences)
+50. control                        (5 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. | bureau
+ 2. nac aca
+ 3. total processing performance
+ 4. a. integrated circuit
+ 5. digital processing unit
+ 6. total processing performance
+ 7. total processing performance
+ 8. performance density
+ 9. end fabricator
+10. osat company
+11. 
+ presumption
+12. end 
+ fabricator
+13. osat company
+14. 
+ license requirement
+15. end fabricator
+16. osat company
+17. end 
+ fabricator
+18. osat company
+19. following 
+ way
+20. paragraph a.
+21. performance density
+22. 
+ presumption
+23. end fabricator
+24. osat company
+25. country group
+26. ultimate parent
+27. country group d:5
+28. applicable information
+29. end 
+ fabricator
+30. end fabricator
+31. integrate circuit designer
+32. 
+ application
+33. authorized ic designer
+34. authorized ic designer
+35. approve ic designer
+36. integrated circuit
+37. end fabricator
+38. country group d:5
+39. 
+ attestation
+40. end fabricator
+41. transistor count
+42. final package ic
+43. 30 billion transistor
+44. final package ic
+45. high bandwidth memory
+46. transistor count
+47. 35 billion transistor
+48. 40 billion transistor
+49. osat company
+50. integrated circuit

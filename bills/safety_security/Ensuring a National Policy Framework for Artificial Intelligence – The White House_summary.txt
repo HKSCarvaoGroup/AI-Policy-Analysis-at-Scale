@@ -1,0 +1,136 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: Ensuring a National Policy Framework for Artificial Intelligence – The White House
+================================================================================
+
+Document Information:
+  Title: Ensuring a National Policy Framework for Artificial Intelligence – The White House
+  Category: safety_security
+  Processed: 2026-01-21 02:36:35
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 8,801 characters
+Total tokens: 550
+Unique tokens: 283
+Total phrases: 119
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. law                            (29 occurrences)
+ 2. state                          (23 occurrences)
+ 3. policy                         (18 occurrences)
+ 4. federal                        (10 occurrences)
+ 5. president                      (9 occurrences)
+ 6. assistant                      (8 occurrences)
+ 7. framework                      (7 occurrences)
+ 8. model                          (7 occurrences)
+ 9. commerce                       (7 occurrences)
+10. national                       (6 occurrences)
+11. identify                       (6 occurrences)
+12. special                        (6 occurrences)
+13. advisor                        (6 occurrences)
+14. crypto                         (6 occurrences)
+15. agency                         (6 occurrences)
+16. conflict                       (5 occurrences)
+17. set                            (5 occurrences)
+18. forth                          (5 occurrences)
+19. task                           (5 occurrences)
+20. preempt                        (5 occurrences)
+21. ensure                         (4 occurrences)
+22. exist                          (4 occurrences)
+23. standard                       (4 occurrences)
+24. evaluation                     (4 occurrences)
+25. consistent                     (4 occurrences)
+26. consultation                   (4 occurrences)
+27. commission                     (4 occurrences)
+28. leadership                     (3 occurrences)
+29. economic                       (3 occurrences)
+30. executive                      (3 occurrences)
+31. remove                         (3 occurrences)
+32. barrier                        (3 occurrences)
+33. regulatory                     (3 occurrences)
+34. application                    (3 occurrences)
+35. benefit                        (3 occurrences)
+36. onerous                        (3 occurrences)
+37. general                        (3 occurrences)
+38. challenge                      (3 occurrences)
+39. science                        (3 occurrences)
+40. funding                        (3 occurrences)
+41. deployment                     (3 occurrences)
+42. bead                           (3 occurrences)
+43. grant                          (3 occurrences)
+44. deceptive                      (3 occurrences)
+45. trade                          (3 occurrences)
+46. legislative                    (3 occurrences)
+47. promote                        (2 occurrences)
+48. dominance                      (2 occurrences)
+49. american                       (2 occurrences)
+50. tremendous                     (2 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. national policy framework
+ 2. united states leadership
+ 3. artificial intelligence
+ 4. executive 
+ order
+ 5. american leadership
+ 6. artificial 
+ intelligence
+ 7. predecessor attempt
+ 8. 
+ administration
+ 9. tremendous work
+10. ai application
+11. 
+ effort
+12. tremendous benefit
+13. american people
+14. early day
+15. technological 
+ revolution
+16. cumbersome regulation
+17. excessive state regulation
+18. start up
+19. state law
+20. ideological bias
+21. new colorado law
+22. algorithmic 
+ discrimination
+23. ai model
+24. false result
+25. differential 
+ treatment
+26. protect group
+27. state law
+28. state border
+29. interstate commerce
+30. result framework
+31. state law
+32. united states
+33. ai race
+34. national standard
+35. onerous excessive law
+36. stymie 
+ innovation
+37. 2 policy
+38. united states
+39. 30 day
+40. attorney general
+41. task force
+42. sole responsibility
+43. state ai law
+44. interstate commerce
+45. attorney general judgment
+46. task force
+47. special advisor
+48. economic policy
+49. 
+ president
+50. state ai law

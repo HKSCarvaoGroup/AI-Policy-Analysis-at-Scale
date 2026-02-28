@@ -1,0 +1,541 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Align Protection Measures Globally.docx",
+    "category": "national_security",
+    "processed_date": "2026-01-21T02:36:11.341848"
+  },
+  "statistics": {
+    "raw_text_length": 1777,
+    "total_tokens": 150,
+    "total_phrases": 32,
+    "unique_tokens": 104
+  },
+  "tokens": [
+    "align",
+    "protection",
+    "measures",
+    "globally",
+    "america",
+    "impose",
+    "strong",
+    "export",
+    "control",
+    "sensitive",
+    "encourage",
+    "partner",
+    "ally",
+    "follow",
+    "control",
+    "backfill",
+    "america",
+    "tool",
+    "foreign",
+    "product",
+    "rule",
+    "secondary",
+    "tariff",
+    "achieve",
+    "great",
+    "international",
+    "alignment",
+    "recommend",
+    "policy",
+    "actions",
+    "lead",
+    "doc",
+    "dos",
+    "coordination",
+    "nsc",
+    "doe",
+    "nsf",
+    "develop",
+    "implement",
+    "share",
+    "information",
+    "complementary",
+    "protection",
+    "measure",
+    "basic",
+    "research",
+    "high",
+    "education",
+    "mitigate",
+    "risk",
+    "strategic",
+    "adversary",
+    "concern",
+    "entity",
+    "work",
+    "build",
+    "exist",
+    "effort",
+    "underway",
+    "dos",
+    "doc",
+    "necessary",
+    "involve",
+    "diplomatic",
+    "campaign",
+    "develop",
+    "diplomacy",
+    "strategic",
+    "plan",
+    "global",
+    "alliance",
+    "align",
+    "incentive",
+    "policy",
+    "lever",
+    "government",
+    "induce",
+    "key",
+    "ally",
+    "adopt",
+    "complementary",
+    "protection",
+    "export",
+    "control",
+    "supply",
+    "chain",
+    "lead",
+    "dos",
+    "coordination",
+    "doc",
+    "dod",
+    "doe",
+    "plan",
+    "aim",
+    "ensure",
+    "american",
+    "ally",
+    "supply",
+    "adversary",
+    "seek",
+    "impose",
+    "export",
+    "control",
+    "expand",
+    "initiative",
+    "promote",
+    "plurilateral",
+    "control",
+    "tech",
+    "stack",
+    "avoid",
+    "sole",
+    "reliance",
+    "multilateral",
+    "treaty",
+    "body",
+    "accomplish",
+    "objective",
+    "encompass",
+    "exist",
+    "control",
+    "future",
+    "control",
+    "level",
+    "play",
+    "field",
+    "allied",
+    "control",
+    "lead",
+    "doc",
+    "dod",
+    "coordinate",
+    "ally",
+    "ensure",
+    "adopt",
+    "export",
+    "control",
+    "work",
+    "develop",
+    "control",
+    "adversary",
+    "supply",
+    "defense",
+    "industrial",
+    "base",
+    "acquire",
+    "control",
+    "stake",
+    "defense",
+    "supplier"
+  ],
+  "phrases": [
+    "strong export control",
+    "sensitive technology",
+    "u.s. control",
+    "great international alignment",
+    "recommend policy actions",
+    "basic research",
+    "high education",
+    "strategic adversary",
+    "exist effort",
+    "new diplomatic campaign",
+    "ai global alliance",
+    "align incentive",
+    "policy lever",
+    "key ally",
+    "export control",
+    "supply chain",
+    "american ally",
+    "export control",
+    "expand new initiative",
+    "plurilateral control",
+    "sole reliance",
+    "multilateral treaty body",
+    "exist u.s. control",
+    "\n future control",
+    "play field",
+    "u.s. allied control",
+    "u.s. export control",
+    "new control",
+    "u.s. adversary",
+    "defense industrial base",
+    "control stake",
+    "defense supplier"
+  ],
+  "token_frequencies": {
+    "control": 11,
+    "export": 4,
+    "ally": 4,
+    "doc": 4,
+    "protection": 3,
+    "lead": 3,
+    "dos": 3,
+    "develop": 3,
+    "adversary": 3,
+    "supply": 3,
+    "align": 2,
+    "america": 2,
+    "impose": 2,
+    "policy": 2,
+    "coordination": 2,
+    "doe": 2,
+    "complementary": 2,
+    "strategic": 2,
+    "work": 2,
+    "exist": 2,
+    "plan": 2,
+    "adopt": 2,
+    "dod": 2,
+    "ensure": 2,
+    "defense": 2,
+    "measures": 1,
+    "globally": 1,
+    "strong": 1,
+    "sensitive": 1,
+    "encourage": 1,
+    "partner": 1,
+    "follow": 1,
+    "backfill": 1,
+    "tool": 1,
+    "foreign": 1,
+    "product": 1,
+    "rule": 1,
+    "secondary": 1,
+    "tariff": 1,
+    "achieve": 1,
+    "great": 1,
+    "international": 1,
+    "alignment": 1,
+    "recommend": 1,
+    "actions": 1,
+    "nsc": 1,
+    "nsf": 1,
+    "implement": 1,
+    "share": 1,
+    "information": 1,
+    "measure": 1,
+    "basic": 1,
+    "research": 1,
+    "high": 1,
+    "education": 1,
+    "mitigate": 1,
+    "risk": 1,
+    "concern": 1,
+    "entity": 1,
+    "build": 1,
+    "effort": 1,
+    "underway": 1,
+    "necessary": 1,
+    "involve": 1,
+    "diplomatic": 1,
+    "campaign": 1,
+    "diplomacy": 1,
+    "global": 1,
+    "alliance": 1,
+    "incentive": 1,
+    "lever": 1,
+    "government": 1,
+    "induce": 1,
+    "key": 1,
+    "chain": 1,
+    "aim": 1,
+    "american": 1,
+    "seek": 1,
+    "expand": 1,
+    "initiative": 1,
+    "promote": 1,
+    "plurilateral": 1,
+    "tech": 1,
+    "stack": 1,
+    "avoid": 1,
+    "sole": 1,
+    "reliance": 1,
+    "multilateral": 1,
+    "treaty": 1,
+    "body": 1,
+    "accomplish": 1,
+    "objective": 1,
+    "encompass": 1,
+    "future": 1,
+    "level": 1,
+    "play": 1,
+    "field": 1,
+    "allied": 1,
+    "coordinate": 1,
+    "industrial": 1,
+    "base": 1,
+    "acquire": 1,
+    "stake": 1,
+    "supplier": 1
+  },
+  "top_tokens": [
+    {
+      "token": "control",
+      "count": 11
+    },
+    {
+      "token": "export",
+      "count": 4
+    },
+    {
+      "token": "ally",
+      "count": 4
+    },
+    {
+      "token": "doc",
+      "count": 4
+    },
+    {
+      "token": "protection",
+      "count": 3
+    },
+    {
+      "token": "lead",
+      "count": 3
+    },
+    {
+      "token": "dos",
+      "count": 3
+    },
+    {
+      "token": "develop",
+      "count": 3
+    },
+    {
+      "token": "adversary",
+      "count": 3
+    },
+    {
+      "token": "supply",
+      "count": 3
+    },
+    {
+      "token": "align",
+      "count": 2
+    },
+    {
+      "token": "america",
+      "count": 2
+    },
+    {
+      "token": "impose",
+      "count": 2
+    },
+    {
+      "token": "policy",
+      "count": 2
+    },
+    {
+      "token": "coordination",
+      "count": 2
+    },
+    {
+      "token": "doe",
+      "count": 2
+    },
+    {
+      "token": "complementary",
+      "count": 2
+    },
+    {
+      "token": "strategic",
+      "count": 2
+    },
+    {
+      "token": "work",
+      "count": 2
+    },
+    {
+      "token": "exist",
+      "count": 2
+    },
+    {
+      "token": "plan",
+      "count": 2
+    },
+    {
+      "token": "adopt",
+      "count": 2
+    },
+    {
+      "token": "dod",
+      "count": 2
+    },
+    {
+      "token": "ensure",
+      "count": 2
+    },
+    {
+      "token": "defense",
+      "count": 2
+    },
+    {
+      "token": "measures",
+      "count": 1
+    },
+    {
+      "token": "globally",
+      "count": 1
+    },
+    {
+      "token": "strong",
+      "count": 1
+    },
+    {
+      "token": "sensitive",
+      "count": 1
+    },
+    {
+      "token": "encourage",
+      "count": 1
+    },
+    {
+      "token": "partner",
+      "count": 1
+    },
+    {
+      "token": "follow",
+      "count": 1
+    },
+    {
+      "token": "backfill",
+      "count": 1
+    },
+    {
+      "token": "tool",
+      "count": 1
+    },
+    {
+      "token": "foreign",
+      "count": 1
+    },
+    {
+      "token": "product",
+      "count": 1
+    },
+    {
+      "token": "rule",
+      "count": 1
+    },
+    {
+      "token": "secondary",
+      "count": 1
+    },
+    {
+      "token": "tariff",
+      "count": 1
+    },
+    {
+      "token": "achieve",
+      "count": 1
+    },
+    {
+      "token": "great",
+      "count": 1
+    },
+    {
+      "token": "international",
+      "count": 1
+    },
+    {
+      "token": "alignment",
+      "count": 1
+    },
+    {
+      "token": "recommend",
+      "count": 1
+    },
+    {
+      "token": "actions",
+      "count": 1
+    },
+    {
+      "token": "nsc",
+      "count": 1
+    },
+    {
+      "token": "nsf",
+      "count": 1
+    },
+    {
+      "token": "implement",
+      "count": 1
+    },
+    {
+      "token": "share",
+      "count": 1
+    },
+    {
+      "token": "information",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "strong export control",
+    "sensitive technology",
+    "u.s. control",
+    "great international alignment",
+    "recommend policy actions",
+    "basic research",
+    "high education",
+    "strategic adversary",
+    "exist effort",
+    "new diplomatic campaign",
+    "ai global alliance",
+    "align incentive",
+    "policy lever",
+    "key ally",
+    "export control",
+    "supply chain",
+    "american ally",
+    "export control",
+    "expand new initiative",
+    "plurilateral control",
+    "sole reliance",
+    "multilateral treaty body",
+    "exist u.s. control",
+    "\n future control",
+    "play field",
+    "u.s. allied control",
+    "u.s. export control",
+    "new control",
+    "u.s. adversary",
+    "defense industrial base",
+    "control stake",
+    "defense supplier"
+  ]
+}

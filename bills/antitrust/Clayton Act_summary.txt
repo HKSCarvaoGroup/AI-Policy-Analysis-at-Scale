@@ -1,0 +1,140 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: Clayton Act
+================================================================================
+
+Document Information:
+  Title: Clayton Act
+  Category: antitrust
+  Processed: 2026-01-21 02:35:35
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 8,218 characters
+Total tokens: 479
+Unique tokens: 205
+Total phrases: 61
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. commerce                       (18 occurrences)
+ 2. sale                           (13 occurrences)
+ 3. commodity                      (11 occurrences)
+ 4. purchaser                      (10 occurrences)
+ 5. good                           (10 occurrences)
+ 6. unlawful                       (8 occurrences)
+ 7. price                          (8 occurrences)
+ 8. law                            (6 occurrences)
+ 9. territory                      (6 occurrences)
+10. engage                         (6 occurrences)
+11. discrimination                 (6 occurrences)
+12. service                        (6 occurrences)
+13. monopoly                       (5 occurrences)
+14. district                       (5 occurrences)
+15. columbia                       (5 occurrences)
+16. possession                     (5 occurrences)
+17. place                          (5 occurrences)
+18. contain                        (5 occurrences)
+19. course                         (5 occurrences)
+20. prevent                        (5 occurrences)
+21. customer                       (5 occurrences)
+22. facility                       (5 occurrences)
+23. furnish                        (5 occurrences)
+24. entitle                        (4 occurrences)
+25. trade                          (4 occurrences)
+26. seventy                        (4 occurrences)
+27. state                          (4 occurrences)
+28. foreign                        (4 occurrences)
+29. insular                        (4 occurrences)
+30. sell                           (4 occurrences)
+31. quantity                       (4 occurrences)
+32. ware                           (4 occurrences)
+33. merchandise                    (4 occurrences)
+34. competitor                     (4 occurrences)
+35. contract                       (4 occurrences)
+36. restraint                      (3 occurrences)
+37. purpose                        (3 occurrences)
+38. eighteen                       (3 occurrences)
+39. ninety                         (3 occurrences)
+40. nation                         (3 occurrences)
+41. purchase                       (3 occurrences)
+42. resale                         (3 occurrences)
+43. competition                    (3 occurrences)
+44. line                           (3 occurrences)
+45. grant                          (3 occurrences)
+46. receive                        (3 occurrences)
+47. differential                   (3 occurrences)
+48. commission                     (3 occurrences)
+49. party                          (3 occurrences)
+50. fix                            (3 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. clayton act
+ 2. exist law
+ 3. unlawful restraint
+ 4. antitrust law
+ 5. unlawful restraint
+ 6. seventy seventy inclusive
+ 7. 
+ purpose
+ 8. 
+ act
+ 9. foreign nation
+10. united states
+11. foreign nation
+12. insular possession
+13. united 
+ states
+14. united states
+15. foreign nation
+16. insular possession
+17. 
+ place
+18. united states
+19. philippine islands
+20. word person
+21. united states
+22. foreign country
+23. clayton act
+24. different purchaser
+25. like grade
+26. united 
+ states
+27. insular 
+ possession
+28. united states
+29. differ method
+30. federal trade commission
+31. 
+ investigation
+32. interested party
+33. quantity limit
+34. particular 
+ commodity
+35. available 
+ purchaser
+36. great quantity
+37. bona fide transaction
+38. price change
+39. actual imminent deterioration
+40. perishable good
+41. seasonal good
+42. court 
+ process
+43. good faith
+44. prima facie case
+45. 
+ section
+46. low price
+47. good 
+ faith
+48. equally low price
+49. 
+ transaction
+50. direct indirect control

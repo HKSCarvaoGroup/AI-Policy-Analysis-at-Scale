@@ -9,7 +9,6 @@ import json
 import os
 from pathlib import Path
 from typing import List, Dict, Tuple, Optional
-from collections import defaultdict
 import numpy as np
 import re
 
@@ -213,7 +212,7 @@ class TFIDFAnalyzer:
             print(f"  Warning: No documents found in {policy_area}")
             return None
         
-        print(f"  ✓ Loaded {len(documents)} documents")
+        print(f"  [OK] Loaded {len(documents)} documents")
         
         # Prepare texts for TF-IDF
         print(f"\n2. Preparing texts for TF-IDF...")
@@ -234,9 +233,9 @@ class TFIDFAnalyzer:
         try:
             self.tfidf_matrix = self.vectorizer.fit_transform(doc_texts)
             self.feature_names = self.vectorizer.get_feature_names_out()
-            print(f"  ✓ TF-IDF matrix computed: {self.tfidf_matrix.shape[0]} documents × {self.tfidf_matrix.shape[1]} features")
+            print(f"  [OK] TF-IDF matrix computed: {self.tfidf_matrix.shape[0]} documents × {self.tfidf_matrix.shape[1]} features")
         except Exception as e:
-            print(f"  ✗ Error computing TF-IDF: {e}")
+            print(f"  [ERROR] Error computing TF-IDF: {e}")
             return None
         
         # Get top terms for each document
@@ -257,7 +256,7 @@ class TFIDFAnalyzer:
             most_similar, similarity_matrix, output_dir
         )
         
-        print(f"\n✓ Analysis complete for {policy_area}")
+        print(f"\n[OK] Analysis complete for {policy_area}")
         
         return results
     
@@ -410,7 +409,7 @@ class TFIDFAnalyzer:
                     f.write(f"  {i}. {sim_info['document']:60s} (similarity: {sim_info['similarity']:.4f})\n")
                 f.write("\n")
         
-        print(f"  ✓ Results saved to: {output_path}/")
+        print(f"  [OK] Results saved to: {output_path}/")
         print(f"    - tfidf_results.json")
         print(f"    - tfidf_summary.txt")
         print(f"    - tfidf_matrix_info.txt")
@@ -427,10 +426,10 @@ def main():
     # Policy areas to analyze
     policy_areas = [
         "antitrust",
+        "civil_human_rights",
+        "industrial_policy",
         "national_security",
         "safety_security",
-        "industrial_policy",
-        "public_interest"
     ]
     
     # Initialize analyzer
@@ -449,7 +448,7 @@ def main():
             if results:
                 all_results[policy_area] = results
         except Exception as e:
-            print(f"\n✗ Error analyzing {policy_area}: {e}")
+            print(f"\n[ERROR] Error analyzing {policy_area}: {e}")
             import traceback
             traceback.print_exc()
     

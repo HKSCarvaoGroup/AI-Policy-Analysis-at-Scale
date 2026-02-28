@@ -1,0 +1,130 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: EU DMA
+================================================================================
+
+Document Information:
+  Title: EU DMA
+  Category: antitrust
+  Processed: 2026-01-21 02:35:40
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 119,694 characters
+Total tokens: 6,572
+Unique tokens: 985
+Total phrases: 1,285
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. commission                     (265 occurrences)
+ 2. gatekeeper                     (244 occurrences)
+ 3. service                        (224 occurrences)
+ 4. platform                       (109 occurrences)
+ 5. information                    (87 occurrences)
+ 6. obligation                     (85 occurrences)
+ 7. refer                          (78 occurrences)
+ 8. compliance                     (65 occurrences)
+ 9. adopt                          (62 occurrences)
+10. business                       (62 occurrences)
+11. national                       (56 occurrences)
+12. member                         (56 occurrences)
+13. measure                        (56 occurrences)
+14. market                         (55 occurrences)
+15. authority                      (53 occurrences)
+16. point                          (51 occurrences)
+17. implement                      (45 occurrences)
+18. investigation                  (45 occurrences)
+19. relevant                       (44 occurrences)
+20. application                    (41 occurrences)
+21. ensure                         (39 occurrences)
+22. purpose                        (37 occurrences)
+23. concern                        (36 occurrences)
+24. software                       (36 occurrences)
+25. non                            (35 occurrences)
+26. rule                           (34 occurrences)
+27. list                           (34 occurrences)
+28. competent                      (33 occurrences)
+29. necessary                      (33 occurrences)
+30. online                         (32 occurrences)
+31. access                         (32 occurrences)
+32. party                          (32 occurrences)
+33. european                       (31 occurrences)
+34. apply                          (30 occurrences)
+35. payment                        (29 occurrences)
+36. accordance                     (29 occurrences)
+37. association                    (28 occurrences)
+38. designation                    (28 occurrences)
+39. set                            (26 occurrences)
+40. month                          (26 occurrences)
+41. period                         (26 occurrences)
+42. digital                        (25 occurrences)
+43. year                           (25 occurrences)
+44. inspection                     (25 occurrences)
+45. limit                          (24 occurrences)
+46. enforce                        (24 occurrences)
+47. communication                  (23 occurrences)
+48. specify                        (23 occurrences)
+49. comply                         (23 occurrences)
+50. independent                    (22 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. subject matter
+ 2. proper functioning
+ 3. internal market
+ 4. harmonise rule
+ 5. contestable fair market
+ 6. digital sector
+ 7. business user
+ 8. core platform service
+ 9. business user
+10. 
+ gatekeeper
+11. electronic communication network
+12. interpersonal communication service
+13. internal market
+14. member states
+15. administrative measure
+16. member states
+17. core platform service
+18. 
+ obligation
+19. union law
+20. relevant undertaking
+21. 102 tfeu
+22. national competition rule
+23. anti competitive agreement
+24. concert practice
+25. dominant position
+26. unilateral conduct
+27. 139/2004(23)and national rule
+28. merger control
+29. 23 council regulation
+30. oj l
+31. national authority
+32. 
+ regulation
+33. member states
+34. close cooperation
+35. enforcement action
+36. follow definition
+37. core platform service
+38. online intermediation service
+39. f operating system
+40. g web browser
+41. virtual assistant
+42. cloud computing service
+43. advertising network
+44. advertising exchange
+45. core platform service
+46. information society service
+47. point b
+48. 4 digital sector
+49. online intermediation service
+50. online intermediation service

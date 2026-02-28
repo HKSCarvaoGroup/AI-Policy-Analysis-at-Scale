@@ -1,0 +1,101 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Promote Mature Federal Capacity for AI Incident Response.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Promote Mature Federal Capacity for AI Incident Response.docx
+  Category: safety_security
+  Processed: 2026-01-21 02:36:33
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,587 characters
+Total tokens: 122
+Unique tokens: 90
+Total phrases: 22
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. response                       (7 occurrences)
+ 2. incident                       (5 occurrences)
+ 3. cybersecurity                  (4 occurrences)
+ 4. agency                         (4 occurrences)
+ 5. executive                      (3 occurrences)
+ 6. promote                        (2 occurrences)
+ 7. ensure                         (2 occurrences)
+ 8. infrastructure                 (2 occurrences)
+ 9. good                           (2 occurrences)
+10. practice                       (2 occurrences)
+11. lead                           (2 occurrences)
+12. doc                            (2 occurrences)
+13. caisi                          (2 occurrences)
+14. security                       (2 occurrences)
+15. vulnerability                  (2 occurrences)
+16. playbook                       (2 occurrences)
+17. chief                          (2 occurrences)
+18. information                    (2 occurrences)
+19. officer                        (2 occurrences)
+20. mature                         (1 occurrences)
+21. federal                        (1 occurrences)
+22. capacity                       (1 occurrences)
+23. proliferation                  (1 occurrences)
+24. prudent                        (1 occurrences)
+25. planning                       (1 occurrences)
+26. fail                           (1 occurrences)
+27. impact                         (1 occurrences)
+28. critical                       (1 occurrences)
+29. service                        (1 occurrences)
+30. minimized                      (1 occurrences)
+31. imminent                       (1 occurrences)
+32. prepare                        (1 occurrences)
+33. eventuality                    (1 occurrences)
+34. government                     (1 occurrences)
+35. development                    (1 occurrences)
+36. incorporation                  (1 occurrences)
+37. action                         (1 occurrences)
+38. exist                          (1 occurrences)
+39. doctrine                       (1 occurrences)
+40. public                         (1 occurrences)
+41. private                        (1 occurrences)
+42. sector                         (1 occurrences)
+43. recommend                      (1 occurrences)
+44. policy                         (1 occurrences)
+45. actions                        (1 occurrences)
+46. nist                           (1 occurrences)
+47. partner                        (1 occurrences)
+48. industry                       (1 occurrences)
+49. standard                       (1 occurrences)
+50. framework                      (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. mature federal capacity
+ 2. ai incident response
+ 3. ai technology
+ 4. prudent planning
+ 5. critical service
+ 6. u.s. 
+ government
+ 7. good practice
+ 8. public private sector
+ 9. recommend policy actions
+10. incident response team
+11. cybersecurity incident
+12. vulnerability response
+13. ai system
+14. chief ai officer
+15. agency official
+16. subordinate playbook
+17. national cyber director
+18. responsible 
+ sharing
+19. ai vulnerability information
+20. ongoing effort
+21. executive order
+22. select efforts

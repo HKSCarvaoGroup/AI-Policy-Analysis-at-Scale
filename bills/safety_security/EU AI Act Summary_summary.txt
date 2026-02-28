@@ -1,0 +1,127 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: EU AI Act Summary
+================================================================================
+
+Document Information:
+  Title: EU AI Act Summary
+  Category: safety_security
+  Processed: 2026-01-21 02:36:34
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 14,757 characters
+Total tokens: 1,098
+Unique tokens: 523
+Total phrases: 249
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. risk                           (43 occurrences)
+ 2. model                          (27 occurrences)
+ 3. provider                       (25 occurrences)
+ 4. high                           (22 occurrences)
+ 5. gpai                           (21 occurrences)
+ 6. systemic                       (11 occurrences)
+ 7. assess                         (10 occurrences)
+ 8. compliance                     (10 occurrences)
+ 9. biometric                      (9 occurrences)
+10. behaviour                      (8 occurrences)
+11. assessment                     (8 occurrences)
+12. iii                            (8 occurrences)
+13. obligation                     (7 occurrences)
+14. base                           (7 occurrences)
+15. training                       (7 occurrences)
+16. evaluate                       (7 occurrences)
+17. individual                     (7 occurrences)
+18. case                           (7 occurrences)
+19. authority                      (7 occurrences)
+20. level                          (6 occurrences)
+21. enable                         (6 occurrences)
+22. purpose                        (6 occurrences)
+23. law                            (6 occurrences)
+24. human                          (6 occurrences)
+25. relevant                       (6 occurrences)
+26. management                     (6 occurrences)
+27. downstream                     (6 occurrences)
+28. ensure                         (5 occurrences)
+29. market                         (5 occurrences)
+30. service                        (5 occurrences)
+31. documentation                  (5 occurrences)
+32. present                        (5 occurrences)
+33. deployment                     (5 occurrences)
+34. information                    (5 occurrences)
+35. office                         (5 occurrences)
+36. code                           (5 occurrences)
+37. month                          (5 occurrences)
+38. summary                        (4 occurrences)
+39. deployer                       (4 occurrences)
+40. application                    (4 occurrences)
+41. output                         (4 occurrences)
+42. technical                      (4 occurrences)
+43. comply                         (4 occurrences)
+44. publish                        (4 occurrences)
+45. free                           (4 occurrences)
+46. open                           (4 occurrences)
+47. conduct                        (4 occurrences)
+48. evaluation                     (4 occurrences)
+49. testing                        (4 occurrences)
+50. cause                          (4 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. high level summary
+ 2. ai act
+ 3. ai act
+ 4. unacceptable risk
+ 5. manipulative ai
+ 6. light transparency obligation
+ 7. end user
+ 8. minimal risk
+ 9. ai application
+10. eu single market
+11. video game
+12. spam filter
+13. generative ai
+14. country provider
+15. natural legal person
+16. ai system
+17. professional capacity
+18. end user
+19. country user
+20. ai system output
+21. general purpose ai
+22. gpai model provider
+23. technical documentation
+24. copyright directive
+25. training datum summary
+26. systemic risk
+27. gpai model
+28. systemic risk
+29. model evaluation
+30. adversarial testing
+31. cybersecurity protection
+32. prohibit ai system
+33. chapter ii
+34. follow type
+35. ai system
+36. ai act
+37. ai system
+38. significant harm
+39. exploiting vulnerability
+40. socio economic circumstance
+41. significant harm
+42. political opinion
+43. trade union membership
+44. religious philosophical belief
+45. sex life
+46. sexual orientation
+47. law enforcement
+48. biometric datum
+49. social scoring
+50. social behaviour

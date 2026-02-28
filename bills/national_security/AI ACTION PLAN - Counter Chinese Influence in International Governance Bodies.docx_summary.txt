@@ -1,0 +1,105 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Counter Chinese Influence in International Governance Bodies.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Counter Chinese Influence in International Governance Bodies.docx
+  Category: national_security
+  Processed: 2026-01-21 02:36:11
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,072 characters
+Total tokens: 86
+Unique tokens: 66
+Total phrases: 25
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. international                  (5 occurrences)
+ 2. influence                      (3 occurrences)
+ 3. governance                     (3 occurrences)
+ 4. development                    (3 occurrences)
+ 5. value                          (3 occurrences)
+ 6. counter                        (2 occurrences)
+ 7. chinese                        (2 occurrences)
+ 8. number                         (2 occurrences)
+ 9. body                           (2 occurrences)
+10. advocate                       (2 occurrences)
+11. promote                        (2 occurrences)
+12. american                       (2 occurrences)
+13. standard                       (2 occurrences)
+14. bodies                         (1 occurrences)
+15. large                          (1 occurrences)
+16. nations                        (1 occurrences)
+17. organisation                   (1 occurrences)
+18. economic                       (1 occurrences)
+19. co                             (1 occurrences)
+20. operation                      (1 occurrences)
+21. telecommunication              (1 occurrences)
+22. union                          (1 occurrences)
+23. internet                       (1 occurrences)
+24. corporation                    (1 occurrences)
+25. assigned                       (1 occurrences)
+26. names                          (1 occurrences)
+27. propose                        (1 occurrences)
+28. framework                      (1 occurrences)
+29. strategy                       (1 occurrences)
+30. support                        (1 occurrences)
+31. like                           (1 occurrences)
+32. minded                         (1 occurrences)
+33. nation                         (1 occurrences)
+34. work                           (1 occurrences)
+35. encourage                      (1 occurrences)
+36. line                           (1 occurrences)
+37. share                          (1 occurrences)
+38. effort                         (1 occurrences)
+39. burdensome                     (1 occurrences)
+40. vague                          (1 occurrences)
+41. code                           (1 occurrences)
+42. conduct                        (1 occurrences)
+43. cultural                       (1 occurrences)
+44. agenda                         (1 occurrences)
+45. align                          (1 occurrences)
+46. company                        (1 occurrences)
+47. attempt                        (1 occurrences)
+48. shape                          (1 occurrences)
+49. facial                         (1 occurrences)
+50. recognition                    (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. counter chinese influence
+ 2. international governance bodies
+ 3. large number
+ 4. international body
+ 5. united nations
+ 6. 
+ organisation
+ 7. economic co
+ 8. international telecommunication union
+ 9. internet corporation
+10. assigned names
+11. ai governance framework
+12. united states
+13. like minded nation
+14. share value
+15. burdensome regulation
+16. vague 
+ code
+17. cultural agenda
+18. american 
+ value
+19. chinese company
+20. facial recognition
+21. recommend policy actions
+22. u.s. position
+23. international ai governance
+24. american value
+25. authoritarian influence

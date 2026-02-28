@@ -1,0 +1,21 @@
+Invest in AI Interpretability, Control, and Robustness
+Breakthroughs
+Today, the inner workings of frontier AI systems are poorly understood.
+Technologists know how LLMs work at a high level, but often cannot explain why
+a model produced a specific output. This can make it hard to predict the behavior
+of any specific AI system. This lack of predictability, in turn, can make it
+challenging to use advanced AI in defense, national security, or other
+applications where lives are at stake. The United States will be better able to use
+AI systems to their fullest potential in high-stakes national security domains if we
+make fundamental breakthroughs on these research problems.
+Recommended Policy Actions
+• Launch a technology development program led by the Defense Advanced
+Research Projects Agency in collaboration with CAISI at DOC and NSF, to
+advance AI interpretability, AI control systems, and adversarial robustness.
+• Prioritize fundamental advancements in AI interpretability, control, and
+robustness as part of the forthcoming National AI R&D Strategic Plan.
+• The DOD, DOE, CAISI at DOC, the Department of Homeland Security
+(DHS), NSF, and academic partners should coordinate an AI hackathon
+initiative to solicit the best and brightest from U.S. academia to test AI
+systems for transparency, effectiveness, use control, and security
+vulnerabilities.

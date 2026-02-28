@@ -1,0 +1,135 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: NIST AI RMF
+================================================================================
+
+Document Information:
+  Title: NIST AI RMF
+  Category: safety_security
+  Processed: 2026-01-21 02:36:45
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 100,627 characters
+Total tokens: 7,208
+Unique tokens: 1,462
+Total phrases: 1,673
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. risk                           (319 occurrences)
+ 2. management                     (87 occurrences)
+ 3. organization                   (87 occurrences)
+ 4. function                       (84 occurrences)
+ 5. manage                         (81 occurrences)
+ 6. impact                         (81 occurrences)
+ 7. actor                          (76 occurrences)
+ 8. measure                        (66 occurrences)
+ 9. human                          (64 occurrences)
+10. rmf                            (63 occurrences)
+11. map                            (60 occurrences)
+12. process                        (58 occurrences)
+13. framework                      (53 occurrences)
+14. context                        (52 occurrences)
+15. design                         (51 occurrences)
+16. govern                         (51 occurrences)
+17. lifecycle                      (47 occurrences)
+18. relate                         (41 occurrences)
+19. negative                       (41 occurrences)
+20. practice                       (41 occurrences)
+21. deploy                         (40 occurrences)
+22. trustworthiness                (38 occurrences)
+23. potential                      (37 occurrences)
+24. task                           (37 occurrences)
+25. model                          (37 occurrences)
+26. base                           (37 occurrences)
+27. development                    (37 occurrences)
+28. identify                       (37 occurrences)
+29. develop                        (36 occurrences)
+30. characteristic                 (35 occurrences)
+31. individual                     (35 occurrences)
+32. approach                       (34 occurrences)
+33. deployment                     (33 occurrences)
+34. organizational                 (32 occurrences)
+35. bias                           (32 occurrences)
+36. community                      (30 occurrences)
+37. party                          (30 occurrences)
+38. category                       (29 occurrences)
+39. specific                       (28 occurrences)
+40. privacy                        (28 occurrences)
+41. enhance                        (27 occurrences)
+42. team                           (26 occurrences)
+43. resource                       (26 occurrences)
+44. perform                        (25 occurrences)
+45. define                         (25 occurrences)
+46. measurement                    (25 occurrences)
+47. relevant                       (25 occurrences)
+48. place                          (25 occurrences)
+49. outcome                        (24 occurrences)
+50. nist                           (23 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. potential harm
+ 2. trustworthy ai system
+ 3. responsible use
+ 4. negative risk
+ 5. bene- 
+ fitsforpeople
+ 6. fig.2 lifecycle
+ 7. key dimension
+ 8. ai system
+ 9. ai system
+10. inner circle
+11. outer circle
+12. ai lifecycle stage
+13. plan design function
+14. application 
+ context
+15. ai system lifecycle
+16. fig.3 ai actor
+17. ai lifecycle stage
+18. ai actor task
+19. validation task
+20. ai actor
+21. ai model dimension
+22. good practice
+23. 
+ model
+24. fig.4 characteristics
+25. trustworthy ai system
+26. necessary 
+ condition
+27. vertical box
+28. fig.5 functions
+29. high level
+30. ai risk
+31. cross cutting function
+32. 
+ function
+33. significant potential
+34. envi- 
+ ronment
+35. ai technology
+36. inclusive economic growth
+37. scientific advancement
+38. ai technology
+39. commu- 
+ nitie
+40. ai 
+ risk
+41. long- short term
+42. low probability
+43. high- low impact
+44. ai rmf
+45. ai system
+46. give set
+47. real virtual environment
+48. ai system
+49. varying level
+50. oecd recommendation

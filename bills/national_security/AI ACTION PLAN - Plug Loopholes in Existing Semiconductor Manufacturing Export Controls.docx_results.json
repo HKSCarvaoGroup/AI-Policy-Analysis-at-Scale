@@ -1,0 +1,382 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Plug Loopholes in Existing Semiconductor Manufacturing Export Controls.docx",
+    "category": "national_security",
+    "processed_date": "2026-01-21T02:36:11.514730"
+  },
+  "statistics": {
+    "raw_text_length": 963,
+    "total_tokens": 72,
+    "total_phrases": 18,
+    "unique_tokens": 51
+  },
+  "tokens": [
+    "plug",
+    "loopholes",
+    "existing",
+    "semiconductor",
+    "manufacturing",
+    "export",
+    "controls",
+    "semiconductors",
+    "complex",
+    "invention",
+    "conceive",
+    "man",
+    "america",
+    "close",
+    "ally",
+    "hold",
+    "near",
+    "monopoly",
+    "critical",
+    "component",
+    "process",
+    "semiconductor",
+    "manufacturing",
+    "pipeline",
+    "continue",
+    "lead",
+    "world",
+    "pathbreake",
+    "research",
+    "invention",
+    "semiconductor",
+    "manufacturing",
+    "prevent",
+    "adversary",
+    "innovation",
+    "way",
+    "undermine",
+    "national",
+    "security",
+    "measure",
+    "address",
+    "gap",
+    "semiconductor",
+    "manufacturing",
+    "export",
+    "control",
+    "couple",
+    "enhance",
+    "enforcement",
+    "recommend",
+    "policy",
+    "actions",
+    "lead",
+    "doc",
+    "develop",
+    "export",
+    "control",
+    "semiconductor",
+    "manufacturing",
+    "sub",
+    "currently",
+    "ally",
+    "impose",
+    "export",
+    "control",
+    "major",
+    "necessary",
+    "semiconductor",
+    "manufacturing",
+    "control",
+    "component",
+    "sub"
+  ],
+  "phrases": [
+    "plug loopholes",
+    "complex invention",
+    "close ally",
+    "near monopoly",
+    "critical component",
+    "semiconductor manufacturing pipeline",
+    "new invention",
+    "semiconductor \n manufacturing",
+    "united states",
+    "national \n security",
+    "new measure",
+    "enhance enforcement",
+    "recommend policy actions",
+    "new export control",
+    "united states",
+    "export control",
+    "major system",
+    "semiconductor \n manufacturing"
+  ],
+  "token_frequencies": {
+    "semiconductor": 6,
+    "manufacturing": 6,
+    "export": 4,
+    "control": 4,
+    "invention": 2,
+    "ally": 2,
+    "component": 2,
+    "lead": 2,
+    "sub": 2,
+    "plug": 1,
+    "loopholes": 1,
+    "existing": 1,
+    "controls": 1,
+    "semiconductors": 1,
+    "complex": 1,
+    "conceive": 1,
+    "man": 1,
+    "america": 1,
+    "close": 1,
+    "hold": 1,
+    "near": 1,
+    "monopoly": 1,
+    "critical": 1,
+    "process": 1,
+    "pipeline": 1,
+    "continue": 1,
+    "world": 1,
+    "pathbreake": 1,
+    "research": 1,
+    "prevent": 1,
+    "adversary": 1,
+    "innovation": 1,
+    "way": 1,
+    "undermine": 1,
+    "national": 1,
+    "security": 1,
+    "measure": 1,
+    "address": 1,
+    "gap": 1,
+    "couple": 1,
+    "enhance": 1,
+    "enforcement": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "doc": 1,
+    "develop": 1,
+    "currently": 1,
+    "impose": 1,
+    "major": 1,
+    "necessary": 1
+  },
+  "top_tokens": [
+    {
+      "token": "semiconductor",
+      "count": 6
+    },
+    {
+      "token": "manufacturing",
+      "count": 6
+    },
+    {
+      "token": "export",
+      "count": 4
+    },
+    {
+      "token": "control",
+      "count": 4
+    },
+    {
+      "token": "invention",
+      "count": 2
+    },
+    {
+      "token": "ally",
+      "count": 2
+    },
+    {
+      "token": "component",
+      "count": 2
+    },
+    {
+      "token": "lead",
+      "count": 2
+    },
+    {
+      "token": "sub",
+      "count": 2
+    },
+    {
+      "token": "plug",
+      "count": 1
+    },
+    {
+      "token": "loopholes",
+      "count": 1
+    },
+    {
+      "token": "existing",
+      "count": 1
+    },
+    {
+      "token": "controls",
+      "count": 1
+    },
+    {
+      "token": "semiconductors",
+      "count": 1
+    },
+    {
+      "token": "complex",
+      "count": 1
+    },
+    {
+      "token": "conceive",
+      "count": 1
+    },
+    {
+      "token": "man",
+      "count": 1
+    },
+    {
+      "token": "america",
+      "count": 1
+    },
+    {
+      "token": "close",
+      "count": 1
+    },
+    {
+      "token": "hold",
+      "count": 1
+    },
+    {
+      "token": "near",
+      "count": 1
+    },
+    {
+      "token": "monopoly",
+      "count": 1
+    },
+    {
+      "token": "critical",
+      "count": 1
+    },
+    {
+      "token": "process",
+      "count": 1
+    },
+    {
+      "token": "pipeline",
+      "count": 1
+    },
+    {
+      "token": "continue",
+      "count": 1
+    },
+    {
+      "token": "world",
+      "count": 1
+    },
+    {
+      "token": "pathbreake",
+      "count": 1
+    },
+    {
+      "token": "research",
+      "count": 1
+    },
+    {
+      "token": "prevent",
+      "count": 1
+    },
+    {
+      "token": "adversary",
+      "count": 1
+    },
+    {
+      "token": "innovation",
+      "count": 1
+    },
+    {
+      "token": "way",
+      "count": 1
+    },
+    {
+      "token": "undermine",
+      "count": 1
+    },
+    {
+      "token": "national",
+      "count": 1
+    },
+    {
+      "token": "security",
+      "count": 1
+    },
+    {
+      "token": "measure",
+      "count": 1
+    },
+    {
+      "token": "address",
+      "count": 1
+    },
+    {
+      "token": "gap",
+      "count": 1
+    },
+    {
+      "token": "couple",
+      "count": 1
+    },
+    {
+      "token": "enhance",
+      "count": 1
+    },
+    {
+      "token": "enforcement",
+      "count": 1
+    },
+    {
+      "token": "recommend",
+      "count": 1
+    },
+    {
+      "token": "policy",
+      "count": 1
+    },
+    {
+      "token": "actions",
+      "count": 1
+    },
+    {
+      "token": "doc",
+      "count": 1
+    },
+    {
+      "token": "develop",
+      "count": 1
+    },
+    {
+      "token": "currently",
+      "count": 1
+    },
+    {
+      "token": "impose",
+      "count": 1
+    },
+    {
+      "token": "major",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "plug loopholes",
+    "complex invention",
+    "close ally",
+    "near monopoly",
+    "critical component",
+    "semiconductor manufacturing pipeline",
+    "new invention",
+    "semiconductor \n manufacturing",
+    "united states",
+    "national \n security",
+    "new measure",
+    "enhance enforcement",
+    "recommend policy actions",
+    "new export control",
+    "united states",
+    "export control",
+    "major system",
+    "semiconductor \n manufacturing"
+  ]
+}

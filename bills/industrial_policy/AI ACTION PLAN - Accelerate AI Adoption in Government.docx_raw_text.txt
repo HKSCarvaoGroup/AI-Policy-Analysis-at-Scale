@@ -1,0 +1,38 @@
+Accelerate AI Adoption in Government
+With AI tools in use, the Federal government can serve the public with far greater
+efficiency and effectiveness. Use cases include accelerating slow and often
+manual internal processes, streamlining public interactions, and many others.
+Taken together, transformative use of AI can help deliver the highly responsive
+government the American people expect and deserve. OMB has already
+advanced AI adoption in government by reducing onerous rules imposed by the
+Biden Administration. Now is the time to build on this success.
+Recommended Policy Actions
+• Formalize the Chief Artificial Intelligence Officer Council (CAIOC) as the
+primary venue for interagency coordination and collaboration on AI
+adoption. Through the CAIOC, initiate strategic coordination and
+collaboration with relevant Federal executive councils, to include: the
+President’s Management Council, Chief Data Officer Council, Chief
+Information Officer Council, Interagency Council on Statistical Policy, Chief
+Human Capital Officer Council, and Federal Privacy Council.
+• Create a talent-exchange program designed to allow rapid details of
+Federal staff to other agencies in need of specialized AI talent (e.g., data
+scientists and software engineers), with input from the Office of Personnel
+Management.
+• Create an AI procurement toolbox managed by the General Services
+Administration (GSA), in coordination with OMB, that facilitates uniformity
+across the Federal enterprise to the greatest extent practicable. This
+system would allow any Federal agency to easily choose among multiple
+models in a manner compliant with relevant privacy, data governance, and
+transparency laws. Agencies should also have ample flexibility to
+customize models to their own ends, as well as to see a catalog of other
+agency AI uses (based on OMB’s pre-existing AI Use Case Inventory).
+• Implement an Advanced Technology Transfer and Capability Sharing
+Program with GSA to quickly transfer advanced AI capabilities and use
+cases between agencies.
+• Mandate that all Federal agencies ensure—to the maximum extent
+practicable—that all employees whose work could benefit from access to
+frontier language models have access to, and appropriate training for,
+such tools.
+• Convene, under the auspices of OMB, a cohort of agencies with High
+Impact Service Providers to pilot and increase the use of AI to improve the
+delivery of services to the public.

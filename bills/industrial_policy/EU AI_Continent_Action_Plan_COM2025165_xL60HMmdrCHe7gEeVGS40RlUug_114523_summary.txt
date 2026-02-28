@@ -1,0 +1,133 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: EU AI_Continent_Action_Plan_COM2025165_xL60HMmdrCHe7gEeVGS40RlUug_114523
+================================================================================
+
+Document Information:
+  Title: EU AI_Continent_Action_Plan_COM2025165_xL60HMmdrCHe7gEeVGS40RlUug_114523
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:57
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 60,826 characters
+Total tokens: 4,506
+Unique tokens: 1,197
+Total phrases: 1,021
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. sector                         (62 occurrences)
+ 2. european                       (55 occurrences)
+ 3. public                         (54 occurrences)
+ 4. support                        (45 occurrences)
+ 5. commission                     (45 occurrences)
+ 6. development                    (39 occurrences)
+ 7. strategy                       (39 occurrences)
+ 8. ensure                         (35 occurrences)
+ 9. innovation                     (35 occurrences)
+10. europe                         (33 occurrences)
+11. factories                      (32 occurrences)
+12. digital                        (31 occurrences)
+13. model                          (29 occurrences)
+14. research                       (29 occurrences)
+15. service                        (28 occurrences)
+16. action                         (27 occurrences)
+17. access                         (27 occurrences)
+18. launch                         (27 occurrences)
+19. key                            (26 occurrences)
+20. member                         (26 occurrences)
+21. need                           (25 occurrences)
+22. apply                          (23 occurrences)
+23. initiative                     (22 occurrences)
+24. solution                       (22 occurrences)
+25. application                    (21 occurrences)
+26. cloud                          (21 occurrences)
+27. high                           (20 occurrences)
+28. facilitate                     (20 occurrences)
+29. talent                         (20 occurrences)
+30. market                         (19 occurrences)
+31. industry                       (19 occurrences)
+32. capacity                       (19 occurrences)
+33. develop                        (18 occurrences)
+34. investment                     (18 occurrences)
+35. adoption                       (18 occurrences)
+36. large                          (18 occurrences)
+37. strategic                      (18 occurrences)
+38. enhance                        (17 occurrences)
+39. resource                       (17 occurrences)
+40. foster                         (17 occurrences)
+41. set                            (16 occurrences)
+42. competitiveness                (16 occurrences)
+43. startup                        (16 occurrences)
+44. infrastructure                 (16 occurrences)
+45. work                           (16 occurrences)
+46. scale                          (16 occurrences)
+47. science                        (16 occurrences)
+48. energy                         (16 occurrences)
+49. union                          (15 occurrences)
+50. quality                        (15 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. european union
+ 2. global leader
+ 3. artificial 
+ intelligence
+ 4. lead ai continent
+ 5. bold action
+ 6. key sector
+ 7. pressing challenge
+ 8. 
+ transformational shift
+ 9. democratic value
+10. cultural diversity
+11. economic growth
+12. fundamental right
+13. swift policy action
+14. high priority
+15. global race
+16. ai landscape
+17. emerge 
+ technology
+18. thrive startup
+19. scaleup ecosystem
+20. sustained investment
+21. model development
+22. broad adoption
+23. national local level
+24. public sector
+25. public sector
+26. public 
+ procurement
+27. european preference
+28. critical sector
+29. competitiveness compass1
+30. distinctive approach
+31. large single market
+32. single set
+33. safety rule
+34. eu value
+35. high quality research
+36. substantial 
+ pool
+37. skilled professional
+38. thriving startup
+39. scaleup scene
+40. solid foundation
+41. datum space
+42. european brand
+43. open innovation
+44. 
+ eu
+45. european network
+46. cut edge supercomputer
+47. ai innovator
+48. research organisation
+49. open environment
+50. access compute resource

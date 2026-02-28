@@ -1,0 +1,133 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: California RTIFICIAL INTELLIGENCE TRAINING DATA TRANSPARENCY
+================================================================================
+
+Document Information:
+  Title: California RTIFICIAL INTELLIGENCE TRAINING DATA TRANSPARENCY
+  Category: civil_human_rights
+  Processed: 2026-01-21 02:35:44
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 6,694 characters
+Total tokens: 345
+Unique tokens: 171
+Total phrases: 68
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. service                        (23 occurrences)
+ 2. dataset                        (17 occurrences)
+ 3. generative                     (16 occurrences)
+ 4. developer                      (12 occurrences)
+ 5. purpose                        (11 occurrences)
+ 6. define                         (8 occurrences)
+ 7. subdivision                    (6 occurrences)
+ 8. development                    (5 occurrences)
+ 9. apply                          (5 occurrences)
+10. modification                   (4 occurrences)
+11. documentation                  (4 occurrences)
+12. train                          (4 occurrences)
+13. synthetic                      (4 occurrences)
+14. point                          (4 occurrences)
+15. type                           (4 occurrences)
+16. code                           (3 occurrences)
+17. training                       (3 occurrences)
+18. high                           (3 occurrences)
+19. substantial                    (3 occurrences)
+20. release                        (3 occurrences)
+21. available                      (3 occurrences)
+22. post                           (3 occurrences)
+23. level                          (3 occurrences)
+24. member                         (3 occurrences)
+25. public                         (3 occurrences)
+26. characteristic                 (3 occurrences)
+27. limit                          (3 occurrences)
+28. description                    (3 occurrences)
+29. label                          (3 occurrences)
+30. security                       (3 occurrences)
+31. add                            (2 occurrences)
+32. commence                       (2 occurrences)
+33. transparency                   (2 occurrences)
+34. ha                             (2 occurrences)
+35. ve                             (2 occurrences)
+36. develop                        (2 occurrences)
+37. state                          (2 occurrences)
+38. agency                         (2 occurrences)
+39. californians                   (2 occurrences)
+40. regardless                     (2 occurrences)
+41. term                           (2 occurrences)
+42. compensation                   (2 occurrences)
+43. internet                       (2 occurrences)
+44. website                        (2 occurrences)
+45. specify                        (2 occurrences)
+46. summary                        (2 occurrences)
+47. follow                         (2 occurrences)
+48. definition                     (2 occurrences)
+49. generate                       (2 occurrences)
+50. substantially                  (2 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. civil code
+ 2. artificial intelligence
+ 3. generative artificial intelligence
+ 4. datum 
+ transparency
+ 5. exist law
+ 6. interagency body
+ 7. comprehensive inventory
+ 8. 
+ time
+ 9. civil code
+10. follow definition
+11. articficial intelligence
+12. physical virtual environment
+13. b developer
+14. artificial intelligence system
+15. section 1799.1a
+16. generative artificial intelligence
+17. artificial intelligence
+18. derive synthetic content
+19. d substantially modifie
+20. substantial modification
+21. new 
+ version
+22. new release
+23. fine tuning
+24. synthetic data generation
+25. seed datum
+26. artificial datum
+27. statistical characteristic
+28. seed datum
+29. fine tuning
+30. substantial 
+ modification
+31. 
+ developer
+32. high level summary
+33. 2 description
+34. intended purpose
+35. 3 number
+36. datum point
+37. general range
+38. estimate figure
+39. dynamic dataset
+40. 4 description
+41. data point
+42. follow definition
+43. datum point
+44. datum point
+45. general characteristic
+46. public 
+ domain
+47. personal information
+48. section 1798.140
+49. aggregate consumer information
+50. section 1798.140

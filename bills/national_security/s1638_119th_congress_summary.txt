@@ -1,0 +1,139 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: s1638_119th_congress
+================================================================================
+
+Document Information:
+  Title: s1638_119th_congress
+  Category: national_security
+  Processed: 2026-01-21 02:36:32
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 4,023 characters
+Total tokens: 213
+Unique tokens: 131
+Total phrases: 59
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. application                    (8 occurrences)
+ 2. country                        (8 occurrences)
+ 3. concern                        (7 occurrences)
+ 4. security                       (6 occurrences)
+ 5. federal                        (5 occurrences)
+ 6. affiliate                      (4 occurrences)
+ 7. contract                       (4 occurrences)
+ 8. commerce                       (4 occurrences)
+ 9. national                       (4 occurrences)
+10. threat                         (4 occurrences)
+11. government                     (4 occurrences)
+12. access                         (4 occurrences)
+13. information                    (4 occurrences)
+14. base                           (3 occurrences)
+15. pose                           (3 occurrences)
+16. committee                      (3 occurrences)
+17. analysis                       (3 occurrences)
+18. risk                           (3 occurrences)
+19. purpose                        (2 occurrences)
+20. deepseek                       (2 occurrences)
+21. service                        (2 occurrences)
+22. high                           (2 occurrences)
+23. flyer                          (2 occurrences)
+24. entity                         (2 occurrences)
+25. support                        (2 occurrences)
+26. consultation                   (2 occurrences)
+27. defense                        (2 occurrences)
+28. case                           (2 occurrences)
+29. relate                         (2 occurrences)
+30. term                           (2 occurrences)
+31. platform                       (2 occurrences)
+32. model                          (2 occurrences)
+33. describe                       (2 occurrences)
+34. contribute                     (2 occurrences)
+35. development                    (2 occurrences)
+36. privacy                        (2 occurrences)
+37. store                          (2 occurrences)
+38. protect                        (1 occurrences)
+39. short                          (1 occurrences)
+40. cite                           (1 occurrences)
+41. protection                     (1 occurrences)
+42. foreign                        (1 occurrences)
+43. adversarial                    (1 occurrences)
+44. carry                          (1 occurrences)
+45. contractor                     (1 occurrences)
+46. active                         (1 occurrences)
+47. successor                      (1 occurrences)
+48. develop                        (1 occurrences)
+49. own                            (1 occurrences)
+50. fulfillment                    (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. united states
+ 2. artificial intelligence application
+ 3. 
+ purpose
+ 4. short title
+ 5. ` ` protection
+ 6. 2 prohibition
+ 7. federal contract
+ 8. federal 
+ contractor
+ 9. active federal contract
+10. deepseek 
+ application
+11. successor application
+12. high flyer
+13. high flyer
+14. 
+ fulfillment
+15. federal agency
+16. b waiver.--the secretary
+17. certain 
+ contract
+18. research purpose
+19. 3 report
+20. national security
+21. ` ` country
+22. united states code
+23. b report
+24. 
+ enactment
+25. armed 
+ services
+26. 
+ committee
+27. national security
+28. large language model
+29. c contents.--the report
+30. censorship law
+31. artificial intelligence application
+32. 2 analysis
+33. potential current use
+34. artificial intelligence platform
+35. graphic processing unit
+36. artificial intelligence model
+37. 4 analysis
+38. united states datum
+39. cloud infrastructure
+40. political entity
+41. 
+ united states
+42. artificial intelligence application
+43. intellectual property
+44. trade 
+ secret
+45. proprietary information
+46. unlawful 
+ advantage
+47. policy decision
+48. 
+ office
+49. federal government
+50. 5 information

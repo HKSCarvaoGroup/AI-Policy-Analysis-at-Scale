@@ -1,8 +1,0 @@
-TF-IDF Matrix Information
-================================================================================
-
-Policy Area: industrial_policy
-Number of Documents: 13
-Vocabulary Size: 1000
-Matrix Shape: (13, 1000)
-Average Similarity: 0.2789

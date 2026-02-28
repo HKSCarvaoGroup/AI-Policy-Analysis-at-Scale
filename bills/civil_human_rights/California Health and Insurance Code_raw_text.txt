@@ -1,0 +1,168 @@
+An act to amend Section 1367.01 of the Health and Safety Code, and to
+amend Section 10123.135 of the Insurance Code, relating to health care
+coverage.
+(k) (1) A health care service plan, including a specialized health care
+service plan that uses an artificial intelligence, algorithm, or other softw are
+tool for the purpose of utilization review or utilization management functions,
+based in whole or in part on medical necessity, or that contracts with or
+otherwise works through an entity that uses an artificial intelligence,
+algorithm, or other software tool for the purpose of utilization review or
+utilization management functions, based in whole or in part on medical
+necessity, shall comply with this section and shall ensure all of the following:
+(A) The artificial intelligence, algorithm, or other softw are tool bases its
+determination on the following information, as applicable:
+(i) An enrollee’s medical or other clinical history.
+(ii) Individual clinical circumstances as presented by the requesting
+provider.
+(iii) Other relevant clinical information contained in the enrollee’s medical
+or other clinical record.
+(B) The artificial intelligence, algorithm, or other softw are tool does not
+base its determination solely on a group dataset.
+(C) The artificial intelligence, algorithm, or other softw are tool’s criteria
+and guidelines complies with this chapter, including, but not limited to,
+Section 1363.5 and applicable state and federal law.
+(D) The artificial intelligence, algorithm, or other softw are tool does not
+supplant health care provider decisionmaking.
+(E) The use of the artificial intelligence, algorithm, or other softw are
+tool does not discriminate, directly or indirectly, against enrollees in violation
+of state or federal law.
+(F) The artificial intelligence, algorithm, or other softw are tool is fairly
+and equitably applied, including in accordance with any applicable
+regulations and guidance issued by the federal Department of Health and
+Human Services.
+(G) The artificial intelligence, algorithm, or other softw are tool is open
+to inspection for audit or compliance reviews by the department pursuant
+to Section 1381 and by the State Department of Health Care Services
+pursuant to applicable state and federal law.
+(H) Disclosures pertaining to the use and oversight of the artificial
+intelligence, algorithm, or other software tool are contained in the written
+policies and procedures, as required by subdivision (b).
+(I) The artificial intelligence, algorithm, or other softw are tool’s
+performance, use, and outcomes are periodically reviewed and revised to
+maximize accuracy and reliability.
+(J) Patient data is not used beyond its intended and stated purpose,
+consistent with the Confidentiality of Medical Information Act (Part 2.6
+(commencing with Section 56) of Division 1 of the Civil Code) and the
+federal Health Insurance Portability and Accountability Act of 1996 (Public
+Law 104-191), as applicable.
+(K) The artificial intelligence, algorithm, or other softw are tool does not
+directly or indirectly cause harm to the enrollee.
+(2) Notwithstanding paragraph (1), the artificial intelligence, algorithm,
+or other software tool shall not deny, delay, or modify health care services
+based, in whole or in part, on medical necessity. A determination of medical
+necessity shall be made only by a licensed physician or a licensed health
+care professional competent to evaluate the specific clinical issues in volved
+in the health care services requested by the provider, as provided in
+subdivision (e), by reviewing and considering the requesting provider’s
+recommendation, the enrollee’s medical or other clinical history, as
+applicable, and individual clinical circumstances.
+(3) For purposes of this subdivision, “artificial intelligence” means an
+engineered or machine-based system that varies in its level of autonomy
+and that can, for explicit or implicit objectives, infer from the input it receives
+how to generate outputs that can influence ph ysical or virtual environments.
+(4) This subdivision shall apply to utilization review or utilization
+management functions that prospectively, retrospectively, or concurrently
+review requests for covered health care services.
+(5) A health care service plan subject to this subdivision shall comply
+with applicable federal rules and guidance issued by the federal Department
+of Health and Human Services regarding the use of artificial intelligence,
+algorithm, or other software tools. The department and the State Department
+of Health Care Services may issue guidance to implement this paragraph
+within one year of the adoption of federal rules or the issuance of guidance
+by the federal Department of Health and Human Services regarding the use
+of artificial intelligence, algorithm, or other softw are tools. Such guidance
+shall not be subject to the Administrative Procedure Act (Chapter 3.5
+(commencing with Section 11340) of Part 1 of Division 3 of Title 2 of the
+Government Code).
+(6) For purposes of implementing this subdivision, the department and
+the State Department of Health Care Services may enter into exclusive or
+nonexclusive contracts, or amend existing contracts, on a bid or negotiated
+basis. Contracts entered into or amended pursuant to this subdivision shall
+be exempt from Chapter 6 (commencing with Section 14825) of Part 5.5
+of Division 3 of Title 2 of the Government Code, Section 19130 of the
+Government Code, and Part 2 (commencing with Section 10100) of Division
+2 of the Public Contract Code, and shall be exempt from the review or
+approval of any division of the Department of General Services.
+(7) This subdivision applies to a Medi-Cal managed care plan only to
+the extent that the State Department of Health Care Services obtains any
+necessary federal approvals, and federal financial participation is not
+otherwise jeopardized.
+(j) (1) A disability insurer, including a specialized health insurer that
+uses an artificial intelligence, algorithm, or other softw are tool for the
+purpose of utilization review or utilization management functions, based in
+whole or in part on medical necessity, or that contracts with or otherwise
+works through an entity that uses an artificial intelligence, algorithm, or
+other software tool for the purpose of utilization review or utilization
+management functions, based in whole or in part on medical necessity, shall
+comply with this section and shall ensure all of the following:
+(A) The artificial intelligence, algorithm, or other softw are tool bases its
+determination on the following information, as applicable:
+(i) An insured’s medical or other clinical history.
+(ii) Individual clinical circumstances as presented by the requesting
+provider.
+(iii) Other relevant clinical information contained in the insured’s medical
+or other clinical record.
+(B) The artificial intelligence, algorithm, or other softw are tool does not
+base its determination solely on a group dataset.
+(C) The artificial intelligence, algorithm, or other softw are tool’s criteria
+and guidelines complies with this chapter and applicable state and federal
+law.
+(D) The artificial intelligence, algorithm, or other softw are tool does not
+supplant health care provider decisionmaking.
+(E) The use of the artificial intelligence, algorithm, or other softw are
+tool does not discriminate, directly or indirectly, against insureds in violation
+of state or federal law.
+(F) The artificial intelligence, algorithm, or other softw are tool is fairly
+and equitably applied, including in accordance with any applicable
+regulations and guidance issued by the federal Department of Health and
+Human Services.
+(G) The artificial intelligence, algorithm, or other softw are tool is open
+to inspection for audit or compliance reviews by the department pursuant
+to applicable state and federal law.
+(H) Disclosures pertaining to the use and oversight of the artificial
+intelligence, algorithm, or other software tool are contained in the written
+policies and procedures, as required by subdivision (b).
+(I) The artificial intelligence, algorithm, or other softw are tool’s
+performance, use, and outcomes are periodically reviewed and revised to
+maximize accuracy and reliability.
+(J) Patient data is not used beyond its intended and stated purpose,
+consistent with the Confidentiality of Medical Information Act (Part 2.6
+(commencing with Section 56) of Division 1 of the Civil Code) and the
+federal Health Insurance Portability and Accountability Act of 1996 (Public
+Law 104-191), as applicable.
+(K) The artificial intelligence, algorithm, or other softw are tool does not
+directly or indirectly cause harm to the insured.
+(2) Notwithstanding paragraph (1), the artificial intelligence, algorithm,
+or other software tool shall not deny, delay, or modify health care services
+based, in whole or in part, on medical necessity. A determination of medical
+necessity shall be made only by a licensed physician or licensed health care
+professional competent to evaluate the specific clinical issues in volved in
+the health care services requested by the provider, as provided in subdivision
+(e), by reviewing and considering the requesting provider’s recommendation,
+the insured’s medical or other clinical history, as applicable, and individual
+clinical circumstances.
+(3) For purposes of this subdivision, “artificial intelligence” means an
+engineered or machine-based system that varies in its level of autonomy
+and that can, for explicit or implicit objectives, infer from the input it receives
+how to generate outputs that can influence ph ysical or virtual environments.
+(4) This subdivision shall apply to utilization review or utilization
+management functions that prospectively, retrospectively, or concurrently
+review requests for covered health care services.
+(5) A disability insurer subject to this subdivision shall comply with
+applicable federal rules and guidance issued by the federal Department of
+Health and Human Services regarding the use of artificial intelligence,
+algorithm, or other software tools. The department may issue guidance to
+implement this paragraph within one year of the adoption of federal rules
+or the issuance of guidance by the federal Department of Health and Human
+Services regarding the use of artificial intelligence, algorithm, or other
+software tools. Such guidance shall not be subject to the Administrative
+Procedure Act (Chapter 3.5 (commencing with Section 11340) of Part 1 of
+Division 3 of Title 2 of the Government Code).
+(6) For purposes of implementing this subdivision, the department may
+enter into exclusive or nonexclusive contracts, or amend existing contracts,
+on a bid or negotiated basis. Contracts entered into or amended pursuant to
+this subdivision shall be exempt from Chapter 6 (commencing with Section
+14825) of Part 5.5 of Division 3 of Title 2 of the Government Code, Section
+19130 of the Government Code, and Part 2 (commencing with Section
+10100) of Division 2 of the Public Contract Code, and shall be exempt from
+the review or approval of any division of the Department of General Services.

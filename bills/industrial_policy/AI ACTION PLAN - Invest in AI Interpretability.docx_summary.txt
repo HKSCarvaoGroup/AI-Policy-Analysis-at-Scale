@@ -1,0 +1,106 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Invest in AI Interpretability.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Invest in AI Interpretability.docx
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:54
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,361 characters
+Total tokens: 103
+Unique tokens: 80
+Total phrases: 26
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. control                        (4 occurrences)
+ 2. security                       (4 occurrences)
+ 3. interpretability               (3 occurrences)
+ 4. robustness                     (3 occurrences)
+ 5. national                       (3 occurrences)
+ 6. breakthrough                   (2 occurrences)
+ 7. high                           (2 occurrences)
+ 8. specific                       (2 occurrences)
+ 9. advanced                       (2 occurrences)
+10. defense                        (2 occurrences)
+11. stake                          (2 occurrences)
+12. fundamental                    (2 occurrences)
+13. research                       (2 occurrences)
+14. caisi                          (2 occurrences)
+15. doc                            (2 occurrences)
+16. nsf                            (2 occurrences)
+17. invest                         (1 occurrences)
+18. today                          (1 occurrences)
+19. inner                          (1 occurrences)
+20. working                        (1 occurrences)
+21. frontier                       (1 occurrences)
+22. poorly                         (1 occurrences)
+23. understand                     (1 occurrences)
+24. technologist                   (1 occurrences)
+25. know                           (1 occurrences)
+26. llms                           (1 occurrences)
+27. work                           (1 occurrences)
+28. level                          (1 occurrences)
+29. explain                        (1 occurrences)
+30. model                          (1 occurrences)
+31. produce                        (1 occurrences)
+32. output                         (1 occurrences)
+33. hard                           (1 occurrences)
+34. predict                        (1 occurrences)
+35. behavior                       (1 occurrences)
+36. lack                           (1 occurrences)
+37. predictability                 (1 occurrences)
+38. turn                           (1 occurrences)
+39. challenge                      (1 occurrences)
+40. application                    (1 occurrences)
+41. life                           (1 occurrences)
+42. well                           (1 occurrences)
+43. able                           (1 occurrences)
+44. full                           (1 occurrences)
+45. potential                      (1 occurrences)
+46. domain                         (1 occurrences)
+47. problem                        (1 occurrences)
+48. recommend                      (1 occurrences)
+49. policy                         (1 occurrences)
+50. actions                        (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. ai interpretability
+ 2. robustness 
+ breakthrough
+ 3. inner working
+ 4. frontier ai system
+ 5. high level
+ 6. specific output
+ 7. specific ai system
+ 8. advanced ai
+ 9. national security
+10. 
+ application
+11. united states
+12. ai system
+13. full potential
+14. fundamental breakthrough
+15. research problem
+16. recommend policy actions
+17. technology development program
+18. ai interpretability
+19. ai control system
+20. adversarial robustness
+21. fundamental advancement
+22. ai interpretability
+23. homeland security
+24. academic partner
+25. u.s. academia
+26. ai 
+ system

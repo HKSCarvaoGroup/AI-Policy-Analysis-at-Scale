@@ -1,0 +1,356 @@
+{
+  "bill_info": {
+    "title": "Maine ChatBot Disclosure Act",
+    "category": "civil_human_rights",
+    "processed_date": "2026-01-21T02:35:47.538870"
+  },
+  "statistics": {
+    "raw_text_length": 1357,
+    "total_tokens": 76,
+    "total_phrases": 16,
+    "unique_tokens": 45
+  },
+  "tokens": [
+    "ensure",
+    "transparency",
+    "consumer",
+    "transactions",
+    "involve",
+    "enact",
+    "people",
+    "state",
+    "maine",
+    "follow",
+    "mrsa",
+    "enact",
+    "read",
+    "communication",
+    "consumer",
+    "disclosure",
+    "chatbot",
+    "engage",
+    "trade",
+    "commerce",
+    "definition",
+    "context",
+    "indicate",
+    "follow",
+    "term",
+    "follow",
+    "meaning",
+    "chatbot",
+    "software",
+    "application",
+    "web",
+    "interface",
+    "computer",
+    "program",
+    "simulate",
+    "human",
+    "conversation",
+    "interaction",
+    "textual",
+    "aural",
+    "communication",
+    "trade",
+    "commerce",
+    "meaning",
+    "disclosure",
+    "chatbot",
+    "engage",
+    "trade",
+    "commerce",
+    "chatbot",
+    "computer",
+    "engage",
+    "trade",
+    "commerce",
+    "consumer",
+    "manner",
+    "mislead",
+    "deceive",
+    "reasonable",
+    "consumer",
+    "believe",
+    "consumer",
+    "engage",
+    "human",
+    "consumer",
+    "notify",
+    "clear",
+    "conspicuous",
+    "manner",
+    "consumer",
+    "engage",
+    "human",
+    "maine",
+    "unfair",
+    "trade",
+    "practices"
+  ],
+  "phrases": [
+    "mrsa c.",
+    "artificial intelligence chatbot",
+    "\n follow term",
+    "follow meaning",
+    "software application",
+    "web interface",
+    "computer program",
+    "human conversation",
+    "b. trade",
+    "require disclosure",
+    "artificial intelligence chatbot",
+    "artificial intelligence chatbot",
+    "\n computer technology",
+    "reasonable consumer",
+    "clear conspicuous manner",
+    "3 violation"
+  ],
+  "token_frequencies": {
+    "consumer": 7,
+    "engage": 5,
+    "trade": 5,
+    "chatbot": 4,
+    "commerce": 4,
+    "follow": 3,
+    "human": 3,
+    "enact": 2,
+    "maine": 2,
+    "communication": 2,
+    "disclosure": 2,
+    "meaning": 2,
+    "computer": 2,
+    "manner": 2,
+    "ensure": 1,
+    "transparency": 1,
+    "transactions": 1,
+    "involve": 1,
+    "people": 1,
+    "state": 1,
+    "mrsa": 1,
+    "read": 1,
+    "definition": 1,
+    "context": 1,
+    "indicate": 1,
+    "term": 1,
+    "software": 1,
+    "application": 1,
+    "web": 1,
+    "interface": 1,
+    "program": 1,
+    "simulate": 1,
+    "conversation": 1,
+    "interaction": 1,
+    "textual": 1,
+    "aural": 1,
+    "mislead": 1,
+    "deceive": 1,
+    "reasonable": 1,
+    "believe": 1,
+    "notify": 1,
+    "clear": 1,
+    "conspicuous": 1,
+    "unfair": 1,
+    "practices": 1
+  },
+  "top_tokens": [
+    {
+      "token": "consumer",
+      "count": 7
+    },
+    {
+      "token": "engage",
+      "count": 5
+    },
+    {
+      "token": "trade",
+      "count": 5
+    },
+    {
+      "token": "chatbot",
+      "count": 4
+    },
+    {
+      "token": "commerce",
+      "count": 4
+    },
+    {
+      "token": "follow",
+      "count": 3
+    },
+    {
+      "token": "human",
+      "count": 3
+    },
+    {
+      "token": "enact",
+      "count": 2
+    },
+    {
+      "token": "maine",
+      "count": 2
+    },
+    {
+      "token": "communication",
+      "count": 2
+    },
+    {
+      "token": "disclosure",
+      "count": 2
+    },
+    {
+      "token": "meaning",
+      "count": 2
+    },
+    {
+      "token": "computer",
+      "count": 2
+    },
+    {
+      "token": "manner",
+      "count": 2
+    },
+    {
+      "token": "ensure",
+      "count": 1
+    },
+    {
+      "token": "transparency",
+      "count": 1
+    },
+    {
+      "token": "transactions",
+      "count": 1
+    },
+    {
+      "token": "involve",
+      "count": 1
+    },
+    {
+      "token": "people",
+      "count": 1
+    },
+    {
+      "token": "state",
+      "count": 1
+    },
+    {
+      "token": "mrsa",
+      "count": 1
+    },
+    {
+      "token": "read",
+      "count": 1
+    },
+    {
+      "token": "definition",
+      "count": 1
+    },
+    {
+      "token": "context",
+      "count": 1
+    },
+    {
+      "token": "indicate",
+      "count": 1
+    },
+    {
+      "token": "term",
+      "count": 1
+    },
+    {
+      "token": "software",
+      "count": 1
+    },
+    {
+      "token": "application",
+      "count": 1
+    },
+    {
+      "token": "web",
+      "count": 1
+    },
+    {
+      "token": "interface",
+      "count": 1
+    },
+    {
+      "token": "program",
+      "count": 1
+    },
+    {
+      "token": "simulate",
+      "count": 1
+    },
+    {
+      "token": "conversation",
+      "count": 1
+    },
+    {
+      "token": "interaction",
+      "count": 1
+    },
+    {
+      "token": "textual",
+      "count": 1
+    },
+    {
+      "token": "aural",
+      "count": 1
+    },
+    {
+      "token": "mislead",
+      "count": 1
+    },
+    {
+      "token": "deceive",
+      "count": 1
+    },
+    {
+      "token": "reasonable",
+      "count": 1
+    },
+    {
+      "token": "believe",
+      "count": 1
+    },
+    {
+      "token": "notify",
+      "count": 1
+    },
+    {
+      "token": "clear",
+      "count": 1
+    },
+    {
+      "token": "conspicuous",
+      "count": 1
+    },
+    {
+      "token": "unfair",
+      "count": 1
+    },
+    {
+      "token": "practices",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "mrsa c.",
+    "artificial intelligence chatbot",
+    "\n follow term",
+    "follow meaning",
+    "software application",
+    "web interface",
+    "computer program",
+    "human conversation",
+    "b. trade",
+    "require disclosure",
+    "artificial intelligence chatbot",
+    "artificial intelligence chatbot",
+    "\n computer technology",
+    "reasonable consumer",
+    "clear conspicuous manner",
+    "3 violation"
+  ]
+}

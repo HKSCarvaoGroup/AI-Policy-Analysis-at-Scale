@@ -1,0 +1,136 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI Diffusion Framework
+================================================================================
+
+Document Information:
+  Title: AI Diffusion Framework
+  Category: national_security
+  Processed: 2026-01-21 02:36:25
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 320,564 characters
+Total tokens: 19,284
+Unique tokens: 2,099
+Total phrases: 4,414
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. control                        (349 occurrences)
+ 2. country                        (330 occurrences)
+ 3. license                        (319 occurrences)
+ 4. model                          (309 occurrences)
+ 5. destination                    (275 occurrences)
+ 6. specify                        (266 occurrences)
+ 7. advanced                       (206 occurrences)
+ 8. exceed                         (196 occurrences)
+ 9. bis                            (190 occurrences)
+10. export                         (186 occurrences)
+11. ear                            (183 occurrences)
+12. software                       (181 occurrences)
+13. note                           (157 occurrences)
+14. commodity                      (157 occurrences)
+15. list                           (150 occurrences)
+16. follow                         (147 occurrences)
+17. exception                      (144 occurrences)
+18. apply                          (141 occurrences)
+19. ghz                            (140 occurrences)
+20. security                       (139 occurrences)
+21. supplement                     (136 occurrences)
+22. veu                            (122 occurrences)
+23. frequency                      (122 occurrences)
+24. entity                         (118 occurrences)
+25. meet                           (117 occurrences)
+26. weight                         (111 occurrences)
+27. performance                    (111 occurrences)
+28. headquarter                    (111 occurrences)
+29. group                          (107 occurrences)
+30. ultimate                       (100 occurrences)
+31. operation                      (99 occurrences)
+32. equipment                      (99 occurrences)
+33. transfer                       (98 occurrences)
+34. parameter                      (97 occurrences)
+35. power                          (95 occurrences)
+36. ic                             (94 occurrences)
+37. reexport                       (91 occurrences)
+38. describe                       (89 occurrences)
+39. application                    (88 occurrences)
+40. design                         (88 occurrences)
+41. great                          (88 occurrences)
+42. foreign                        (87 occurrences)
+43. tpp                            (87 occurrences)
+44. have                           (86 occurrences)
+45. macau                          (83 occurrences)
+46. national                       (81 occurrences)
+47. circuit                        (80 occurrences)
+48. output                         (80 occurrences)
+49. yes                            (79 occurrences)
+50. computing                      (75 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. interim final rule
+ 2. interim final rule
+ 3. commerce department bureau
+ 4. security bis
+ 5. new control
+ 6. artificial intelligence
+ 7. u.s. national security
+ 8. new license exception
+ 9. 
+ data center
+10. advanced computing
+11. national security
+12. secure 
+ ecosystem
+13. responsible diffusion
+14. effective date
+15. 
+ license exception
+16. regulatory action
+17. actual order
+18. foreign destination
+19. previous eligibility
+20. 
+ license exception
+21. supplementary information
+22. export control
+23. global diffusion
+24. large cluster
+25. exist control
+26. advanced computing ic
+27. corresponding .z item
+28. new 
+ control
+29. model weight
+30. u.s. national security
+31. foreign policy interest
+32. et 
+ seq
+33. national security
+34. united 
+ states
+35. manufacturing sector
+36. foundational technology
+37. bis rule
+38. new global requirement
+39. rapidly develop industry
+40. affected stakeholder
+41. compliance 
+ date
+42. date section
+43. stakeholder time
+44. advanced ai model
+45. past decade
+46. ai model
+47. voice recognition
+48. performance 
+ improvement
+49. numerous direct application
+50. ai agent

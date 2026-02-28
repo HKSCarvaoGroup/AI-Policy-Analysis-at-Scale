@@ -1,0 +1,135 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: hr6875_119th_congress
+================================================================================
+
+Document Information:
+  Title: hr6875_119th_congress
+  Category: national_security
+  Processed: 2026-01-21 02:36:32
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 14,813 characters
+Total tokens: 860
+Unique tokens: 313
+Total phrases: 173
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. circuit                        (40 occurrences)
+ 2. export                         (31 occurrences)
+ 3. country                        (30 occurrences)
+ 4. integrated                     (22 occurrences)
+ 5. license                        (21 occurrences)
+ 6. integrate                      (19 occurrences)
+ 7. committee                      (18 occurrences)
+ 8. concern                        (17 occurrences)
+ 9. security                       (13 occurrences)
+10. transfer                       (12 occurrences)
+11. control                        (12 occurrences)
+12. policy                         (12 occurrences)
+13. headquarter                    (12 occurrences)
+14. term                           (11 occurrences)
+15. ultimate                       (10 occurrences)
+16. certification                  (10 occurrences)
+17. performance                    (9 occurrences)
+18. national                       (9 occurrences)
+19. operating                      (9 occurrences)
+20. commerce                       (8 occurrences)
+21. reexport                       (8 occurrences)
+22. republic                       (8 occurrences)
+23. processing                     (8 occurrences)
+24. total                          (8 occurrences)
+25. covered                        (7 occurrences)
+26. number                         (7 occurrences)
+27. trust                          (7 occurrences)
+28. entity                         (7 occurrences)
+29. approve                        (6 occurrences)
+30. coordination                   (6 occurrences)
+31. agency                         (6 occurrences)
+32. locate                         (6 occurrences)
+33. parent                         (6 occurrences)
+34. company                        (6 occurrences)
+35. capability                     (6 occurrences)
+36. production                     (6 occurrences)
+37. appropriate                    (5 occurrences)
+38. people                         (5 occurrences)
+39. classification                 (5 occurrences)
+40. product                        (5 occurrences)
+41. bandwidth                      (5 occurrences)
+42. technical                      (5 occurrences)
+43. support                        (5 occurrences)
+44. joint                          (5 occurrences)
+45. industry                       (4 occurrences)
+46. purpose                        (4 occurrences)
+47. congressional                  (4 occurrences)
+48. list                           (4 occurrences)
+49. china                          (4 occurrences)
+50. describe                       (4 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. certain integrated circuit
+ 2. short title
+ 3. verified exports
+ 4. weaponizable advanced technology
+ 5. 2 license requirement
+ 6. covered integrate circuit
+ 7. 1758a. control
+ 8. covered integrate circuit
+ 9. foreign affairs
+10. 
+ committee
+11. urban affairs
+12. export administration regulations
+13. concern.--the term
+14. ` `
+15. people republic
+16. 
+ hong kong
+17. ` ` b
+18. islamic republic
+19. ` ` d
+20. democratic people republic
+21. russian federation
+22. ` ` f
+23. bolivarian republic
+24. nicolas maduro moros
+25. ` ` ii
+26. certain similar product
+27. ` ` ii
+28. integrated circuit
+29. ` ` ii
+30. 
+ performance density
+31. 
+ performance density
+32. ` ` iv
+33. total dram
+34. 1,400 gigabyte
+35. 1,100 
+ gigabyte
+36. 1,700 gigabyte
+37. national security strategy
+38. technical parameter
+39. operating committee
+40. export policy
+41. majority 
+ vote
+42. integrated circuit
+43. integrated 
+ circuit
+44. cover integrated circuit
+45. data center
+46. export policy.--the term
+47. ` operating committee
+48. export policy
+49. operating 
+ committee
+50. export policy

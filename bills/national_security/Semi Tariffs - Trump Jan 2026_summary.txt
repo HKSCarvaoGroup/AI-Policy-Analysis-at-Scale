@@ -1,0 +1,137 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: Semi Tariffs - Trump Jan 2026
+================================================================================
+
+Document Information:
+  Title: Semi Tariffs - Trump Jan 2026
+  Category: national_security
+  Processed: 2026-01-21 02:36:30
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 19,092 characters
+Total tokens: 1,135
+Unique tokens: 383
+Total phrases: 260
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. semiconductor                  (57 occurrences)
+ 2. proclamation                   (36 occurrences)
+ 3. import                         (33 occurrences)
+ 4. security                       (25 occurrences)
+ 5. national                       (24 occurrences)
+ 6. derivative                     (22 occurrences)
+ 7. action                         (21 occurrences)
+ 8. tariff                         (20 occurrences)
+ 9. manufacturing                  (19 occurrences)
+10. product                        (19 occurrences)
+11. trade                          (15 occurrences)
+12. equipment                      (14 occurrences)
+13. domestic                       (14 occurrences)
+14. appropriate                    (14 occurrences)
+15. impose                         (13 occurrences)
+16. circumstance                   (12 occurrences)
+17. supply                         (12 occurrences)
+18. chain                          (12 occurrences)
+19. duty                           (12 occurrences)
+20. negotiation                    (11 occurrences)
+21. address                        (11 occurrences)
+22. foreign                        (10 occurrences)
+23. necessary                      (9 occurrences)
+24. find                           (8 occurrences)
+25. threat                         (8 occurrences)
+26. center                         (8 occurrences)
+27. application                    (8 occurrences)
+28. certain                        (7 occurrences)
+29. rate                           (7 occurrences)
+30. agreement                      (7 occurrences)
+31. covered                        (7 occurrences)
+32. president                      (7 occurrences)
+33. subject                        (7 occurrences)
+34. applicable                     (7 occurrences)
+35. executive                      (7 occurrences)
+36. products                       (6 occurrences)
+37. chip                           (6 occurrences)
+38. factor                         (6 occurrences)
+39. impair                         (6 occurrences)
+40. sector                         (6 occurrences)
+41. describe                       (6 occurrences)
+42. respect                        (6 occurrences)
+43. law                            (6 occurrences)
+44. quantity                       (5 occurrences)
+45. threaten                       (5 occurrences)
+46. capacity                       (5 occurrences)
+47. defense                        (5 occurrences)
+48. industry                       (5 occurrences)
+49. current                        (5 occurrences)
+50. contribute                     (5 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. semiconductor manufacturing equipment
+ 2. derivative products
+ 3. united states
+ 4. derivative product
+ 5. national 
+ security
+ 6. united states
+ 7. trade expansion act
+ 8. close relation
+ 9. 
+ economic welfare
+10. national security
+11. relevant 
+ factor
+12. 
+ opinion
+13. semiconductor manufacturing equipment
+14. derivative product
+15. united states
+16. national security
+17. united states
+18. present quantity
+19. semiconductor manufacturing equipment
+20. derivative product
+21. national security
+22. united states capacity
+23. advanced lithography
+24. etch tool
+25. derivative product
+26. domestic demand
+27. united states
+28. foreign 
+ source
+29. domestic demand
+30. derivative product
+31. modern defense system
+32. radar communication system
+33. defense system
+34. specialized semiconductor
+35. extreme environment
+36. national security memorandum
+37. 
+ communication sector
+38. broadband 
+ network
+39. telecommunications infrastructure
+40. satellite communication system
+41. energy 
+ sector
+42. smart grid control
+43. converter 
+ system
+44. nuclear reactor
+45. safety system
+46. control system
+47. power management system
+48. medical 
+ sector
+49. imaging system
+50. robotic surgical system

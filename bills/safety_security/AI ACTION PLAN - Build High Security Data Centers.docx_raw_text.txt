@@ -1,0 +1,15 @@
+Build High-Security Data Centers for Military and Intelligence
+Community Usage
+Because AI systems are particularly well-suited to processing raw intelligence
+data today, and because of the vastly expanded capabilities AI systems could
+have in the future, it is likely that AI will be used with some of the U.S.
+government’s most sensitive data. The data centers where these models are
+deployed must be resistant to attacks by the most determined and capable
+nation-state actors.
+Recommended Policy Actions
+• Create new technical standards for high-security AI data centers, led by
+DOD, the IC, NSC, and NIST at DOC, including CAISI, in collaboration
+with industry and, as appropriate, relevant Federally Funded Research
+and Development Centers.
+• Advance agency adoption of classified compute environments to support
+scalable and secure AI workloads.

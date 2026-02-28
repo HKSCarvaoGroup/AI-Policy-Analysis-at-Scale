@@ -1,0 +1,129 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Create Streamlined Permitting for Data Centers.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Create Streamlined Permitting for Data Centers.docx
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:53
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 2,958 characters
+Total tokens: 195
+Unique tokens: 134
+Total phrases: 41
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. center                         (8 occurrences)
+ 2. infrastructure                 (7 occurrences)
+ 3. energy                         (5 occurrences)
+ 4. environmental                  (5 occurrences)
+ 5. agency                         (5 occurrences)
+ 6. build                          (4 occurrences)
+ 7. relevant                       (4 occurrences)
+ 8. expand                         (3 occurrences)
+ 9. clean                          (3 occurrences)
+10. construction                   (3 occurrences)
+11. development                    (3 occurrences)
+12. create                         (2 occurrences)
+13. security                       (2 occurrences)
+14. chip                           (2 occurrences)
+15. power                          (2 occurrences)
+16. america                        (2 occurrences)
+17. permitting                     (2 occurrences)
+18. dominance                      (2 occurrences)
+19. trump                          (2 occurrences)
+20. reform                         (2 occurrences)
+21. national                       (2 occurrences)
+22. policy                         (2 occurrences)
+23. nepa                           (2 occurrences)
+24. federal                        (2 occurrences)
+25. categorical                    (2 occurrences)
+26. exclusions                     (2 occurrences)
+27. significant                    (2 occurrences)
+28. adopt                          (2 occurrences)
+29. water                          (2 occurrences)
+30. ensure                         (2 occurrences)
+31. site                           (2 occurrences)
+32. land                           (2 occurrences)
+33. adversary                      (2 occurrences)
+34. streamlined                    (1 occurrences)
+35. centers                        (1 occurrences)
+36. semiconductor                  (1 occurrences)
+37. manufacturing                  (1 occurrences)
+38. facilities                     (1 occurrences)
+39. guarantee                      (1 occurrences)
+40. like                           (1 occurrences)
+41. general                        (1 occurrences)
+42. purpose                        (1 occurrences)
+43. past                           (1 occurrences)
+44. factory                        (1 occurrences)
+45. produce                        (1 occurrences)
+46. run                            (1 occurrences)
+47. source                         (1 occurrences)
+48. impossible                     (1 occurrences)
+49. speed                          (1 occurrences)
+50. additionally                   (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. data centers
+ 2. semiconductor manufacturing facilities
+ 3. energy 
+ infrastructure
+ 4. general purpose technology
+ 5. new 
+ infrastructure
+ 6. datum center
+ 7. 
+ united states
+ 8. adversarial technology
+ 9. trump administration
+10. unprecedented progress
+11. president trump
+12. 
+ momentum
+13. recommend policy actions
+14. new categorical exclusions
+15. significant effect
+16. 
+ environment
+17. categorical exclusions
+18. relevant agency
+19. maximum efficiency
+20. fast-41 process
+21. 404 permit
+22. data center
+23. development site
+24. clean air act
+25. clean water act
+26. liability 
+ act
+27. federal land
+28. datum center construction
+29. 
+ construction
+30. power generation infrastructure
+31. datum center
+32. significant land portfolio
+33. large scale development
+34. sensitive 
+ input
+35. american product
+36. ai 
+
+ development
+37. foreign adversary information
+38. communication technology
+39. relevant hardware
+40. expand effort
+41. environmental 
+ review

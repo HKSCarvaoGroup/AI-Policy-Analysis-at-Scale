@@ -1,0 +1,133 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Empower American Workers in the Age of AI.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Empower American Workers in the Age of AI.docx
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:53
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 3,940 characters
+Total tokens: 329
+Unique tokens: 200
+Total phrases: 68
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. worker                         (9 occurrences)
+ 2. workforce                      (9 occurrences)
+ 3. skill                          (8 occurrences)
+ 4. help                           (6 occurrences)
+ 5. lead                           (6 occurrences)
+ 6. development                    (6 occurrences)
+ 7. impact                         (6 occurrences)
+ 8. labor                          (6 occurrences)
+ 9. american                       (5 occurrences)
+10. education                      (5 occurrences)
+11. bureau                         (5 occurrences)
+12. market                         (4 occurrences)
+13. drive                          (4 occurrences)
+14. dol                            (4 occurrences)
+15. doc                            (4 occurrences)
+16. displacement                   (4 occurrences)
+17. trump                          (3 occurrences)
+18. industry                       (3 occurrences)
+19. economic                       (3 occurrences)
+20. pilot                          (3 occurrences)
+21. guidance                       (3 occurrences)
+22. clarify                        (3 occurrences)
+23. job                            (3 occurrences)
+24. census                         (3 occurrences)
+25. analysis                       (3 occurrences)
+26. level                          (3 occurrences)
+27. adoption                       (3 occurrences)
+28. rapid                          (3 occurrences)
+29. state                          (3 occurrences)
+30. support                        (2 occurrences)
+31. create                         (2 occurrences)
+32. economy                        (2 occurrences)
+33. deliver                        (2 occurrences)
+34. opportunity                    (2 occurrences)
+35. response                       (2 occurrences)
+36. significant                    (2 occurrences)
+37. future                         (2 occurrences)
+38. literacy                       (2 occurrences)
+39. evaluate                       (2 occurrences)
+40. innovation                     (2 occurrences)
+41. rapidly                        (2 occurrences)
+42. policy                         (2 occurrences)
+43. relevant                       (2 occurrences)
+44. funding                        (2 occurrences)
+45. program                        (2 occurrences)
+46. training                       (2 occurrences)
+47. issue                          (2 occurrences)
+48. eligible                       (2 occurrences)
+49. relate                         (2 occurrences)
+50. sector                         (2 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. empower american workers
+ 2. trump administration
+ 3. worker ai agenda
+ 4. entirely new industry
+ 5. 
+ economy
+ 6. economic opportunity
+ 7. american 
+ worker
+ 8. workforce response
+ 9. trump administration
+10. significant step
+11. artificial intelligence education
+12. american youth
+13. trump administration
+14. priority set
+15. ai literacy
+16. skill development
+17. ai 
+ impact
+18. labor market
+19. new innovation
+20. ai drive economy
+21. recommend policy actions
+22. ai skill development
+23. core objective
+24. ai skill development
+25. relevant program
+26. technical education
+27. issue guidance
+28. ai literacy
+29. internal revenue code
+30. ai widespread impact
+31. applicable situation
+32. tax free reimbursement
+33. ai relate training
+34. private sector investment
+35. ai skill development
+36. american worker
+37. labor statistics
+38. census 
+ bureau
+39. economic analysis
+40. labor market
+41. census bureau
+42. 
+ business trends
+43. outlook survey
+44. ai adoption
+45. job creation
+46. wage effect
+47. labor market
+48. 
+ experience
+49. american worker
+50. census bureau

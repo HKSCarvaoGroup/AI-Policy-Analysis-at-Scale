@@ -1,0 +1,502 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Bolster Critical Infrastructure Cybersecurity.docx",
+    "category": "safety_security",
+    "processed_date": "2026-01-21T02:36:33.683896"
+  },
+  "statistics": {
+    "raw_text_length": 1632,
+    "total_tokens": 128,
+    "total_phrases": 28,
+    "unique_tokens": 95
+  },
+  "tokens": [
+    "bolster",
+    "critical",
+    "infrastructure",
+    "cybersecurity",
+    "advance",
+    "coding",
+    "software",
+    "engineering",
+    "capability",
+    "utility",
+    "tool",
+    "cyber",
+    "offense",
+    "defense",
+    "expand",
+    "maintain",
+    "robust",
+    "defensive",
+    "posture",
+    "especially",
+    "important",
+    "owner",
+    "critical",
+    "infrastructure",
+    "operate",
+    "limited",
+    "financial",
+    "resource",
+    "fortunately",
+    "excellent",
+    "defensive",
+    "tool",
+    "continue",
+    "adoption",
+    "enable",
+    "cyberdefensive",
+    "tool",
+    "provider",
+    "critical",
+    "infrastructure",
+    "stay",
+    "ahead",
+    "emerge",
+    "threat",
+    "cyber",
+    "critical",
+    "infrastructure",
+    "expose",
+    "adversarial",
+    "threat",
+    "safety",
+    "critical",
+    "homeland",
+    "security",
+    "application",
+    "entail",
+    "secure",
+    "design",
+    "robust",
+    "resilient",
+    "instrument",
+    "detect",
+    "performance",
+    "shift",
+    "alert",
+    "potential",
+    "malicious",
+    "activity",
+    "like",
+    "poisoning",
+    "adversarial",
+    "example",
+    "attack",
+    "recommend",
+    "policy",
+    "actions",
+    "information",
+    "sharing",
+    "analysis",
+    "center",
+    "isac",
+    "lead",
+    "dhs",
+    "collaboration",
+    "caisi",
+    "doc",
+    "office",
+    "national",
+    "cyber",
+    "promote",
+    "sharing",
+    "security",
+    "threat",
+    "information",
+    "critical",
+    "infrastructure",
+    "sector",
+    "lead",
+    "dhs",
+    "issue",
+    "maintain",
+    "guidance",
+    "private",
+    "sector",
+    "entity",
+    "remediate",
+    "respond",
+    "specific",
+    "vulnerability",
+    "threat",
+    "ensure",
+    "collaborative",
+    "consolidated",
+    "sharing",
+    "known",
+    "vulnerability",
+    "federal",
+    "agency",
+    "private",
+    "sector",
+    "appropriate",
+    "process",
+    "advantage",
+    "exist",
+    "cyber",
+    "vulnerability",
+    "sharing",
+    "mechanism"
+  ],
+  "phrases": [
+    "critical infrastructure cybersecurity",
+    "ai system",
+    "\n utility",
+    "cyber offense",
+    "critical \n infrastructure",
+    "limited financial resource",
+    "ai system",
+    "excellent defensive tool",
+    "continue adoption",
+    "critical \n infrastructure",
+    "emerge threat",
+    "cyber critical infrastructure",
+    "ai \n system",
+    "adversarial threat",
+    "performance shift",
+    "datum poisoning",
+    "adversarial example attack",
+    "recommend policy actions",
+    "ai information sharing",
+    "analysis center",
+    "ai isac",
+    "private sector entity",
+    "ai specific vulnerability",
+    "collaborative consolidated sharing",
+    "known ai vulnerability",
+    "federal agency",
+    "private sector",
+    "\n process"
+  ],
+  "token_frequencies": {
+    "critical": 6,
+    "infrastructure": 5,
+    "cyber": 4,
+    "threat": 4,
+    "sharing": 4,
+    "tool": 3,
+    "sector": 3,
+    "vulnerability": 3,
+    "maintain": 2,
+    "robust": 2,
+    "defensive": 2,
+    "adversarial": 2,
+    "security": 2,
+    "information": 2,
+    "lead": 2,
+    "dhs": 2,
+    "private": 2,
+    "bolster": 1,
+    "cybersecurity": 1,
+    "advance": 1,
+    "coding": 1,
+    "software": 1,
+    "engineering": 1,
+    "capability": 1,
+    "utility": 1,
+    "offense": 1,
+    "defense": 1,
+    "expand": 1,
+    "posture": 1,
+    "especially": 1,
+    "important": 1,
+    "owner": 1,
+    "operate": 1,
+    "limited": 1,
+    "financial": 1,
+    "resource": 1,
+    "fortunately": 1,
+    "excellent": 1,
+    "continue": 1,
+    "adoption": 1,
+    "enable": 1,
+    "cyberdefensive": 1,
+    "provider": 1,
+    "stay": 1,
+    "ahead": 1,
+    "emerge": 1,
+    "expose": 1,
+    "safety": 1,
+    "homeland": 1,
+    "application": 1,
+    "entail": 1,
+    "secure": 1,
+    "design": 1,
+    "resilient": 1,
+    "instrument": 1,
+    "detect": 1,
+    "performance": 1,
+    "shift": 1,
+    "alert": 1,
+    "potential": 1,
+    "malicious": 1,
+    "activity": 1,
+    "like": 1,
+    "poisoning": 1,
+    "example": 1,
+    "attack": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "analysis": 1,
+    "center": 1,
+    "isac": 1,
+    "collaboration": 1,
+    "caisi": 1,
+    "doc": 1,
+    "office": 1,
+    "national": 1,
+    "promote": 1,
+    "issue": 1,
+    "guidance": 1,
+    "entity": 1,
+    "remediate": 1,
+    "respond": 1,
+    "specific": 1,
+    "ensure": 1,
+    "collaborative": 1,
+    "consolidated": 1,
+    "known": 1,
+    "federal": 1,
+    "agency": 1,
+    "appropriate": 1,
+    "process": 1,
+    "advantage": 1,
+    "exist": 1,
+    "mechanism": 1
+  },
+  "top_tokens": [
+    {
+      "token": "critical",
+      "count": 6
+    },
+    {
+      "token": "infrastructure",
+      "count": 5
+    },
+    {
+      "token": "cyber",
+      "count": 4
+    },
+    {
+      "token": "threat",
+      "count": 4
+    },
+    {
+      "token": "sharing",
+      "count": 4
+    },
+    {
+      "token": "tool",
+      "count": 3
+    },
+    {
+      "token": "sector",
+      "count": 3
+    },
+    {
+      "token": "vulnerability",
+      "count": 3
+    },
+    {
+      "token": "maintain",
+      "count": 2
+    },
+    {
+      "token": "robust",
+      "count": 2
+    },
+    {
+      "token": "defensive",
+      "count": 2
+    },
+    {
+      "token": "adversarial",
+      "count": 2
+    },
+    {
+      "token": "security",
+      "count": 2
+    },
+    {
+      "token": "information",
+      "count": 2
+    },
+    {
+      "token": "lead",
+      "count": 2
+    },
+    {
+      "token": "dhs",
+      "count": 2
+    },
+    {
+      "token": "private",
+      "count": 2
+    },
+    {
+      "token": "bolster",
+      "count": 1
+    },
+    {
+      "token": "cybersecurity",
+      "count": 1
+    },
+    {
+      "token": "advance",
+      "count": 1
+    },
+    {
+      "token": "coding",
+      "count": 1
+    },
+    {
+      "token": "software",
+      "count": 1
+    },
+    {
+      "token": "engineering",
+      "count": 1
+    },
+    {
+      "token": "capability",
+      "count": 1
+    },
+    {
+      "token": "utility",
+      "count": 1
+    },
+    {
+      "token": "offense",
+      "count": 1
+    },
+    {
+      "token": "defense",
+      "count": 1
+    },
+    {
+      "token": "expand",
+      "count": 1
+    },
+    {
+      "token": "posture",
+      "count": 1
+    },
+    {
+      "token": "especially",
+      "count": 1
+    },
+    {
+      "token": "important",
+      "count": 1
+    },
+    {
+      "token": "owner",
+      "count": 1
+    },
+    {
+      "token": "operate",
+      "count": 1
+    },
+    {
+      "token": "limited",
+      "count": 1
+    },
+    {
+      "token": "financial",
+      "count": 1
+    },
+    {
+      "token": "resource",
+      "count": 1
+    },
+    {
+      "token": "fortunately",
+      "count": 1
+    },
+    {
+      "token": "excellent",
+      "count": 1
+    },
+    {
+      "token": "continue",
+      "count": 1
+    },
+    {
+      "token": "adoption",
+      "count": 1
+    },
+    {
+      "token": "enable",
+      "count": 1
+    },
+    {
+      "token": "cyberdefensive",
+      "count": 1
+    },
+    {
+      "token": "provider",
+      "count": 1
+    },
+    {
+      "token": "stay",
+      "count": 1
+    },
+    {
+      "token": "ahead",
+      "count": 1
+    },
+    {
+      "token": "emerge",
+      "count": 1
+    },
+    {
+      "token": "expose",
+      "count": 1
+    },
+    {
+      "token": "safety",
+      "count": 1
+    },
+    {
+      "token": "homeland",
+      "count": 1
+    },
+    {
+      "token": "application",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "critical infrastructure cybersecurity",
+    "ai system",
+    "\n utility",
+    "cyber offense",
+    "critical \n infrastructure",
+    "limited financial resource",
+    "ai system",
+    "excellent defensive tool",
+    "continue adoption",
+    "critical \n infrastructure",
+    "emerge threat",
+    "cyber critical infrastructure",
+    "ai \n system",
+    "adversarial threat",
+    "performance shift",
+    "datum poisoning",
+    "adversarial example attack",
+    "recommend policy actions",
+    "ai information sharing",
+    "analysis center",
+    "ai isac",
+    "private sector entity",
+    "ai specific vulnerability",
+    "collaborative consolidated sharing",
+    "known ai vulnerability",
+    "federal agency",
+    "private sector",
+    "\n process"
+  ]
+}

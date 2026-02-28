@@ -1,0 +1,134 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: EO 14320 American AI Tech Stack
+================================================================================
+
+Document Information:
+  Title: EO 14320 American AI Tech Stack
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:54
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 6,713 characters
+Total tokens: 417
+Unique tokens: 239
+Total phrases: 88
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. export                         (11 occurrences)
+ 2. american                       (11 occurrences)
+ 3. support                        (8 occurrences)
+ 4. program                        (8 occurrences)
+ 5. commerce                       (8 occurrences)
+ 6. proposal                       (8 occurrences)
+ 7. package                        (7 occurrences)
+ 8. law                            (7 occurrences)
+ 9. consultation                   (5 occurrences)
+10. state                          (5 occurrences)
+11. business                       (5 occurrences)
+12. federal                        (5 occurrences)
+13. priority                       (5 occurrences)
+14. stack                          (4 occurrences)
+15. model                          (4 occurrences)
+16. policy                         (4 occurrences)
+17. ostp                           (4 occurrences)
+18. deployment                     (4 occurrences)
+19. public                         (4 occurrences)
+20. edag                           (4 occurrences)
+21. promote                        (3 occurrences)
+22. security                       (3 occurrences)
+23. develop                        (3 occurrences)
+24. industry                       (3 occurrences)
+25. ment                           (3 occurrences)
+26. office                         (3 occurrences)
+27. inclusion                      (3 occurrences)
+28. extent                         (3 occurrences)
+29. specific                       (3 occurrences)
+30. country                        (3 occurrences)
+31. infrastructure                 (3 occurrences)
+32. investment                     (3 occurrences)
+33. tool                           (3 occurrences)
+34. applicable                     (3 occurrences)
+35. financing                      (3 occurrences)
+36. small                          (3 occurrences)
+37. agency                         (3 occurrences)
+38. technical                      (3 occurrences)
+39. purpose                        (2 occurrences)
+40. economic                       (2 occurrences)
+41. national                       (2 occurrences)
+42. global                         (2 occurrences)
+43. competitiveness                (2 occurrences)
+44. lead                           (2 occurrences)
+45. general                        (2 occurrences)
+46. ensure                         (2 occurrences)
+47. standard                       (2 occurrences)
+48. exports                        (2 occurrences)
+49. implement                      (2 occurrences)
+50. development                    (2 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. artificial intelligence
+ 2. foundational technology
+ 3. economic growth
+ 4. national security
+ 5. global 
+ competitiveness
+ 6. united states
+ 7. american ai technology
+ 8. governance model
+ 9. continue technological dominance
+10. american ai industry
+11. 2 policy
+12. united states
+13. american leadership
+14. international dependence
+15. ai 
+ technology
+16. 90 
+ day
+17. industry lead consortium
+18. accelera- 
+ tor
+19. datum center storage
+20. cloud service
+21. 
+ description
+22. united states
+23. b data pipeline
+24. labeling system
+25. c ai model
+26. d measure
+27. ai model
+28. e ai application
+29. specific use case
+30. e.g. software engineering
+31. specific target country
+32. regional bloc
+33. business operational model
+34. high 
+ level
+35. data center
+36. ate infrastructure
+37. iv detail
+38. federal incentive
+39. support mechanism
+40. end user policy
+41. united states code
+42. relevant guidance
+43. rolling basis
+44. submit proposal
+45. 
+ secretary
+46. priority access
+47. applicable law
+48. federal financing tools
+49. presidential memorandum
+50. championing american business

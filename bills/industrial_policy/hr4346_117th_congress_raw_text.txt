@@ -1,0 +1,1487 @@
+Making appropriations for Legislative Branch for the fiscal year ending
+September 30, 2022, and for other purposes.
+
+DIVISION A--CHIPS ACT OF 2022
+SEC. 101. SHORT TITLE.
+This division may be cited as the ``CHIPS Act of 2022''.
+SEC. 102. CREATING HELPFUL INCENTIVES TO PRODUCE SEMICONDUCTORS
+(CHIPS) FOR AMERICA FUND.
+(a) CHIPS for America Fund.--
+(1) Establishment.--There is established in the Treasury of the
+United States a fund to be known as the ``Creating Helpful
+Incentives to Produce Semiconductors (CHIPS) for America Fund''
+(referred to in this subsection as the ``Fund'') for the Secretary
+of Commerce to carry out sections 9902, 9904, and 9906 of the
+William M. (Mac) Thornberry National Defense Authorization Act for
+Fiscal Year 2021 (15 U.S.C. 4652, 4654, and 4656; Public Law 116-
+283). Amounts in the Fund to carry out sections 9904 and 9906 of
+Public Law 116-283 shall be transferred to and merged with accounts
+within the Department of Commerce to be used for such purposes,
+except that amounts transferred to carry out section 9904 of Public
+Law 116-283 shall remain available until September 30, 2025.
+(2) Appropriation.--
+(A) In addition to amounts otherwise available for such
+purposes, there is appropriated to the Fund established in
+subsection (a)(1), out of amounts in the Treasury not otherwise
+appropriated--
+(i) for fiscal year 2022, $24,000,000,000, to remain
+available until expended, of which $19,000,000,000 shall be
+for section 9902 of Public Law 116-283, $2,000,000,000
+shall be for subsection (c) of section 9906 of Public Law
+116-283, $2,500,000,000 shall be for subsection (d) of
+section 9906 of Public Law 116-283, and $500,000,000 shall
+be for subsections (e) and (f) of section 9906 of Public
+Law 116-283;
+(ii) for fiscal year 2023, $7,000,000,000 to remain
+available until expended, of which $5,000,000,000 shall be
+for section 9902 of Public Law 116-283 and $2,000,000,000
+shall be for subsections (c), (d), (e), and (f) of section
+9906 of Public Law 116-283;
+(iii) for fiscal year 2024, $6,300,000,000, to remain
+available until expended, of which $5,000,000,000 shall be
+for section 9902 of Public Law 116-283 and $1,300,000,000
+shall be for subsections (c), (d), (e), and (f) of section
+9906 of Public Law 116-283;
+(iv) for fiscal year 2025, $6,100,000,000, to remain
+available until expended, of which $5,000,000,000 shall be
+for section 9902 of Public Law 116-283 and $1,100,000,000
+shall be for subsections (c), (d), (e), and (f) of section
+9906 of Public Law 116-283; and
+(v) for fiscal year 2026, $6,600,000,000, to remain
+available until expended, of which $5,000,000,000 shall be
+for section 9902 of Public Law 116- 283 and $1,600,000,000
+shall be for subsections (c), (d), (e), and (f) of section
+9906 of Public Law 116-283.
+(B) Direct loans and loan guarantees.--The Secretary of
+Commerce may use--
+(i) up to $6,000,000,000 of the amounts made available
+for fiscal year 2022 for section 9902 of Public Law 116-283
+for the cost of direct loans and loan guarantees, as
+authorized by section 9902 of Public Law 116-283, provided
+that--
+(I) such costs, including the cost of modifying
+such loans and loan guarantees shall be as defined in
+section 502 of the Congressional Budget Act of 1974;
+and
+(II) these funds are available to subsidize gross
+obligations for the principal amount of direct loans
+and total loan principal, any part of which is to be
+guaranteed, not to exceed $75,000,000,000;
+(ii) up to 2 percent of the amounts made available in
+each fiscal year for salaries and expenses, administration,
+and oversight purposes to carry out sections 9902 and 9906
+of Public Law 116-283, of which $5,000,000 in each of
+fiscal years 2022 through 2026 shall be transferred to the
+Office of Inspector General of the Department of Commerce
+to oversee expenditures from the Fund; and
+(iii) up to $2,300,000 of the amounts made available in
+fiscal year 2022 to carry out section 9904 of Public Law
+116-283.
+(3) Assistance for mature technology nodes.--Of the amount
+available in fiscal year 2022 to implement section 9902 of the
+William M. (Mac) Thornberry National Defense Authorization Act for
+Fiscal Year 2021 (15 U.S.C. 4652), $2,000,000,000 shall be to
+provide Federal financial assistance to covered entities to
+incentivize investment in facilities and equipment in the United
+States for the fabrication, assembly, testing, or packaging of
+semiconductors at mature technology nodes under subsection (e) of
+that section, as added by section 103 of this Act.
+(4) Allocation authority.--
+(A) Submission of cost estimates.--The President shall
+submit to Congress detailed account, program, and project
+allocations of the full amount made available under subsection
+(a)(2)--
+(i) for fiscal years 2022 and 2023, not later than 60
+days after the date of enactment of this Act; and
+(ii) for each subsequent fiscal year through 2026, as
+part of the annual budget submission of the President under
+section 1105(a) of title 31, United States Code.
+(B) Alternate allocation.--
+(i) In general.--The Committees on Appropriations of
+the House of Representatives and the Senate may provide for
+alternate allocation of amounts made available under
+subsection (a)(2), including by account, program, and
+project.
+(ii) Allocation by president.--
+(I) No alternate allocations.--If Congress has not
+enacted legislation establishing alternate allocations,
+including by account, program, and project, by the date
+on which the Act making full-year appropriations for
+the Departments of Commerce and Justice, Science, and
+Related Agencies for the applicable fiscal year is
+enacted into law, only then shall amounts made
+available under subsection (a)(2) be allocated by the
+President or apportioned or allotted by account,
+program, and project pursuant to title 31, United
+States Code.
+(II) Insufficient alternate allocation.--If
+Congress enacts legislation establishing alternate
+allocations, including by account, program, and
+project, for amounts made available under subsection
+(a)(2) that are less than the full amount appropriated
+under that subsection, the difference between the
+amount appropriated and the alternate allocation shall
+be allocated by the President and apportioned and
+allotted by account, program, and project pursuant to
+title 31, United States Code.
+(b) CHIPS for America Defense Fund.--
+(1) Establishment.--There is established in the Treasury of the
+United States a fund to be known as the ``Creating Helpful
+Incentives to Produce Semiconductors (CHIPS) for America Defense
+Fund'' (referred to in this subsection as the ``Fund'') to provide
+for those requirements that are necessary to carry out section
+9903(b) of the William M. (Mac) Thornberry National Defense
+Authorization Act for Fiscal Year 2021 (15 U.S.C. 4653(b)). Amounts
+in the Fund shall be transferred to and merged with accounts within
+the Department of Defense to be used for such purposes. Amounts in
+the Fund or transferred to and merged with accounts within the
+Department of Defense may not be used for construction of
+facilities.
+(2) Appropriation.--In addition to amounts otherwise available
+for such purposes, there is appropriated to the Fund established in
+subsection (b)(1), out of amounts in the Treasury not otherwise
+appropriated--
+(A) for fiscal year 2023, $400,000,000, to remain available
+until September 30, 2023;
+(B) for fiscal year 2024, $400,000,000, to remain available
+until September 30, 2024;
+(C) for fiscal year 2025, $400,000,000, to remain available
+until September 30, 2025;
+(D) for fiscal year 2026, $400,000,000, to remain available
+until September 30, 2026; and
+(E) for fiscal year 2027, $400,000,000, to remain available
+until September 30, 2027.
+(3) Allocation authority.--
+(A) Submission of cost estimates.--The President shall
+submit to Congress detailed account, program element, and
+project allocations of the full amount made available under
+subsection (b)(2)--
+(i) for fiscal year 2023, not later than 60 days after
+the date of enactment of this Act; and
+(ii) for each subsequent fiscal year through 2027, as
+part of the annual budget submission of the President under
+section 1105(a) of title 31, United States Code.
+(B) Alternate allocation.--
+(i) In general.--The Committees on Appropriations of
+the House of Representatives and the Senate may provide for
+alternate allocation of amounts made available under
+subsection (b)(2), including by account, program element,
+and project.
+(ii) Allocation by president.--
+(I) No alternate allocations.--If Congress has not
+enacted legislation establishing alternate allocations,
+including by account, program element, and project, by
+the date on which the Act making full-year
+appropriations for the Department of Defense for the
+applicable fiscal year is enacted into law, only then
+shall amounts made available under subsection (b)(2) be
+allocated by the President or apportioned or allotted
+by account, program element, and project pursuant to
+title 31, United States Code.
+(II) Insufficient alternate allocation.--If
+Congress enacts legislation establishing alternate
+allocations, including by account, program element, and
+project, for amounts made available under subsection
+(b)(2) that are less than the full amount appropriated
+under that subsection, the difference between the
+amount appropriated and the alternate allocation shall
+be allocated by the President and apportioned and
+allotted by account, program element, and project
+pursuant to title 31, United States Code.
+(c) CHIPS for America International Technology Security and
+Innovation Fund.--
+(1) Establishment.--There is established in the Treasury of the
+United States a fund to be known as the ``Creating Helpful
+Incentives to Produce Semiconductors (CHIPS) for America
+International Technology Security and Innovation Fund'' (referred
+to in this subsection as the ``Fund'') to provide for international
+information and communications technology security and
+semiconductor supply chain activities, including to support the
+development and adoption of secure and trusted telecommunications
+technologies, secure semiconductors, secure semiconductors supply
+chains, and other emerging technologies and to carry out sections
+9905 and 9202(a)(2) of the William M. (Mac) Thornberry National
+Defense Authorization Act for Fiscal Year 2021 (15 U.S.C. 4655 and
+47 U.S.C. 906(a)(2)), as appropriate. Amounts in the Fund shall be
+transferred by the Secretary of State to accounts within the
+Department of State, the United States Agency for International
+Development, the Export-Import Bank, and the United States
+International Development Finance Corporation, as appropriate, to
+be used for such purposes and under the terms and conditions of the
+account to which transferred.
+(2) Appropriation.--
+(A) In addition to amounts otherwise available for such
+purposes, there is appropriated to the Fund established in
+subsection (c)(1), out of amounts in the Treasury not otherwise
+appropriated--
+(i) for fiscal year 2023, $100,000,000, to remain
+available until September 30, 2027;
+(ii) for fiscal year 2024, $100,000,000, to remain
+available until September 30, 2028;
+(iii) for fiscal year 2025, $100,000,000, to remain
+available until September 30, 2029;
+(iv) for fiscal year 2026, $100,000,000, to remain
+available until September 30, 2030; and
+(v) for fiscal year 2027, $100,000,000, to remain
+available until September 30, 2031.
+(B) Use.--In carrying out this subsection, the Secretary of
+State may use up to $5,000,000 of the amounts made available in
+each fiscal year for the Fund for salaries and expenses,
+administration, and oversight purposes, of which $500,000 in
+each of fiscal years 2023 through 2027 shall be transferred to
+the Office of Inspector General of the Department of State to
+oversee expenditures under the Fund.
+(3) Allocation authority.--
+(A) Submission of cost estimates.--The President shall
+submit to Congress detailed account, program, project, and
+activity allocations of the full amount made available under
+subsection (c)(2)--
+(i) for fiscal year 2023, not later than 90 days after
+the date of enactment of this Act; and
+(ii) for each subsequent fiscal year through 2027, as
+part of the annual budget submission of the President under
+section 1105(a) of title 31, United States Code.
+(B) Alternate allocation.--
+(i) In general.--The Committees on Appropriations of
+the House of Representatives and the Senate may provide for
+alternate allocation of amounts made available under
+subsection (c)(2), including by account, program, project,
+and activity.
+(ii) Allocation by president.--
+(I) No alternate allocations.--If Congress has not
+enacted legislation establishing alternate allocations,
+including by account, program, project, and activity,
+by the date on which the Act making full-year
+appropriations for the Department of State, Foreign
+Operations, and Related Programs for the applicable
+fiscal year is enacted into law, only then shall
+amounts made available under subsection (c)(2) be
+allocated by the President or apportioned or allotted
+by account, program, project, and activity pursuant to
+title 31, United States Code.
+(II) Insufficient alternate allocation.--If
+Congress enacts legislation establishing alternate
+allocations, including by account, program, project,
+and activity, for amounts made available under
+subsection (c)(2) that are less than the full amount
+appropriated under that subsection, the difference
+between the amount appropriated and the alternate
+allocation shall be allocated by the President and
+apportioned and allotted by account, program, project,
+and activity pursuant to title 31, United States Code.
+(d) Creating Helpful Incentives to Produce Semiconductors (CHIPS)
+for America Workforce and Education Fund.--
+(1) Establishment.--There is established in the Treasury of the
+United States a fund to be known as the ``Creating Helpful
+Incentives to Produce Semiconductors (CHIPS) for America Workforce
+and Education Fund'' (referred to in this subsection as the
+``Fund'') for the National Science Foundation for microelectronics
+workforce development activities to meet the requirements under
+section 9906 of the William M. (Mac) Thornberry National Defense
+Authorization Act for Fiscal Year 2021 (15 U.S.C. 4656).
+(2) Appropriation.--In addition to amounts otherwise available
+for such purposes, there is appropriated to the Fund established in
+subsection (d)(1), out of amounts in the Treasury not otherwise
+appropriated--
+(A) for fiscal year 2023, $25,000,000, to remain available
+until expended;
+(B) for fiscal year 2024, $25,000,000, to remain available
+until expended;
+(C) for fiscal year 2025, $50,000,000, to remain available
+until expended;
+(D) for fiscal year 2026, $50,000,000, to remain available
+until expended; and
+(E) for fiscal year 2027, $50,000,000, to remain available
+until expended.
+(3) Allocation authority.--
+(A) Submission of cost estimates.--The President shall
+submit to Congress detailed account, program, and project
+allocations of the full amount made available under paragraph
+(2)--
+(i) for fiscal year 2023, not later than 60 days after
+the date of enactment of this Act; and
+(ii) for each subsequent fiscal year through 2027, as
+part of the annual budget submission of the President under
+section 1105(a) of title 31, United States Code.
+(B) Alternate allocation.--
+(i) In general.--The Committees on Appropriations of
+the House of Representatives and the Senate may provide for
+alternate allocation of amounts made available under
+paragraph (2), including by account, program, and project.
+(ii) Allocation by president.--
+(I) No alternate allocations.--If Congress has not
+enacted legislation establishing alternate allocations,
+including by account, program, and project, by the date
+on which the Act making full-year appropriations for
+the Departments of Commerce and Justice, Science, and
+Related Agencies for the applicable fiscal year is
+enacted into law, only then shall amounts made
+available under subsection (d)(2) be allocated by the
+President or apportioned or allotted by account,
+program, and project pursuant to title 31, United
+States Code.
+(II) Insufficient alternate allocation.--If
+Congress enacts legislation establishing alternate
+allocations, including by account, program, and
+project, for amounts made available under subsection
+(d)(2) that are less than the full amount appropriated
+under that subsection, the difference between the
+amount appropriated and the alternate allocation shall
+be allocated by the President and apportioned and
+allotted by account, program, and project pursuant to
+title 31, United States Code.
+(e) Sequestration.--Section 255(g)(1)(A) of the Balanced Budget and
+Emergency Deficit Control Act of 1985 (2 U.S.C. 905(g)(1)(A)) is
+amended by inserting after ``Continuing Fund, Southwestern Power
+Administration (89-5649-0-2-271).'' the following:
+``Creating Helpful Incentives to Produce Semiconductors
+(CHIPS) for America Fund.
+``Creating Helpful Incentives to Produce Semiconductors
+(CHIPS) for America Defense Fund.
+``Creating Helpful Incentives to Produce Semiconductors
+(CHIPS) for America International Technology Security and
+Innovation Fund.
+``Creating Helpful Incentives to Produce Semiconductors
+(CHIPS) for America Workforce and Education Fund''.
+(f) Budgetary Effects.--
+(1) Statutory paygo scorecards.--The budgetary effects of this
+section shall not be entered on either PAYGO scorecard maintained
+pursuant to section 4(d) of the Statutory Pay-As-You-Go Act of 2010
+(2 U.S.C. 933(d)).
+(2) Senate paygo scorecards.--The budgetary effects of this
+section shall not be entered on any PAYGO scorecard maintained for
+purposes of section 4106 of H. Con. Res. 71 (115th Congress).
+(3) Classification of budgetary effects.--Notwithstanding Rule
+3 of the Budget Scorekeeping Guidelines set forth in the joint
+explanatory statement of the committee of conference accompanying
+Conference Report 105-217 and section 250(c)(8) of the Balanced
+Budget and Emergency Deficit Control Act of 1985, the budgetary
+effects of this section shall not be estimated--
+(A) for purposes of section 251 of such Act;
+(B) for purposes of an allocation to the Committee on
+Appropriations pursuant to section 302(a) of the Congressional
+Budget Act of 1974; and
+(C) for purposes of paragraph (4)(C) of section 3 of the
+Statutory Pay-As-You-Go Act of 2010 as being included in an
+appropriation Act.
+(g) Limitation on Using Amounts for Stock Buybacks or the Payment
+of Dividends.--
+(1) In general.--A person receiving amounts appropriated under
+this section or from a covered fund may not use such amounts, as
+determined using the criteria for eligible uses of amounts under
+sections 9902(a)(4) and 9905(a)(4) of the William M. (Mac)
+Thornberry National Defense Authorization Act for Fiscal Year 2021
+(15 U.S.C. 4652(a)(4), 15 U.S.C. 4655(a)(4)), the activities under
+section 9903(b) of such Act (15 U.S.C. 4653(b)), and the functions
+under 9906(c)(2) of such Act (15 U.S.C. 4656(c)(2)) --
+(A) to purchase an equity security that is listed on a
+national securities exchange of such person or any parent
+company of such person; or
+(B) to pay dividends or make other capital distributions
+with respect to the common stock (or equivalent interest) of
+the person.
+(2) Covered fund.--In this subsection, the term ``covered
+fund'' means--
+(A) the Creating Helpful Incentives to Produce
+Semiconductors (CHIPS) for America Fund;
+(B) the Creating Helpful Incentives to Produce
+Semiconductors (CHIPS) for America Defense Fund;
+(C) the Creating Helpful Incentives to Produce
+Semiconductors (CHIPS) for America International Technology
+Security and Innovation Fund; and
+(D) the Creating Helpful Incentives to Produce
+Semiconductors (CHIPS) for America Workforce and Education
+Fund.
+SEC. 103. SEMICONDUCTOR INCENTIVES.
+(a) Definitions.--Section 9901 of the William M. (Mac) Thornberry
+National Defense Authorization Act for Fiscal Year 2021 (15 U.S.C.
+4651) is amended--
+(1) in paragraph (2)--
+(A) by striking ``a private entity, a consortium of private
+entities, or a consortium of public and private entities'' and
+inserting ``a nonprofit entity, a private entity, a consortium
+of private entities, or a consortium of nonprofit, public, and
+private entities'';
+(B) by inserting ``production,'' before ``or research and
+development''; and
+(C) by striking ``of semiconductors.'' and inserting ``of
+semiconductors, materials used to manufacture semiconductors,
+or semiconductor manufacturing equipment.'';
+(2) by redesignating paragraphs (5), (6), (7), (8), and (9) as
+paragraphs (6), (8), (9), (12), and (13), respectively;
+(3) by inserting after paragraph (4), the following:
+``(5) The term `critical manufacturing industry'--
+``(A) means an industry, industry group, or a set of
+related industries or related industry groups--
+``(i) assigned a North American Industry Classification
+System code beginning with 31, 32, or 33; and
+``(ii) for which the applicable industry group or
+groups in the North American Industry Classification System
+code cumulatively--
+``(I) manufacture primary products and parts, the
+sum of which account for not less than 5 percent of the
+manufacturing value added by industry gross domestic
+product of the United States; and
+``(II) employ individuals for primary products and
+parts manufacturing activities that, combined, account
+for not less than 5 percent of manufacturing employment
+in the United States; and
+``(B) may include any other manufacturing industry
+designated by the Secretary based on the relevance of the
+manufacturing industry to the national and economic security of
+the United States, including the impacts of job losses.''; and
+(4) by inserting after paragraph (6), as so redesignated, the
+following:
+``(7) The term `foreign country of concern' means--
+``(A) a country that is a covered nation (as defined in
+section 4872(d) of title 10 United States Code); and
+``(B) any country that the Secretary, in consultation with
+the Secretary of Defense, the Secretary of State, and the
+Director of National Intelligence, determines to be engaged in
+conduct that is detrimental to the national security or foreign
+policy of the United States.''; and
+(5) by inserting after paragraph (9), as so redesignated, the
+following:
+``(10) The term `mature technology node' has the meaning given
+the term by the Secretary.
+``(11) The term `nonprofit entity' means an entity described in
+section 501(c)(3) of the Internal Revenue Code of 1986 and exempt
+from taxation under section 501(a) of such Code.''.
+(b) Semiconductor Program.--Section 9902 of the William M. (Mac)
+Thornberry National Defense Authorization Act for Fiscal Year 2021 (15
+U.S.C. 4652) is amended--
+(1) in subsection (a)(1)--
+(A) by striking ``for semiconductor fabrication'' and
+inserting ``for the fabrication'';
+(B) by inserting ``production,'' before ``or research and
+development''; and
+(C) by striking the period at the end and inserting ``of
+semiconductors, materials used to manufacture semiconductors,
+or semiconductor manufacturing equipment.''; and
+(2) in subsection (a)(2)--
+(A) in subparagraph (B)(i), by striking ``; and'' at the
+end;
+(B) in subparagraph (B)(ii)--
+(i) in subclause (III), by striking ``and'' at the end;
+(ii) in subclause (IV), by striking the period at the
+end and inserting a semicolon; and
+(iii) by adding at the end the following:
+``(V) determined--
+``(aa) the type of semiconductor technology,
+equipment, materials, or research and development
+the covered entity will produce at the facility
+described in clause (i); and
+``(bb) the customers, or categories of
+customers, to which the covered entity plans to
+sell the semiconductor technology, equipment,
+materials, or research and development described in
+item (aa); and
+``(VI) documented, to the extent practicable,
+workforce needs and developed a strategy to meet such
+workforce needs consistent with the commitments
+described in subclauses (II) and (III);''; and
+(C) by inserting after subparagraph (B)(ii) the following--
+``(iii) with respect to the project described in clause
+(i), the covered entity has an executable plan to identify
+and mitigate relevant semiconductor supply chain security
+risks, such as risks associated with access, availability,
+confidentiality, integrity, and a lack of geographic
+diversification in the covered entity's supply chain; and
+``(iv) with respect to any project for the production,
+assembly, or packaging of semiconductors, the covered
+entity has implemented policies and procedures to combat
+cloning, counterfeiting, and relabeling of semiconductors,
+as applicable.'';
+(D) in subparagraph (C)--
+(i) in clause (i)--
+(I) in subclause (II), by striking ``is in the
+interest of the United States'' and inserting ``is in
+the economic and national security interests of the
+United States''; and
+(II) in subclause (III), by striking ``and'' at the
+end;
+(ii) in clause (ii)(IV), by striking ``and'' at the
+end;
+(iii) by redesignating clause (iii) as clause (v); and
+(iv) by inserting after clause (ii) the following:
+``(iii) the Secretary shall consider the type of
+semiconductor technology produced by the covered entity and
+whether that semiconductor technology advances the economic
+and national security interests of the United States;
+``(iv) the Secretary may not approve an application,
+unless the covered entity provides a plan that does not use
+Federal financial assistance to assist efforts to
+physically relocate existing facility infrastructure to
+another jurisdiction within the United States, unless the
+project is in the interest of the United States; and'';
+(E) by redesignating subparagraph (D) as subparagraph (E);
+and
+(F) by inserting after subparagraph (C) the following:
+``(D) Priority.--In awarding Federal financial assistance
+to covered entities under this subsection, the Secretary
+shall--
+``(i) give priority to ensuring that a covered entity
+receiving financial assistance will--
+``(I) manufacture semiconductors necessary to
+address gaps and vulnerabilities in the domestic supply
+chain across a diverse range of technology and process
+nodes; and
+``(II) provide a secure supply of semiconductors
+necessary for the national security, manufacturing,
+critical infrastructure, and technology leadership of
+the United States and other essential elements of the
+economy of the United States; and
+``(ii) ensure that the assistance is awarded to covered
+entities for both advanced and mature technology nodes to
+meet the priorities described in clause (i).'';
+(3) in subsection (a)(4)(A), by striking ``used for
+semiconductors'' and inserting ``used for the purposes'';
+(4) in subsection (a)(5)--
+(A) in subparagraph (A), by striking ``major'';
+(B) in subparagraph (D), by striking ``major''; and
+(C) in subparagraph (E)(i), by striking ``major'';
+(5) by inserting after subsection (a)(5) the following:
+``(6) Expansion clawback.--
+``(A) Definition of legacy semiconductor.--
+``(i) In general.--In this paragraph, the term `legacy
+semiconductor'--
+``(I) includes--
+``(aa) a semiconductor technology that is of
+the 28 nanometer generation or older for logic;
+``(bb) with respect to memory technology,
+analog technology, packaging technology, and any
+other relevant technology, any legacy generation of
+semiconductor technology relative to the generation
+described in item (aa), as determined by the
+Secretary, in consultation with the Secretary of
+Defense and the Director of National Intelligence;
+and
+``(cc) any additional semiconductor technology
+identified by the Secretary in a public notice
+issued under clause (ii); and
+``(II) does not include a semiconductor that is
+critical to national security, as determined by the
+Secretary, in consultation with the Secretary of
+Defense and the Director of National Intelligence.
+``(ii) Updates.--Not later than 2 years after the date
+of enactment of the CHIPS Act of 2022, and not less
+frequently than once every 2 years thereafter for the 8-
+year period after the last award under this section is
+made, the Secretary, after public notice and an opportunity
+for comment and if applicable and necessary, shall issue a
+public notice identifying any additional semiconductor
+technology included in the meaning of the term `legacy
+semiconductor' under clause (i).
+``(iii) Functions of the secretary.--The functions of
+the Secretary under this paragraph shall not be subject to
+sections 551, 553 through 559, and 701 through 706 of title
+5, United States Code.
+``(iv) Consultation.--In carrying out clause (ii), the
+Secretary shall consult with the Director of National
+Intelligence and the Secretary of Defense.
+``(v) Considerations.--In carrying out clause (ii), the
+Secretary shall consider--
+``(I) state-of-the-art semiconductor technologies
+in the United States and internationally, including in
+foreign countries of concern; and
+``(II) consistency with export controls relating to
+semiconductors.
+``(B) Definition of semiconductor manufacturing.--In this
+paragraph, the term `semiconductor manufacturing'--
+``(i) has the meaning given the term by the Secretary,
+in consultation with the Secretary of Defense and the
+Director of National Intelligence; and
+``(ii) includes front-end semiconductor fabrication.
+``(C) Required agreement.--
+``(i) In general.--On or before the date on which the
+Secretary awards Federal financial assistance to a covered
+entity under this section, the covered entity shall enter
+into an agreement with the Secretary specifying that,
+during the 10-year period beginning on the date of the
+award, subject to clause (ii), the covered entity may not
+engage in any significant transaction, as defined in the
+agreement, involving the material expansion of
+semiconductor manufacturing capacity in the People's
+Republic of China or any other foreign country of concern.
+``(ii) Exceptions.--The prohibition in the agreement
+required under clause (i) shall not apply to--
+``(I) existing facilities or equipment of a covered
+entity for manufacturing legacy semiconductors; or
+``(II) significant transactions involving the
+material expansion of semiconductor manufacturing
+capacity that--
+``(aa) produces legacy semiconductors; and
+``(bb) predominately serves the market of a
+foreign country of concern.
+``(iii) Affiliated group.--For the purpose of applying
+the requirements in an agreement required under clause (i),
+a covered entity shall include the covered entity receiving
+financial assistance under this section, as well as any
+member of the covered entity's affiliated group under
+section 1504(a) of the Internal Revenue Code of 1986,
+without regard to section 1504(b)(3) of such Code.
+``(D) Notification requirements.--During the applicable
+term of the agreement of a covered entity required under
+subparagraph (C)(i), the covered entity shall notify the
+Secretary of any planned significant transactions of the
+covered entity involving the material expansion of
+semiconductor manufacturing capacity in the People's Republic
+of China or any other foreign country of concern.
+``(E) Violation of agreement.--
+``(i) Notification to covered entities.--Not later than
+90 days after the date of receipt of a notification
+described in subparagraph (D) from a covered entity, the
+Secretary, in consultation with the Secretary of Defense
+and the Director of National Intelligence, shall--
+``(I) determine whether the significant transaction
+described in the notification would be a violation of
+the agreement of the covered entity required under
+subparagraph (C)(i); and
+``(II) notify the covered entity of the Secretary's
+decision under subclause (I).
+``(ii) Opportunity to remedy.--Upon a notification
+under clause (i)(II) that a planned significant transaction
+of a covered entity is a violation of the agreement of the
+covered entity required under subparagraph (C)(i), the
+Secretary shall--
+``(I) immediately request from the covered entity
+tangible proof that the planned significant transaction
+has ceased or been abandoned; and
+``(II) provide the covered entity 45 days to
+produce and provide to the Secretary the tangible proof
+described in subclause (I).
+``(iii) Failure by the covered entity to cease or
+remedy the activity.--Subject to clause (iv), if a covered
+entity fails to remedy a violation as set forth under
+clause (ii), the Secretary shall recover the full amount of
+the Federal financial assistance provided to the covered
+entity under this section.
+``(iv) Mitigation.--If the Secretary, in consultation
+with the Secretary of Defense and the Director of National
+Intelligence, determines that a covered entity planning a
+significant transaction that would violate the agreement
+required under subparagraph (C)(i) could take measures in
+connection with the transaction to mitigate any risk to
+national security, the Secretary--
+``(I) may negotiate, enter into, and enforce any
+agreement or condition for the mitigation; and,
+``(II) waive the recovery requirement under clause
+(iii).
+``(F) Submission of records.--
+``(i) In general.--The Secretary may request from a
+covered entity records and other necessary information to
+review the compliance of the covered entity with the
+agreement required under subparagraph (C)(i).
+``(ii) Eligibility.--In order to be eligible for
+Federal financial assistance under this section, a covered
+entity shall agree to provide records and other necessary
+information requested by the Secretary under clause (i).
+``(G) Confidentiality of records.--
+``(i) In general.--Subject to clause (ii), any
+information derived from records or necessary information
+disclosed by a covered entity to the Secretary under this
+section--
+``(I) shall be exempt from disclosure under section
+552(b)(3) of title 5, United States Code; and
+``(II) shall not be made public.
+``(ii) Exceptions.--Clause (i) shall not prevent the
+disclosure of any of the following by the Secretary:
+``(I) Information relevant to any administrative or
+judicial action or proceeding.
+``(II) Information that a covered entity has
+consented to be disclosed to third parties.
+``(III) Information necessary to fulfill the
+requirement of the congressional notification under
+subparagraph (H).
+``(H) Congressional notification.--Not later than 60 days
+after the date on which the Secretary finds a violation by a
+covered entity of an agreement required under subparagraph
+(C)(i), and after providing the covered entity with an
+opportunity to provide information in response to that finding,
+the Secretary shall provide to the appropriate Committees of
+Congress--
+``(i) a notification of the violation;
+``(ii) a brief description of how the Secretary
+determined the covered entity to be in violation; and
+``(iii) a summary of any actions or planned actions by
+the Secretary in response to the violation.
+``(I) Regulations.--The Secretary may issue regulations
+implementing this paragraph.''; and
+(6) by adding at the end the following:
+``(d) Sense of Congress.--It is the sense of Congress that, in
+carrying out subsection (a), the Secretary should allocate funds in a
+manner that--
+``(1) strengthens the security and resilience of the
+semiconductor supply chain, including by mitigating gaps and
+vulnerabilities;
+``(2) provides a supply of secure semiconductors relevant for
+national security;
+``(3) strengthens the leadership of the United States in
+semiconductor technology;
+``(4) grows the economy of the United States and supports job
+creation in the United States;
+``(5) bolsters the semiconductor and skilled technical
+workforces in the United States;
+``(6) promotes the inclusion of economically disadvantaged
+individuals and small businesses; and
+``(7) improves the resiliency of the semiconductor supply
+chains of critical manufacturing industries.
+``(e) Additional Assistance for Mature Technology Nodes.--
+``(1) In general.--The Secretary shall establish within the
+program established under subsection (a) an additional program that
+provides Federal financial assistance to covered entities to
+incentivize investment in facilities and equipment in the United
+States for the fabrication, assembly, testing, or packaging of
+semiconductors at mature technology nodes.
+``(2) Eligibility and requirements.--In order for an entity to
+qualify to receive Federal financial assistance under this
+subsection, the covered entity shall agree to--
+``(A) submit an application under subsection (a)(2)(A);
+``(B) meet the eligibility requirements under subsection
+(a)(2)(B);
+``(C)(i) provide equipment or materials for the
+fabrication, assembly, testing, or packaging of semiconductors
+at mature technology nodes in the United States; or
+``(ii) fabricate, assemble using packaging, or test
+semiconductors at mature technology nodes in the United States;
+``(D) commit to using any Federal financial assistance
+received under this section to increase the production of
+semiconductors at mature technology nodes; and
+``(E) be subject to the considerations described in
+subsection (a)(2)(C).
+``(3) Procedures.--In granting Federal financial assistance to
+covered entities under this subsection, the Secretary may use the
+procedures established under subsection (a).
+``(4) Considerations.--In addition to the considerations
+described in subsection (a)(2)(C), in granting Federal financial
+assistance under this subsection, the Secretary may consider
+whether a covered entity produces or supplies equipment or
+materials used in the fabrication, assembly, testing, or packaging
+of semiconductors at mature technology nodes that are necessary to
+support a critical manufacturing industry.
+``(5) Priority.--In awarding Federal financial assistance to
+covered entities under this subsection, the Secretary shall give
+priority to covered entities that support the resiliency of
+semiconductor supply chains for critical manufacturing industries
+in the United States.
+``(6) Authorization of appropriations.--There are authorized to
+be appropriated to the Secretary to carry out this subsection
+$2,000,000,000, which shall remain available until expended.
+``(f) Construction Projects.--Section 602 of the Public Works and
+Economic Development Act of 1965 (42 U.S.C. 3212) shall apply to a
+construction project that receives financial assistance from the
+Secretary under this section.
+``(g) Loans and Loan Guarantees.--
+``(1) In general.--Subject to the requirements of subsection
+(a) and this subsection, the Secretary may make or guarantee loans
+to covered entities as financial assistance under this section.
+``(2) Conditions.--The Secretary may select eligible projects
+to receive loans or loan guarantees under this subsection if the
+Secretary determines that--
+``(A) the covered entity--
+``(i) has a reasonable prospect of repaying the
+principal and interest on the loan; and
+``(ii) has met such other criteria as may be
+established and published by the Secretary; and
+``(B) the amount of the loan (when combined with amounts
+available to the loan recipient from other sources) will be
+sufficient to carry out the project.
+``(3) Reasonable prospect of repayment.--The Secretary shall
+base a determination of whether there is a reasonable prospect of
+repayment of the principal and interest on a loan under paragraph
+(2)(A)(i) on a comprehensive evaluation of whether the covered
+entity has a reasonable prospect of repaying the principal and
+interest, including, as applicable, an evaluation of--
+``(A) the strength of the contractual terms of the project
+the covered entity plans to perform (if commercially reasonably
+available);
+``(B) the forecast of noncontractual cash flows supported
+by market projections from reputable sources, as determined by
+the Secretary;
+``(C) cash sweeps and other structure enhancements;
+``(D) the projected financial strength of the covered
+entity--
+``(i) at the time of loan close; and
+``(ii) throughout the loan term after the project is
+completed;
+``(E) the financial strength of the investors and strategic
+partners of the covered entity, if applicable;
+``(F) other financial metrics and analyses that the private
+lending community and nationally recognized credit rating
+agencies rely on, as determined appropriate by the Secretary;
+and
+``(G) such other criteria the Secretary may determine
+relevant.
+``(4) Rates, terms, and repayments of loans.--A loan provided
+under this subsection--
+``(A) shall have an interest rate that does not exceed a
+level that the Secretary determines appropriate, taking into
+account, as of the date on which the loan is made, the cost of
+funds to the Department of the Treasury for obligations of
+comparable maturity; and
+``(B) shall have a term of not more than 25 years.
+``(5) Additional terms.--A loan or guarantee provided under
+this subsection may include any other terms and conditions that the
+Secretary determines to be appropriate.
+``(6) Responsible lender.--No loan may be guaranteed under this
+subsection, unless the Secretary determines that--
+``(A) the lender is responsible; and
+``(B) adequate provision is made for servicing the loan on
+reasonable terms and protecting the financial interest of the
+United States.
+``(7) Advanced budget authority.--New loans may not be
+obligated and new loan guarantees may not be committed to under
+this subsection, unless appropriations of budget authority to cover
+the costs of such loans and loan guarantees are made in advance in
+accordance with section 504(b) of the Federal Credit Reform Act of
+1990 (2 U.S.C. 661c(b)).
+``(8) Continued oversight.--The loan agreement for a loan
+guaranteed under this subsection shall provide that no provision of
+the loan agreement may be amended of waived without the consent of
+the Secretary.
+``(h) Oversight.--Not later than 4 years after disbursement of the
+first financial award under subsection (a), the Inspector General of
+the Department of Commerce shall audit the program under this section
+to assess--
+``(1) whether the eligibility requirements for covered entities
+receiving financial assistance under the program are met;
+``(2) whether eligible entities use the financial assistance
+received under the program in accordance with the requirements of
+this section;
+``(3) whether the covered entities receiving financial
+assistance under this program have carried out the commitments made
+to worker and community investment under subsection
+(a)(2)(B)(ii)(II) by the target date for completion set by the
+Secretary under subsection (a)(5)(A);
+``(4) whether the required agreement entered into by covered
+entities and the Secretary under subsection (a)(6)(C)(i), including
+the notification process, has been carried out to provide covered
+entities sufficient guidance about a violation of the required
+agreement;
+``(5) whether the Secretary has provided timely Congressional
+notification about violations of the required agreement under
+subsection (a)(6)(C)(i), including the required information on how
+the Secretary reached a determination of whether a covered entity
+was in violation under subsection (a)(6)(E); and
+``(6) whether the Secretary has sufficiently reviewed any
+covered entity engaging in a listed exception under subsection
+(a)(6)(C)(ii).
+``(i) Prohibition on Use of Funds.--No funds made available under
+this section may be used to construct, modify, or improve a facility
+outside of the United States.''.
+(c) Advanced Microelectronics Research and Development.--Section
+9906 of the William M. (Mac) Thornberry National Defense Authorization
+Act for Fiscal Year 2021 (15 U.S.C. 4656) is amended--
+(1) in subsection (a)(3)(A)(ii)--
+(A) in subclause (II), by inserting ``, including for
+technologies based on organic and inorganic materials'' after
+``components''; and
+(B) in subclause (V), by striking ``and supply chain
+integrity'' and inserting ``supply chain integrity, and
+workforce development'';
+(2) in subsection (c)--
+(A) in paragraph (1)--
+(i) by inserting ``and grow the domestic semiconductor
+workforce'' after ``prototyping of advanced semiconductor
+technology''; and
+(ii) by adding at the end the following: ``The
+Secretary may make financial assistance awards, including
+construction awards, in support of the national
+semiconductor technology center.''; and
+(B) in paragraph (2)--
+(i) in subparagraph (B), by inserting ``and
+capitalize'' before ``an investment fund''; and
+(ii) by striking subparagraph (C) and inserting the
+following:
+``(C) To work with the Secretary of Labor, the Director of
+the National Science Foundation, the Secretary of Energy, the
+private sector, institutions of higher education, and workforce
+training entities to incentivize and expand geographically
+diverse participation in graduate, undergraduate, and community
+college programs relevant to microelectronics, including
+through--
+``(i) the development and dissemination of curricula
+and research training experiences; and
+``(ii) the development of workforce training programs
+and apprenticeships in advanced microelectronic design,
+research, fabrication, and packaging capabilities.'';
+(3) in subsection (d)--
+(A) by striking ``the Manufacturing USA institute'' and
+inserting ``a Manufacturing USA institute''; and
+(B) by adding at the end the following: ``The Director may
+make financial assistance awards, including construction
+awards, in support of the National Advanced Packaging
+Manufacturing Program.'';
+(4) in subsection (f)--
+(A) in the matter preceding paragraph (1)--
+(i) by striking ``a Manufacturing USA Institute'' and
+inserting ``not more than 3 Manufacturing USA Institutes'';
+(ii) by striking ``is focused on semiconductor
+manufacturing.'' and inserting ``are focused on
+semiconductor manufacturing. The Secretary of Commerce may
+award financial assistance to any Manufacturing USA
+Institute for work relating to semiconductor
+manufacturing.''; and
+(iii) by striking ``Such institute may emphasize'' and
+inserting ``Such institutes may emphasize''; and
+(5) by adding at the end the following:
+``(h) Construction Projects.--Section 602 of the Public Works and
+Economic Development Act of 1965 (42 U.S.C. 3212) shall apply to a
+construction project that receives financial assistance under this
+section.''.
+(d) Additional Authorities.--Division H of title XCIX of the
+William M. (Mac) Thornberry National Defense Authorization Act for
+Fiscal Year 2021 (15 U.S.C. 4651 et seq.) is amended by adding at the
+end the following:
+``SEC. 9909. ADDITIONAL AUTHORITIES.
+``(a) In General.--In carrying out the responsibilities of the
+Department of Commerce under this division, the Secretary may--
+``(1) enter into agreements, including contracts, grants and
+cooperative agreements, and other transactions as may be necessary
+and on such terms as the Secretary considers appropriate;
+``(2) make advance payments under agreements and other
+transactions authorized under paragraph (1) without regard to
+section 3324 of title 31, United States Code;
+``(3) require a person or other entity to make payments to the
+Department of Commerce upon application and as a condition for
+receiving support through an award of assistance or other
+transaction;
+``(4) procure temporary and intermittent services of experts
+and consultants in accordance with section 3109 of title 5, United
+States Code;
+``(5) notwithstanding section 3104 of title 5, United States
+Code, or the provisions of any other law relating to the
+appointment, number, classification, or compensation of employees,
+make appointments of scientific, engineering, and professional
+personnel, and fix the basic pay of such personnel at a rate to be
+determined by the Secretary at rates not in excess of the highest
+total annual compensation payable at the rate determined under
+section 104 of title 3, United States Code, except that the
+Secretary shall appoint not more than 25 personnel under this
+paragraph;
+``(6) with the consent of another Federal agency, enter into an
+agreement with that Federal agency to use, with or without
+reimbursement, any service, equipment, personnel, or facility of
+that Federal agency; and
+``(7) establish such rules, regulations, and procedures as the
+Secretary considers appropriate.
+``(b) Requirement.--Any funds received from a payment made by a
+person or entity pursuant to subsection (a)(3) shall be credited to and
+merged with the account from which support to the person or entity was
+made''.
+(e) Conforming Amendment.--The table of contents for division H of
+title XCIX of the William M. (Mac) Thornberry National Defense
+Authorization Act for Fiscal Year 2021 (Public Law 116-283) is amended
+by adding after the item relating to section 9908 the following:
+``9909. Additional authorities.''.
+SEC. 104. OPPORTUNITY AND INCLUSION.
+(a) Establishment.--Not later than 180 days after the date of
+enactment of this Act, the Secretary of Commerce shall establish
+activities in the Department of Commerce, within the program
+established under section 9902 of the William M. (Mac) Thornberry
+National Defense Authorization Act for Fiscal Year 2021 (15 U.S.C.
+4652), to carry out this section using funds appropriated under this
+Act.
+(b) In General.--The Secretary of Commerce shall assign personnel
+to lead and support the activities carried out under this section,
+including coordination with other workforce development activities of
+the Department of Commerce or of Federal agencies, as defined in
+section 551 of title 5, United States Code, as appropriate.
+(c) Activities.--Personnel assigned by the Secretary to carry out
+the activities under this section shall--
+(1) assess the eligibility of a covered entity, as defined in
+section 9901 of the William M. (Mac) Thornberry National Defense
+Authorization Act for Fiscal Year 2021 (15 U.S.C. 4651), for
+financial assistance for a project with respect to the requirements
+under subclauses (II) and (III) of section 9902(a)(2)(B)(ii) of the
+William M. (Mac) Thornberry National Defense Authorization Act for
+Fiscal Year 2021 (15 U.S.C. 4652(a)(2)(B)(ii)(II) and (III));
+(2) ensure that each covered entity, as defined in section 9901
+of the William M. (Mac) Thornberry National Defense Authorization
+Act for Fiscal Year 2021 (15 U.S.C. 4651),that is awarded financial
+assistance under section 9902 of that Act (15 U.S.C. 4652) is
+carrying out the commitments of the covered entity to economically
+disadvantaged individuals as described in the application of the
+covered entity under that section by the target dates for
+completion established by the Secretary of Commerce under
+subsection(a)(5)(A) of that section; and
+(3) increase participation of and outreach to economically
+disadvantaged individuals, minority-owned businesses, veteran-owned
+businesses, and women-owned businesses, as defined by the Secretary
+of Commerce, respectively, in the geographic area of a project
+under section 9902 of the William M. (Mac) Thornberry National
+Defense Authorization Act for Fiscal Year 2021 (15 U.S.C. 4652) and
+serve as a resource for those individuals, businesses, and covered
+entities.
+(d) Staff.--The activities under this section shall be staffed at
+the appropriate levels to carry out the functions and responsibilities
+under this section until 95 percent of the amounts of funds made
+available for the program established under section 9902 of the William
+M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year
+2021 (15 U.S.C. 4652) have been expended.
+(e) Report.--Beginning on the date that is 1 year after the date on
+which the Secretary of Commerce establishes the activities described in
+subsection (c), the Secretary of Commerce shall submit to the
+appropriate committees of Congress, as defined in section 9901(1) of
+the William M. (Mac) Thornberry National Defense Authorization Act for
+Fiscal Year 2021 (15 U.S.C. 4651), and make publicly available on the
+website of the Department of Commerce an annual report regarding the
+actions taken by the Department of Commerce under this section.
+SEC. 105. ADDITIONAL GAO REPORTING REQUIREMENTS.
+(a) NDAA.--Section 9902(c) of William M. (Mac) Thornberry National
+Defense Authorization Act for Fiscal Year 2021 (15 U.S.C. 4652(c)) is
+amended--
+(1) in paragraph (1)--
+(A) in subparagraph (B)--
+(i) in clause (i), by striking ``; and'' and inserting
+a semicolon; and
+(ii) by adding at the end the following:
+``(iii) the Federal Government could take specific
+actions to address shortages in the semiconductor supply
+chain, including--
+``(I) demand-side incentives, including incentives
+related to the information and communications
+technology supply chain; and
+``(II) additional incentives, at national and
+global scales, to accelerate utilization of leading-
+edge semiconductor nodes to address shortages in mature
+semiconductor nodes; and''; and
+(B) in subparagraph (C)--
+(i) in clause (iii), by striking ``; and'' and
+inserting a semicolon; and
+(ii) by inserting after clause (iv) the following:
+``(v) how projects are supporting the semiconductor
+needs of critical infrastructure industries in the United
+States, including those industries designated by the
+Cybersecurity and Infrastructure Security Agency as
+essential infrastructure industries; and''; and
+(2) by inserting after paragraph (1)(C)(iv) the following:
+``(D) drawing on data made available by the Department of
+Labor or other sources, to the extent practicable, an analysis
+of--
+``(i) semiconductor industry data regarding businesses
+that are--
+``(I) majority owned and controlled by minority
+individuals;
+``(II) majority owned and controlled by women; or
+``(III) majority owned and controlled by both women
+and minority individuals;
+``(ii) the number and amount of contracts and
+subcontracts awarded by each covered entity using funds
+made available under subsection (a) disaggregated by
+recipients of each such contract or subcontracts that are
+majority owned and controlled by minority individuals and
+majority owned and controlled by women; and
+``(iii) aggregated workforce data, including data by
+race or ethnicity, sex, and job categories.''.
+(b) Department of Defense.--Section 9202(a)(1)(G)(ii)(I) of the
+William M. (Mac) Thornberry National Defense Authorization Act for
+Fiscal Year 2021 (47 U.S.C. 906(a)(1)(G)(ii)(I)) is amended by
+inserting ``(including whether recipients are majority owned and
+controlled by minority individuals and majority owned and controlled by
+women)'' after ``to whom''.
+SEC. 106. APPROPRIATIONS FOR WIRELESS SUPPLY CHAIN INNOVATION.
+(a) Direct Appropriations.--In addition to amounts otherwise
+available for such purposes, there is appropriated to the Public
+Wireless Supply Chain Innovation Fund established under section
+9202(a)(1) of the William M. (Mac) Thornberry National Defense
+Authorization Act for Fiscal Year 2021 (15 U.S.C. 4652(a)(1)), out of
+amounts in the Treasury not otherwise appropriated--
+(1) $150,000,000 for fiscal year 2022, to remain available
+until September 30, 2031; and
+(2) $1,350,000,000 for fiscal year 2023, to remain available
+until September 30, 2032.
+(b) Use of Funds, Administration, and Oversight.--Of the amounts
+made available under subsection (a)--
+(1) not more than 5 percent of the amounts allocated pursuant
+to subsection (c) in a given fiscal year may be used by the
+Assistant Secretary of Commerce for Communications and Information
+to administer the programs funded from the Public Wireless Supply
+Chain Innovation Fund; and
+(2) not less than $2,000,000 per fiscal year shall be
+transferred to the Office of Inspector General of the Department of
+Commerce for oversight related to activities conducted using
+amounts provided under this section.
+(c) Allocation Authority.--
+(1) Submission of cost estimates.--The President shall submit
+to Congress detailed account, program, and project allocations of
+the amount recommended for allocation in a fiscal year from amounts
+made available under subsection (a)--
+(A) for fiscal years 2022 and 2023, not later than 60 days
+after the date of enactment of this Act; and
+(B) for each subsequent fiscal year through 2032, as part
+of the annual budget submission of the President under section
+1105(a) of title 31, United States Code.
+(2) Alternate allocation.--
+(A) In general.--The Committees on Appropriations of the
+House of Representatives and the Senate may provide for
+alternate allocation of amounts recommended for allocation in a
+given fiscal year from amounts made available under subsection
+(a), including by account, program, and project.
+(B) Allocation by president.--
+(i) No alternate allocations.--If Congress has not
+enacted legislation establishing alternate allocations,
+including by account, program, and project, by the date on
+which the Act making full-year appropriations for the
+Departments of Commerce and Justice, Science, and Related
+Agencies for the applicable fiscal year is enacted into
+law, only then shall amounts recommended for allocation for
+that fiscal year from amounts made available under
+subsection (a) be allocated by the President or apportioned
+or allotted by account, program, and project pursuant to
+title 31, United States Code.
+(ii) Insufficient alternate allocation.--If Congress
+enacts legislation establishing alternate allocations,
+including by account, program, and project, for amounts
+recommended for allocation in a given fiscal year from
+amounts made available under subsection (a) that are less
+than the full amount recommended for allocation for that
+fiscal year, the difference between the amount recommended
+for allocation and the alternate allocation shall be
+allocated by the President and apportioned and allotted by
+account, program, and project pursuant to title 31, United
+States Code.
+(d) Sequestration.--Section 255(g)(1)(A) of the Balanced Budget and
+Emergency Deficit Control Act of 1985 (2 U.S.C. 905(g)(1)(A)) is
+amended by inserting after ``Postal Service Fund (18-4020-0-3-372).''
+the following:
+``Public Wireless Supply Chain Innovation Fund.''.
+(e) Budgetary Effects.--
+(1) Statutory paygo scorecards.--The budgetary effects of this
+section shall not be entered on either PAYGO scorecard maintained
+pursuant to section 4(d) of the Statutory Pay-As-You-Go Act of
+2010.
+(2) Senate paygo scorecards.--The budgetary effects of this
+section shall not be entered on any PAYGO scorecard maintained for
+purposes of section 4106 of H. Con. Res. 71 (115th Congress).
+(3) Classification of budgetary effects.--Notwithstanding Rule
+3 of the Budget Scorekeeping Guidelines set forth in the joint
+explanatory statement of the committee of conference accompanying
+Conference Report 105-217 and section 250(c)(8) of the Balanced
+Budget and Emergency Deficit Control Act of 1985, the budgetary
+effects of this section shall not be estimated--
+(A) for purposes of section 251 of such Act;
+(B) for purposes of an allocation to the Committee on
+Appropriations pursuant to section 302(a) of the Congressional
+Budget Act of 1974; and
+(C) for purposes of paragraph (4)(C) of section 3 of the
+Statutory Pay-As-You-Go Act of 2010 as being included in an
+appropriation Act.
+SEC. 107. ADVANCED MANUFACTURING INVESTMENT CREDIT.
+(a) In General.--Subpart E of part IV of subchapter A of chapter 1
+of the Internal Revenue Code of 1986 is amended by inserting after
+section 48C the following new section:
+``SEC. 48D. ADVANCED MANUFACTURING INVESTMENT CREDIT.
+``(a) Establishment of Credit.--For purposes of section 46, the
+advanced manufacturing investment credit for any taxable year is an
+amount equal to 25 percent of the qualified investment for such taxable
+year with respect to any advanced manufacturing facility of an eligible
+taxpayer.
+``(b) Qualified Investment.--
+``(1) In general.--For purposes of subsection (a), the
+qualified investment with respect to any advanced manufacturing
+facility for any taxable year is the basis of any qualified
+property placed in service by the taxpayer during such taxable year
+which is part of an advanced manufacturing facility.
+``(2) Qualified property.--
+``(A) In general.--For purposes of this subsection, the
+term `qualified property' means property--
+``(i) which is tangible property,
+``(ii) with respect to which depreciation (or
+amortization in lieu of depreciation) is allowable,
+``(iii) which is--
+``(I) constructed, reconstructed, or erected by the
+taxpayer, or
+``(II) acquired by the taxpayer if the original use
+of such property commences with the taxpayer, and
+``(iv) which is integral to the operation of the
+advanced manufacturing facility.
+``(B) Buildings and structural components.--
+``(i) In general.--The term `qualified property'
+includes any building or its structural components which
+otherwise satisfy the requirements under subparagraph (A).
+``(ii) Exception.--Clause (i) shall not apply with
+respect to a building or portion of a building used for
+offices, administrative services, or other functions
+unrelated to manufacturing.
+``(3) Advanced manufacturing facility.--For purposes of this
+section, the term `advanced manufacturing facility' means a
+facility for which the primary purpose is the manufacturing of
+semiconductors or semiconductor manufacturing equipment.
+``(4) Coordination with rehabilitation credit.--The qualified
+investment with respect to any advanced manufacturing facility for
+any taxable year shall not include that portion of the basis of any
+property which is attributable to qualified rehabilitation
+expenditures (as defined in section 47(c)(2)).
+``(5) Certain progress expenditure rules made applicable.--
+Rules similar to the rules of subsections (c)(4) and (d) of section
+46 (as in effect on the day before the date of the enactment of the
+Revenue Reconciliation Act of 1990) shall apply for purposes of
+subsection (a).
+``(c) Eligible Taxpayer.--For purposes of this section, the term
+`eligible taxpayer' means any taxpayer which--
+``(1) is not a foreign entity of concern (as defined in section
+9901(6) of the William M. (Mac) Thornberry National Defense
+Authorization Act for Fiscal Year 2021), and
+``(2) has not made an applicable transaction (as defined in
+section 50(a)) during the taxable year.
+``(d) Elective Payment.--
+``(1) In general.--Except as otherwise provided in paragraph
+(2)(A), in the case of a taxpayer making an election (at such time
+and in such manner as the Secretary may provide) under this
+subsection with respect to the credit determined under subsection
+(a) with respect to such taxpayer, such taxpayer shall be treated
+as making a payment against the tax imposed by subtitle A (for the
+taxable year with respect to which such credit was determined)
+equal to the amount of such credit.
+``(2) Special rules.--For purposes of this subsection--
+``(A) Application to partnerships and s corporations.--
+``(i) In general.--In the case of the credit determined
+under subsection (a) with respect to any property held
+directly by a partnership or S corporation, any election
+under paragraph (1) shall be made by such partnership or S
+corporation. If such partnership or S corporation makes an
+election under such paragraph (in such manner as the
+Secretary may provide) with respect to such credit--
+``(I) the Secretary shall make a payment to such
+partnership or S corporation equal to the amount of
+such credit,
+``(II) paragraph (3) shall be applied with respect
+to such credit before determining any partner's
+distributive share, or shareholder's pro rata share, of
+such credit,
+``(III) any amount with respect to which the
+election in paragraph (1) is made shall be treated as
+tax exempt income for purposes of sections 705 and
+1366, and
+``(IV) a partner's distributive share of such tax
+exempt income shall be based on such partner's
+distributive share of the otherwise applicable credit
+for each taxable year.
+``(ii) Coordination with application at partner or
+shareholder level.--In the case of any property held
+directly by a partnership or S corporation, no election by
+any partner or shareholder shall be allowed under paragraph
+(1) with respect to any credit determined under subsection
+(a) with respect to such property.
+``(B) Elections.--Any election under paragraph (1) shall be
+made not later than the due date (including extensions of time)
+for the return of tax for the taxable year for which the
+election is made, but in no event earlier than 270 days after
+the date of the enactment of this section. Any such election,
+once made, shall be irrevocable. Except as otherwise provided
+in this subparagraph, any election under paragraph (1) shall
+apply with respect to any credit for the taxable year for which
+the election is made.
+``(C) Timing.--The payment described in paragraph (1) shall
+be treated as made on the later of the due date (determined
+without regard to extensions) of the return of tax for the
+taxable year or the date on which such return is filed.
+``(D) Treatment of payments to partnerships and s
+corporations.--For purposes of section 1324 of title 31, United
+States Code, the payments under subparagraph (A)(i)(I) shall be
+treated in the same manner as a refund due from a credit
+provision referred to in subsection (b)(2) of such section.
+``(E) Additional information.--As a condition of, and prior
+to, any amount being treated as a payment which is made by the
+taxpayer under paragraph (1) or any payment being made pursuant
+to subparagraph (A), the Secretary may require such information
+or registration as the Secretary deems necessary or appropriate
+for purposes of preventing duplication, fraud, improper
+payments, or excessive payments under this section.
+``(F) Excessive payment.--
+``(i) In general.--In the case of any amount treated as
+a payment which is made by the taxpayer under paragraph
+(1), or any payment made pursuant to subparagraph (A),
+which the Secretary determines constitutes an excessive
+payment, the tax imposed on such taxpayer by chapter 1 for
+the taxable year in which such determination is made shall
+be increased by an amount equal to the sum of--
+``(I) the amount of such excessive payment, plus
+``(II) an amount equal to 20 percent of such
+excessive payment.
+``(ii) Reasonable cause.--Clause (i)(II) shall not
+apply if the taxpayer demonstrates to the satisfaction of
+the Secretary that the excessive payment resulted from
+reasonable cause.
+``(iii) Excessive payment defined.--For purposes of
+this subparagraph, the term `excessive payment' means, with
+respect to property for which an election is made under
+this subsection for any taxable year, an amount equal to
+the excess of--
+``(I) the amount treated as a payment which is made
+by the taxpayer under paragraph (1), or the amount of
+the payment made pursuant to subparagraph (A), with
+respect to such property for such taxable year, over
+``(II) the amount of the credit which, without
+application of this subsection, would be otherwise
+allowable (determined without regard to section 38(c))
+under subsection (a) with respect to such property for
+such taxable year.
+``(3) Denial of double benefit.--In the case of a taxpayer
+making an election under this subsection with respect to the credit
+determined under subsection (a), such credit shall be reduced to
+zero and shall, for any other purposes under this title, be deemed
+to have been allowed to the taxpayer for such taxable year.
+``(4) Mirror code possessions.--In the case of any possession
+of the United States with a mirror code tax system (as defined in
+section 24(k)), this subsection shall not be treated as part of the
+income tax laws of the United States for purposes of determining
+the income tax law of such possession unless such possession elects
+to have this subsection be so treated.
+``(5) Basis reduction and recapture.--Rules similar to the
+rules of subsections (a) and (c) of section 50 shall apply with
+respect to--
+``(A) any amount treated as a payment which is made by the
+taxpayer under paragraph (1), and
+``(B) any payment made pursuant to paragraph (2)(A).
+``(6) Regulations.--The Secretary shall issue such regulations
+or other guidance as may be necessary or appropriate to carry out
+the purposes of this subsection, including--
+``(A) regulations or other guidance providing rules for
+determining a partner's distributive share of the tax exempt
+income described in paragraph (2)(A)(i)(III), and
+``(B) guidance to ensure that the amount of the payment or
+deemed payment made under this subsection is commensurate with
+the amount of the credit that would be otherwise allowable
+(determined without regard to section 38(c)).
+``(e) Termination of Credit.--The credit allowed under this section
+shall not apply to property the construction of which begins after
+December 31, 2026.''.
+(b) Recapture in Connection With Certain Expansions.--
+(1) In general.--Section 50(a) of the Internal Revenue Code of
+1986 is amended redesignating paragraphs (3) through (5) as
+paragraphs (4) through (6), respectively, and by inserting after
+paragraph (2) the following new paragraph:
+``(3) Certain expansions in connection with advanced
+manufacturing facilities.--
+``(A) In general.--If there is a an applicable transaction
+by an applicable taxpayer before the close of the 10-year
+period beginning on the date such taxpayer placed in service
+investment credit property which is eligible for the advanced
+manufacturing investment credit under section 48D(a), then the
+tax under this chapter for the taxable year in which such
+transaction occurs shall be increased by 100 percent of the
+aggregate decrease in the credits allowed under section 38 for
+all prior taxable years which would have resulted solely from
+reducing to zero any credit determined under section 46 which
+is attributable to the advanced manufacturing investment credit
+under section 48D(a) with respect to such property.
+``(B) Exception.--Subparagraph (A) shall not apply if the
+applicable taxpayer demonstrates to the satisfaction of the
+Secretary that the applicable transaction has been ceased or
+abandoned within 45 days of a determination and notice by the
+Secretary.
+``(C) Regulations and guidance.--The Secretary shall issue
+such regulations or other guidance as the Secretary determines
+necessary or appropriate to carry out the purposes of this
+paragraph, including regulations or other guidance which
+provide for requirements for recordkeeping or information
+reporting for purposes of administering the requirements of
+this paragraph.''.
+(2) Applicable transaction; applicable taxpayer.--Section
+50(a)(6) of the Internal Revenue Code of 1986, as redesignated by
+paragraph (1), is amended adding at the end the following new
+subparagraphs:
+``(D) Applicable transaction.--For purposes of this
+subsection--
+``(i) In general.--The term `applicable transaction'
+means, with respect to any applicable taxpayer, any
+significant transaction (as determined by the Secretary, in
+coordination with the Secretary of Commerce and the
+Secretary of Defense) involving the material expansion of
+semiconductor manufacturing capacity of such applicable
+taxpayer in the People's Republic of China or a foreign
+country of concern (as defined in section 9901(7) of the
+William M. (Mac) Thornberry National Defense Authorization
+Act for Fiscal Year 2021).
+``(ii) Exception.--Such term shall not include a
+transaction which primarily involves the expansion of
+manufacturing capacity for legacy semiconductors (as
+defined in section 9902(a)(6) of the William M. (Mac)
+Thornberry National Defense Authorization Act for Fiscal
+Year 2021).
+``(E) Applicable taxpayer.--For purposes of this
+subsection, the term `applicable taxpayer' means any taxpayer
+who has been allowed a credit under section 48D(a) for any
+prior taxable year.''.
+(3) Conforming amendments.--
+(A) Section 50(a)(4) of the Internal Revenue Code of 1986,
+as redesignated by paragraph (1), is amended--
+(i) by inserting ``, or any applicable transaction to
+which paragraph (3)(A) applies'' after ``paragraphs (1) and
+(2)'', and
+(ii) by inserting ``or applicable transaction'' after
+``such cessation''.
+(B) Section 50(a)(6)(C) of such Code, as redesignated by
+paragraph (1), is amended by striking ``paragraph (1) or (2)''
+and inserting ``paragraph (1), (2), or (3)''.
+(C) Section 1371(d)(1) of such Code is amended by striking
+``section 50(a)(4)'' and inserting ``section 50(a)(5)''.
+(c) Exemption of Elective Payments From Sequestration.--Subsection
+(d) of section 255 of the Balanced Budget and Emergency Deficit Control
+Act of 1985 (2 U.S.C. 905) is amended to read as follows:
+``(d) Refundable Income Tax Credits and Certain Elective
+Payments.--
+``(1) Refundable income tax credits.--Payments to individuals
+made pursuant to provisions of the Internal Revenue Code of 1986
+establishing refundable tax credits shall be exempt from reduction
+under any order issued under this part.
+``(2) Certain elective payments.--Payments made to taxpayers
+pursuant to elections under subsection (d) of section 48D of the
+Internal Revenue Code of 1986, or amounts treated as payments which
+are made by taxpayers under paragraph (1) of such subsection, shall
+be exempt from reduction under any order issued under this part.''.
+(d) Conforming Amendments.--
+(1) Paragraph (6) of section 46 of the Internal Revenue Code of
+1986 is amended to read as follows:
+``(6) the advanced manufacturing investment credit.''.
+(2) Section 49(a)(1)(C) of such Code is amended--
+(A) by striking ``and'' at the end of clause (iv),
+(B) by striking the period at the end of clause (v) and
+inserting ``, and'', and
+(C) by adding at the end the following new clause:
+``(vi) the basis of any qualified property (as defined
+in subsection (b)(2) of section 48D) which is part of an
+advanced manufacturing facility (as defined in subsection
+(b)(3) of such section).''.
+(3) Section 50(a)(2)(E) of such Code is amended by striking
+``or 48C(b)(2)'' and inserting ``48C(b)(2), or 48D(b)(5)''.
+(4) The table of sections for subpart E of part IV of
+subchapter A of chapter 1 of such Code is amended by inserting
+after the item relating to section 48C the following new item:
+``Sec. 48D. Advanced manufacturing investment credit.''.
+(e) Budgetary Effects.--
+(1) Statutory paygo scorecards.--The budgetary effects of this
+section shall not be entered on either PAYGO scorecard maintained
+pursuant to section 4(d) of the Statutory Pay-As-You-Go Act of 2010
+(2 U.S.C. 933(d)).
+(2) Senate paygo scorecards.--The budgetary effects of this
+section shall not be entered on any PAYGO scorecard maintained for
+purposes of section 4106 of H. Con. Res. 71 (115th Congress).
+(3) Classification of budgetary effects.--Notwithstanding Rule
+3 of the Budget Scorekeeping Guidelines set forth in the joint
+explanatory statement of the committee of conference accompanying
+Conference Report 105-217 and section 250(c)(8) of the Balanced
+Budget and Emergency Deficit Control Act of 1985, the budgetary
+effects of this section shall not be estimated--
+(A) for purposes of section 251 of such Act;
+(B) for purposes of an allocation to the Committee on
+Appropriations pursuant to section 302(a) of the Congressional
+Budget Act of 1974; and
+(C) for purposes of paragraph (4)(C) of section 3 of the
+Statutory Pay-As-You-Go Act of 2010 as being included in an
+appropriation Act.
+(f) Effective Date.--
+(1) In general.--Except as provided in paragraph (2), the
+amendments made by this section shall apply to property placed in
+service after December 31, 2022, and, for any property the
+construction of which begins prior to January 1, 2023, only to the
+extent of the basis thereof attributable to the construction,
+reconstruction, or erection after the date of enactment of this
+Act.
+(2) Exemption of elective payments from sequestration.--The
+amendment made by subsection (c) shall apply to any sequestration
+order issued under the Balanced Budget and Emergency Deficit
+Control Act of 1985 (2 U.S.C. 900 et seq.) on or after December 31,
+2022.

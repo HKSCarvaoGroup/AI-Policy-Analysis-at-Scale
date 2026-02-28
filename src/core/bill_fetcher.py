@@ -65,12 +65,12 @@ class BillFetcher:
                 print(f"Attempting to fetch from Congress API: {bill_type}{bill_number} (Congress {congress})")
                 text = self.api_client.get_bill_text(congress, bill_type, bill_number)
                 if text and len(text.strip()) > 0:
-                    print(f"✓ Successfully fetched from Congress API ({len(text)} characters)")
+                    print(f"[OK] Successfully fetched from Congress API ({len(text)} characters)")
                     return text
                 else:
-                    print("✗ No text returned from API, falling back to PDF...")
+                    print("[ERROR] No text returned from API, falling back to PDF...")
             except Exception as e:
-                print(f"✗ API fetch failed: {e}")
+                print(f"[ERROR] API fetch failed: {e}")
                 print("Falling back to PDF extraction...")
         
         # Fall back to PDF if provided
@@ -79,12 +79,12 @@ class BillFetcher:
                 print(f"Extracting text from PDF: {pdf_path}")
                 text = self.pdf_extractor.extract_text(pdf_path)
                 if text and len(text.strip()) > 0:
-                    print(f"✓ Successfully extracted from PDF ({len(text)} characters)")
+                    print(f"[OK] Successfully extracted from PDF ({len(text)} characters)")
                     return text
                 else:
-                    print("✗ PDF extraction returned empty text")
+                    print("[ERROR] PDF extraction returned empty text")
             except Exception as e:
-                print(f"✗ PDF extraction failed: {e}")
+                print(f"[ERROR] PDF extraction failed: {e}")
         
         # If we have API params but API failed, try PDF as last resort
         if not pdf_path and self.pdf_extractor:
@@ -157,7 +157,7 @@ class BillFetcher:
         if text:
             print("Preprocessing text...")
             tokens = preprocessor.preprocess(text, **preprocess_kwargs)
-            print(f"✓ Generated {len(tokens)} tokens")
+            print(f"[OK] Generated {len(tokens)} tokens")
             return tokens
         
         return None

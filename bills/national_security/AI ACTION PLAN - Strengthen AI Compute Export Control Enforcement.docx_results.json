@@ -1,0 +1,414 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Strengthen AI Compute Export Control Enforcement.docx",
+    "category": "national_security",
+    "processed_date": "2026-01-21T02:36:11.566861"
+  },
+  "statistics": {
+    "raw_text_length": 1167,
+    "total_tokens": 94,
+    "total_phrases": 14,
+    "unique_tokens": 69
+  },
+  "tokens": [
+    "strengthen",
+    "compute",
+    "export",
+    "control",
+    "enforcement",
+    "advanced",
+    "compute",
+    "essential",
+    "era",
+    "enable",
+    "economic",
+    "dynamism",
+    "novel",
+    "military",
+    "capability",
+    "deny",
+    "foreign",
+    "adversary",
+    "access",
+    "resource",
+    "matter",
+    "geostrategic",
+    "competition",
+    "national",
+    "security",
+    "pursue",
+    "creative",
+    "approach",
+    "export",
+    "control",
+    "enforcement",
+    "recommend",
+    "policy",
+    "actions",
+    "lead",
+    "doc",
+    "ostp",
+    "nsc",
+    "collaboration",
+    "industry",
+    "explore",
+    "leverage",
+    "exist",
+    "location",
+    "verification",
+    "feature",
+    "advanced",
+    "compute",
+    "ensure",
+    "chip",
+    "country",
+    "concern",
+    "effort",
+    "lead",
+    "doc",
+    "collaborate",
+    "ic",
+    "official",
+    "global",
+    "chip",
+    "export",
+    "control",
+    "enforcement",
+    "monitor",
+    "emerge",
+    "development",
+    "compute",
+    "ensure",
+    "coverage",
+    "possible",
+    "country",
+    "region",
+    "chip",
+    "divert",
+    "enhance",
+    "monitoring",
+    "expand",
+    "increase",
+    "monitoring",
+    "country",
+    "high",
+    "risk",
+    "diversion",
+    "advanced",
+    "compute",
+    "especially",
+    "bureau",
+    "industry",
+    "security",
+    "export",
+    "control",
+    "officer",
+    "present",
+    "country"
+  ],
+  "phrases": [
+    "ai era",
+    "economic \n dynamism",
+    "novel military capability",
+    "foreign adversary access",
+    "geostrategic competition",
+    "national \n security",
+    "creative approach",
+    "recommend policy actions",
+    "new effort",
+    "ic official",
+    "ai compute",
+    "possible country",
+    "\n enhance monitoring",
+    "high risk"
+  ],
+  "token_frequencies": {
+    "compute": 5,
+    "export": 4,
+    "control": 4,
+    "country": 4,
+    "enforcement": 3,
+    "advanced": 3,
+    "chip": 3,
+    "security": 2,
+    "lead": 2,
+    "doc": 2,
+    "industry": 2,
+    "ensure": 2,
+    "monitoring": 2,
+    "strengthen": 1,
+    "essential": 1,
+    "era": 1,
+    "enable": 1,
+    "economic": 1,
+    "dynamism": 1,
+    "novel": 1,
+    "military": 1,
+    "capability": 1,
+    "deny": 1,
+    "foreign": 1,
+    "adversary": 1,
+    "access": 1,
+    "resource": 1,
+    "matter": 1,
+    "geostrategic": 1,
+    "competition": 1,
+    "national": 1,
+    "pursue": 1,
+    "creative": 1,
+    "approach": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "ostp": 1,
+    "nsc": 1,
+    "collaboration": 1,
+    "explore": 1,
+    "leverage": 1,
+    "exist": 1,
+    "location": 1,
+    "verification": 1,
+    "feature": 1,
+    "concern": 1,
+    "effort": 1,
+    "collaborate": 1,
+    "ic": 1,
+    "official": 1,
+    "global": 1,
+    "monitor": 1,
+    "emerge": 1,
+    "development": 1,
+    "coverage": 1,
+    "possible": 1,
+    "region": 1,
+    "divert": 1,
+    "enhance": 1,
+    "expand": 1,
+    "increase": 1,
+    "high": 1,
+    "risk": 1,
+    "diversion": 1,
+    "especially": 1,
+    "bureau": 1,
+    "officer": 1,
+    "present": 1
+  },
+  "top_tokens": [
+    {
+      "token": "compute",
+      "count": 5
+    },
+    {
+      "token": "export",
+      "count": 4
+    },
+    {
+      "token": "control",
+      "count": 4
+    },
+    {
+      "token": "country",
+      "count": 4
+    },
+    {
+      "token": "enforcement",
+      "count": 3
+    },
+    {
+      "token": "advanced",
+      "count": 3
+    },
+    {
+      "token": "chip",
+      "count": 3
+    },
+    {
+      "token": "security",
+      "count": 2
+    },
+    {
+      "token": "lead",
+      "count": 2
+    },
+    {
+      "token": "doc",
+      "count": 2
+    },
+    {
+      "token": "industry",
+      "count": 2
+    },
+    {
+      "token": "ensure",
+      "count": 2
+    },
+    {
+      "token": "monitoring",
+      "count": 2
+    },
+    {
+      "token": "strengthen",
+      "count": 1
+    },
+    {
+      "token": "essential",
+      "count": 1
+    },
+    {
+      "token": "era",
+      "count": 1
+    },
+    {
+      "token": "enable",
+      "count": 1
+    },
+    {
+      "token": "economic",
+      "count": 1
+    },
+    {
+      "token": "dynamism",
+      "count": 1
+    },
+    {
+      "token": "novel",
+      "count": 1
+    },
+    {
+      "token": "military",
+      "count": 1
+    },
+    {
+      "token": "capability",
+      "count": 1
+    },
+    {
+      "token": "deny",
+      "count": 1
+    },
+    {
+      "token": "foreign",
+      "count": 1
+    },
+    {
+      "token": "adversary",
+      "count": 1
+    },
+    {
+      "token": "access",
+      "count": 1
+    },
+    {
+      "token": "resource",
+      "count": 1
+    },
+    {
+      "token": "matter",
+      "count": 1
+    },
+    {
+      "token": "geostrategic",
+      "count": 1
+    },
+    {
+      "token": "competition",
+      "count": 1
+    },
+    {
+      "token": "national",
+      "count": 1
+    },
+    {
+      "token": "pursue",
+      "count": 1
+    },
+    {
+      "token": "creative",
+      "count": 1
+    },
+    {
+      "token": "approach",
+      "count": 1
+    },
+    {
+      "token": "recommend",
+      "count": 1
+    },
+    {
+      "token": "policy",
+      "count": 1
+    },
+    {
+      "token": "actions",
+      "count": 1
+    },
+    {
+      "token": "ostp",
+      "count": 1
+    },
+    {
+      "token": "nsc",
+      "count": 1
+    },
+    {
+      "token": "collaboration",
+      "count": 1
+    },
+    {
+      "token": "explore",
+      "count": 1
+    },
+    {
+      "token": "leverage",
+      "count": 1
+    },
+    {
+      "token": "exist",
+      "count": 1
+    },
+    {
+      "token": "location",
+      "count": 1
+    },
+    {
+      "token": "verification",
+      "count": 1
+    },
+    {
+      "token": "feature",
+      "count": 1
+    },
+    {
+      "token": "concern",
+      "count": 1
+    },
+    {
+      "token": "effort",
+      "count": 1
+    },
+    {
+      "token": "collaborate",
+      "count": 1
+    },
+    {
+      "token": "ic",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "ai era",
+    "economic \n dynamism",
+    "novel military capability",
+    "foreign adversary access",
+    "geostrategic competition",
+    "national \n security",
+    "creative approach",
+    "recommend policy actions",
+    "new effort",
+    "ic official",
+    "ai compute",
+    "possible country",
+    "\n enhance monitoring",
+    "high risk"
+  ]
+}

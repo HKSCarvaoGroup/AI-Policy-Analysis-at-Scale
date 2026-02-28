@@ -1,0 +1,377 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Promote Secure-By-Design AI.docx",
+    "category": "safety_security",
+    "processed_date": "2026-01-21T02:36:33.960453"
+  },
+  "statistics": {
+    "raw_text_length": 923,
+    "total_tokens": 67,
+    "total_phrases": 15,
+    "unique_tokens": 57
+  },
+  "tokens": [
+    "promote",
+    "secure",
+    "design",
+    "applications",
+    "susceptible",
+    "class",
+    "adversarial",
+    "input",
+    "poisoning",
+    "privacy",
+    "attack",
+    "put",
+    "performance",
+    "risk",
+    "government",
+    "responsibility",
+    "ensure",
+    "rely",
+    "particularly",
+    "national",
+    "security",
+    "application",
+    "protect",
+    "spurious",
+    "malicious",
+    "input",
+    "work",
+    "advance",
+    "field",
+    "assurance",
+    "promote",
+    "resilient",
+    "secure",
+    "development",
+    "deployment",
+    "activity",
+    "government",
+    "recommend",
+    "policy",
+    "actions",
+    "lead",
+    "dod",
+    "collaboration",
+    "nist",
+    "doc",
+    "odni",
+    "continue",
+    "refine",
+    "dod",
+    "responsible",
+    "generative",
+    "frameworks",
+    "roadmaps",
+    "toolkit",
+    "lead",
+    "odni",
+    "consultation",
+    "dod",
+    "caisi",
+    "doc",
+    "publish",
+    "ic",
+    "standard",
+    "assurance",
+    "auspex",
+    "community",
+    "directive"
+  ],
+  "phrases": [
+    "design ai",
+    "adversarial input",
+    "privacy attack",
+    "u.s. \n government",
+    "ai system",
+    "national security application",
+    "ai assurance",
+    "core \n activity",
+    "u.s. government",
+    "recommend policy actions",
+    "dod responsible ai",
+    "generative ai frameworks",
+    "ic \n standard",
+    "ai assurance",
+    "artificial intelligence"
+  ],
+  "token_frequencies": {
+    "dod": 3,
+    "promote": 2,
+    "secure": 2,
+    "input": 2,
+    "government": 2,
+    "assurance": 2,
+    "lead": 2,
+    "doc": 2,
+    "odni": 2,
+    "design": 1,
+    "applications": 1,
+    "susceptible": 1,
+    "class": 1,
+    "adversarial": 1,
+    "poisoning": 1,
+    "privacy": 1,
+    "attack": 1,
+    "put": 1,
+    "performance": 1,
+    "risk": 1,
+    "responsibility": 1,
+    "ensure": 1,
+    "rely": 1,
+    "particularly": 1,
+    "national": 1,
+    "security": 1,
+    "application": 1,
+    "protect": 1,
+    "spurious": 1,
+    "malicious": 1,
+    "work": 1,
+    "advance": 1,
+    "field": 1,
+    "resilient": 1,
+    "development": 1,
+    "deployment": 1,
+    "activity": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "collaboration": 1,
+    "nist": 1,
+    "continue": 1,
+    "refine": 1,
+    "responsible": 1,
+    "generative": 1,
+    "frameworks": 1,
+    "roadmaps": 1,
+    "toolkit": 1,
+    "consultation": 1,
+    "caisi": 1,
+    "publish": 1,
+    "ic": 1,
+    "standard": 1,
+    "auspex": 1,
+    "community": 1,
+    "directive": 1
+  },
+  "top_tokens": [
+    {
+      "token": "dod",
+      "count": 3
+    },
+    {
+      "token": "promote",
+      "count": 2
+    },
+    {
+      "token": "secure",
+      "count": 2
+    },
+    {
+      "token": "input",
+      "count": 2
+    },
+    {
+      "token": "government",
+      "count": 2
+    },
+    {
+      "token": "assurance",
+      "count": 2
+    },
+    {
+      "token": "lead",
+      "count": 2
+    },
+    {
+      "token": "doc",
+      "count": 2
+    },
+    {
+      "token": "odni",
+      "count": 2
+    },
+    {
+      "token": "design",
+      "count": 1
+    },
+    {
+      "token": "applications",
+      "count": 1
+    },
+    {
+      "token": "susceptible",
+      "count": 1
+    },
+    {
+      "token": "class",
+      "count": 1
+    },
+    {
+      "token": "adversarial",
+      "count": 1
+    },
+    {
+      "token": "poisoning",
+      "count": 1
+    },
+    {
+      "token": "privacy",
+      "count": 1
+    },
+    {
+      "token": "attack",
+      "count": 1
+    },
+    {
+      "token": "put",
+      "count": 1
+    },
+    {
+      "token": "performance",
+      "count": 1
+    },
+    {
+      "token": "risk",
+      "count": 1
+    },
+    {
+      "token": "responsibility",
+      "count": 1
+    },
+    {
+      "token": "ensure",
+      "count": 1
+    },
+    {
+      "token": "rely",
+      "count": 1
+    },
+    {
+      "token": "particularly",
+      "count": 1
+    },
+    {
+      "token": "national",
+      "count": 1
+    },
+    {
+      "token": "security",
+      "count": 1
+    },
+    {
+      "token": "application",
+      "count": 1
+    },
+    {
+      "token": "protect",
+      "count": 1
+    },
+    {
+      "token": "spurious",
+      "count": 1
+    },
+    {
+      "token": "malicious",
+      "count": 1
+    },
+    {
+      "token": "work",
+      "count": 1
+    },
+    {
+      "token": "advance",
+      "count": 1
+    },
+    {
+      "token": "field",
+      "count": 1
+    },
+    {
+      "token": "resilient",
+      "count": 1
+    },
+    {
+      "token": "development",
+      "count": 1
+    },
+    {
+      "token": "deployment",
+      "count": 1
+    },
+    {
+      "token": "activity",
+      "count": 1
+    },
+    {
+      "token": "recommend",
+      "count": 1
+    },
+    {
+      "token": "policy",
+      "count": 1
+    },
+    {
+      "token": "actions",
+      "count": 1
+    },
+    {
+      "token": "collaboration",
+      "count": 1
+    },
+    {
+      "token": "nist",
+      "count": 1
+    },
+    {
+      "token": "continue",
+      "count": 1
+    },
+    {
+      "token": "refine",
+      "count": 1
+    },
+    {
+      "token": "responsible",
+      "count": 1
+    },
+    {
+      "token": "generative",
+      "count": 1
+    },
+    {
+      "token": "frameworks",
+      "count": 1
+    },
+    {
+      "token": "roadmaps",
+      "count": 1
+    },
+    {
+      "token": "toolkit",
+      "count": 1
+    },
+    {
+      "token": "consultation",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "design ai",
+    "adversarial input",
+    "privacy attack",
+    "u.s. \n government",
+    "ai system",
+    "national security application",
+    "ai assurance",
+    "core \n activity",
+    "u.s. government",
+    "recommend policy actions",
+    "dod responsible ai",
+    "generative ai frameworks",
+    "ic \n standard",
+    "ai assurance",
+    "artificial intelligence"
+  ]
+}

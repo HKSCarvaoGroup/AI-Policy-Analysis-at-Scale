@@ -1,0 +1,103 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Invest in Biosecurity.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Invest in Biosecurity.docx
+  Category: safety_security
+  Processed: 2026-01-21 02:36:33
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,323 characters
+Total tokens: 109
+Unique tokens: 84
+Total phrases: 23
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. malicious                      (3 occurrences)
+ 2. actor                          (3 occurrences)
+ 3. tool                           (3 occurrences)
+ 4. mechanism                      (3 occurrences)
+ 5. nucleic                        (3 occurrences)
+ 6. acid                           (3 occurrences)
+ 7. synthesis                      (3 occurrences)
+ 8. create                         (2 occurrences)
+ 9. screen                         (2 occurrences)
+10. screening                      (2 occurrences)
+11. policy                         (2 occurrences)
+12. enforcement                    (2 occurrences)
+13. institution                    (2 occurrences)
+14. research                       (2 occurrences)
+15. provider                       (2 occurrences)
+16. customer                       (2 occurrences)
+17. national                       (2 occurrences)
+18. security                       (2 occurrences)
+19. invest                         (1 occurrences)
+20. biosecurity                    (1 occurrences)
+21. unlock                         (1 occurrences)
+22. nearly                         (1 occurrences)
+23. limitless                      (1 occurrences)
+24. potential                      (1 occurrences)
+25. biology                        (1 occurrences)
+26. cure                           (1 occurrences)
+27. disease                        (1 occurrences)
+28. novel                          (1 occurrences)
+29. industrial                     (1 occurrences)
+30. case                           (1 occurrences)
+31. pathway                        (1 occurrences)
+32. synthesize                     (1 occurrences)
+33. harmful                        (1 occurrences)
+34. pathogen                       (1 occurrences)
+35. biomolecule                    (1 occurrences)
+36. solution                       (1 occurrences)
+37. problem                        (1 occurrences)
+38. multi                          (1 occurrences)
+39. tiered                         (1 occurrences)
+40. approach                       (1 occurrences)
+41. design                         (1 occurrences)
+42. infrastructure                 (1 occurrences)
+43. mature                         (1 occurrences)
+44. essential                      (1 occurrences)
+45. work                           (1 occurrences)
+46. ally                           (1 occurrences)
+47. partner                        (1 occurrences)
+48. ensure                         (1 occurrences)
+49. international                  (1 occurrences)
+50. adoption                       (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. biosecurity 
+ ai
+ 2. nearly limitless potential
+ 3. new disease
+ 4. new pathway
+ 5. malicious actor
+ 6. harmful pathogen
+ 7. multi tiered approach
+ 8. malicious actor
+ 9. new tool
+10. effective 
+ screening
+11. enforcement mechanism
+12. international adoption
+13. recommend policy actions
+14. federal funding
+15. scientific research
+16. synthesis provider
+17. customer verification procedure
+18. enforcement mechanism
+19. voluntary attestation
+20. convene government
+21. industry actor
+22. 
+ mechanism
+23. data sharing

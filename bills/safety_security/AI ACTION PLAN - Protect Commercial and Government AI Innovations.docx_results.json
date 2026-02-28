@@ -1,0 +1,357 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Protect Commercial and Government AI Innovations.docx",
+    "category": "safety_security",
+    "processed_date": "2026-01-21T02:36:33.990707"
+  },
+  "statistics": {
+    "raw_text_length": 709,
+    "total_tokens": 59,
+    "total_phrases": 15,
+    "unique_tokens": 49
+  },
+  "tokens": [
+    "protect",
+    "commercial",
+    "government",
+    "innovation",
+    "maintain",
+    "american",
+    "leadership",
+    "necessitate",
+    "government",
+    "work",
+    "closely",
+    "industry",
+    "appropriately",
+    "balance",
+    "dissemination",
+    "cut",
+    "edge",
+    "national",
+    "security",
+    "concern",
+    "essential",
+    "government",
+    "effectively",
+    "address",
+    "security",
+    "risk",
+    "american",
+    "company",
+    "talent",
+    "intellectual",
+    "property",
+    "recommend",
+    "policy",
+    "actions",
+    "lead",
+    "dod",
+    "dhs",
+    "caisi",
+    "doc",
+    "appropriate",
+    "member",
+    "ic",
+    "collaborate",
+    "lead",
+    "american",
+    "developer",
+    "enable",
+    "private",
+    "sector",
+    "actively",
+    "protect",
+    "innovation",
+    "security",
+    "risk",
+    "malicious",
+    "cyber",
+    "actor",
+    "insider",
+    "threat"
+  ],
+  "phrases": [
+    "american leadership",
+    "ai necessitate",
+    "u.s. government",
+    "national security concern",
+    "u.s. government",
+    "security risk",
+    "intellectual property",
+    "recommend policy actions",
+    "appropriate member",
+    "\n ic",
+    "private \n sector",
+    "ai innovation",
+    "security risk",
+    "malicious cyber actor",
+    "insider threat"
+  ],
+  "token_frequencies": {
+    "government": 3,
+    "american": 3,
+    "security": 3,
+    "protect": 2,
+    "innovation": 2,
+    "risk": 2,
+    "lead": 2,
+    "commercial": 1,
+    "maintain": 1,
+    "leadership": 1,
+    "necessitate": 1,
+    "work": 1,
+    "closely": 1,
+    "industry": 1,
+    "appropriately": 1,
+    "balance": 1,
+    "dissemination": 1,
+    "cut": 1,
+    "edge": 1,
+    "national": 1,
+    "concern": 1,
+    "essential": 1,
+    "effectively": 1,
+    "address": 1,
+    "company": 1,
+    "talent": 1,
+    "intellectual": 1,
+    "property": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "dod": 1,
+    "dhs": 1,
+    "caisi": 1,
+    "doc": 1,
+    "appropriate": 1,
+    "member": 1,
+    "ic": 1,
+    "collaborate": 1,
+    "developer": 1,
+    "enable": 1,
+    "private": 1,
+    "sector": 1,
+    "actively": 1,
+    "malicious": 1,
+    "cyber": 1,
+    "actor": 1,
+    "insider": 1,
+    "threat": 1
+  },
+  "top_tokens": [
+    {
+      "token": "government",
+      "count": 3
+    },
+    {
+      "token": "american",
+      "count": 3
+    },
+    {
+      "token": "security",
+      "count": 3
+    },
+    {
+      "token": "protect",
+      "count": 2
+    },
+    {
+      "token": "innovation",
+      "count": 2
+    },
+    {
+      "token": "risk",
+      "count": 2
+    },
+    {
+      "token": "lead",
+      "count": 2
+    },
+    {
+      "token": "commercial",
+      "count": 1
+    },
+    {
+      "token": "maintain",
+      "count": 1
+    },
+    {
+      "token": "leadership",
+      "count": 1
+    },
+    {
+      "token": "necessitate",
+      "count": 1
+    },
+    {
+      "token": "work",
+      "count": 1
+    },
+    {
+      "token": "closely",
+      "count": 1
+    },
+    {
+      "token": "industry",
+      "count": 1
+    },
+    {
+      "token": "appropriately",
+      "count": 1
+    },
+    {
+      "token": "balance",
+      "count": 1
+    },
+    {
+      "token": "dissemination",
+      "count": 1
+    },
+    {
+      "token": "cut",
+      "count": 1
+    },
+    {
+      "token": "edge",
+      "count": 1
+    },
+    {
+      "token": "national",
+      "count": 1
+    },
+    {
+      "token": "concern",
+      "count": 1
+    },
+    {
+      "token": "essential",
+      "count": 1
+    },
+    {
+      "token": "effectively",
+      "count": 1
+    },
+    {
+      "token": "address",
+      "count": 1
+    },
+    {
+      "token": "company",
+      "count": 1
+    },
+    {
+      "token": "talent",
+      "count": 1
+    },
+    {
+      "token": "intellectual",
+      "count": 1
+    },
+    {
+      "token": "property",
+      "count": 1
+    },
+    {
+      "token": "recommend",
+      "count": 1
+    },
+    {
+      "token": "policy",
+      "count": 1
+    },
+    {
+      "token": "actions",
+      "count": 1
+    },
+    {
+      "token": "dod",
+      "count": 1
+    },
+    {
+      "token": "dhs",
+      "count": 1
+    },
+    {
+      "token": "caisi",
+      "count": 1
+    },
+    {
+      "token": "doc",
+      "count": 1
+    },
+    {
+      "token": "appropriate",
+      "count": 1
+    },
+    {
+      "token": "member",
+      "count": 1
+    },
+    {
+      "token": "ic",
+      "count": 1
+    },
+    {
+      "token": "collaborate",
+      "count": 1
+    },
+    {
+      "token": "developer",
+      "count": 1
+    },
+    {
+      "token": "enable",
+      "count": 1
+    },
+    {
+      "token": "private",
+      "count": 1
+    },
+    {
+      "token": "sector",
+      "count": 1
+    },
+    {
+      "token": "actively",
+      "count": 1
+    },
+    {
+      "token": "malicious",
+      "count": 1
+    },
+    {
+      "token": "cyber",
+      "count": 1
+    },
+    {
+      "token": "actor",
+      "count": 1
+    },
+    {
+      "token": "insider",
+      "count": 1
+    },
+    {
+      "token": "threat",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "american leadership",
+    "ai necessitate",
+    "u.s. government",
+    "national security concern",
+    "u.s. government",
+    "security risk",
+    "intellectual property",
+    "recommend policy actions",
+    "appropriate member",
+    "\n ic",
+    "private \n sector",
+    "ai innovation",
+    "security risk",
+    "malicious cyber actor",
+    "insider threat"
+  ]
+}

@@ -1,0 +1,112 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Drive Adoption of AI within the Department of Defense.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Drive Adoption of AI within the Department of Defense.docx
+  Category: national_security
+  Processed: 2026-01-21 02:36:11
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,980 characters
+Total tokens: 153
+Unique tokens: 118
+Total phrases: 31
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. dod                            (8 occurrences)
+ 2. workflow                       (4 occurrences)
+ 3. drive                          (3 occurrences)
+ 4. military                       (3 occurrences)
+ 5. talent                         (3 occurrences)
+ 6. development                    (3 occurrences)
+ 7. adoption                       (2 occurrences)
+ 8. action                         (2 occurrences)
+ 9. operational                    (2 occurrences)
+10. specific                       (2 occurrences)
+11. policy                         (2 occurrences)
+12. skill                          (2 occurrences)
+13. workforce                      (2 occurrences)
+14. leverage                       (2 occurrences)
+15. base                           (2 occurrences)
+16. enable                         (2 occurrences)
+17. resource                       (2 occurrences)
+18. develop                        (2 occurrences)
+19. major                          (2 occurrences)
+20. priority                       (2 occurrences)
+21. infrastructure                 (2 occurrences)
+22. senior                         (2 occurrences)
+23. colleges                       (2 occurrences)
+24. defense                        (1 occurrences)
+25. potential                      (1 occurrences)
+26. transform                      (1 occurrences)
+27. warfighting                    (1 occurrences)
+28. office                         (1 occurrences)
+29. operation                      (1 occurrences)
+30. aggressively                   (1 occurrences)
+31. adopt                          (1 occurrences)
+32. armed                          (1 occurrences)
+33. forces                         (1 occurrences)
+34. maintain                       (1 occurrences)
+35. global                         (1 occurrences)
+36. preeminence                    (1 occurrences)
+37. ensure                         (1 occurrences)
+38. outline                        (1 occurrences)
+39. plan                           (1 occurrences)
+40. secure                         (1 occurrences)
+41. reliable                       (1 occurrences)
+42. unique                         (1 occurrences)
+43. need                           (1 occurrences)
+44. federal                        (1 occurrences)
+45. government                     (1 occurrences)
+46. merit                          (1 occurrences)
+47. recommend                      (1 occurrences)
+48. actions                        (1 occurrences)
+49. identify                       (1 occurrences)
+50. scale                          (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. drive adoption
+ 2. warfighting office operation
+ 3. united states
+ 4. armed 
+ forces
+ 5. global military preeminence
+ 6. action plan
+ 7. unique operational need
+ 8. federal government
+ 9. specific policy action
+10. ai adoption
+11. dod workforce
+12. ai workforce requirement
+13. effective 
+ employment
+14. ai enable capability
+15. streamlined process
+16. priority workflow
+17. permanently transition
+18. ai base implementation
+19. dod lead agreement
+20. cloud service provider
+21. computing infrastructure
+22. priority access
+23. national 
+ emergency
+24. significant conflict
+25. senior military colleges
+26. ai research
+27. talent building
+28. core ai skill
+29. future 
+ generation
+30. ai use
+31. infrastructure management

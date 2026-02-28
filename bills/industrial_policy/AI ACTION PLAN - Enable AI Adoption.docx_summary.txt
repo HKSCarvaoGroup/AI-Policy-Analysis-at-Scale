@@ -1,0 +1,111 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Enable AI Adoption.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Enable AI Adoption.docx
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:53
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 2,207 characters
+Total tokens: 163
+Unique tokens: 130
+Total phrases: 31
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. adoption                       (5 occurrences)
+ 2. national                       (5 occurrences)
+ 3. tool                           (3 occurrences)
+ 4. regulatory                     (3 occurrences)
+ 5. effort                         (3 occurrences)
+ 6. doc                            (3 occurrences)
+ 7. dod                            (3 occurrences)
+ 8. ic                             (3 occurrences)
+ 9. security                       (3 occurrences)
+10. enable                         (2 occurrences)
+11. slow                           (2 occurrences)
+12. healthcare                     (2 occurrences)
+13. lack                           (2 occurrences)
+14. standard                       (2 occurrences)
+15. initiative                     (2 occurrences)
+16. nist                           (2 occurrences)
+17. domain                         (2 occurrences)
+18. energy                         (2 occurrences)
+19. lead                           (2 occurrences)
+20. assessment                     (2 occurrences)
+21. today                          (1 occurrences)
+22. bottleneck                     (1 occurrences)
+23. harness                        (1 occurrences)
+24. potential                      (1 occurrences)
+25. necessarily                    (1 occurrences)
+26. availability                   (1 occurrences)
+27. model                          (1 occurrences)
+28. application                    (1 occurrences)
+29. limited                        (1 occurrences)
+30. particularly                   (1 occurrences)
+31. large                          (1 occurrences)
+32. established                    (1 occurrences)
+33. organization                   (1 occurrences)
+34. america                        (1 occurrences)
+35. critical                       (1 occurrences)
+36. sector                         (1 occurrences)
+37. especially                     (1 occurrences)
+38. adopt                          (1 occurrences)
+39. variety                        (1 occurrences)
+40. factor                         (1 occurrences)
+41. distrust                       (1 occurrences)
+42. understanding                  (1 occurrences)
+43. complex                        (1 occurrences)
+44. landscape                      (1 occurrences)
+45. clear                          (1 occurrences)
+46. governance                     (1 occurrences)
+47. risk                           (1 occurrences)
+48. mitigation                     (1 occurrences)
+49. coordinated                    (1 occurrences)
+50. federal                        (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. ai adoption
+ 2. ai potential
+ 3. limited slow adoption
+ 4. large established organization
+ 5. critical sector
+ 6. complex regulatory landscape
+ 7. clear 
+ governance
+ 8. risk mitigation standard
+ 9. coordinated federal effort
+10. dynamic try culture
+11. american industry
+12. recommend policy actions
+13. ai centers
+14. establish enterprise
+15. regulatory agency
+16. food drug administration
+17. broad range
+18. national standard
+19. ai system
+20. realistic task
+21. national intelligence
+22. comparative level
+23. ai tool
+24. united states
+25. 
+ competitor
+26. 
+ approach
+27. continuous adaptation
+28. ai net assessment
+29. prioritize collect
+30. national security implication
+31. national security council

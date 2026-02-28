@@ -1,0 +1,131 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: California-2025-SB53
+================================================================================
+
+Document Information:
+  Title: California-2025-SB53
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:54
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 4,346 characters
+Total tokens: 257
+Unique tokens: 150
+Total phrases: 48
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. calcompute                     (14 occurrences)
+ 2. consortium                     (8 occurrences)
+ 3. government                     (6 occurrences)
+ 4. public                         (6 occurrences)
+ 5. california                     (5 occurrences)
+ 6. workforce                      (5 occurrences)
+ 7. add                            (4 occurrences)
+ 8. code                           (4 occurrences)
+ 9. operations                     (4 occurrences)
+10. creation                       (4 occurrences)
+11. university                     (4 occurrences)
+12. limit                          (4 occurrences)
+13. subdivision                    (4 occurrences)
+14. recommendation                 (4 occurrences)
+15. appoint                        (4 occurrences)
+16. labor                          (3 occurrences)
+17. develop                        (3 occurrences)
+18. framework                      (3 occurrences)
+19. cloud                          (3 occurrences)
+20. equitable                      (3 occurrences)
+21. follow                         (3 occurrences)
+22. platform                       (3 occurrences)
+23. necessary                      (3 occurrences)
+24. expertise                      (3 occurrences)
+25. analysis                       (3 occurrences)
+26. private                        (3 occurrences)
+27. state                          (3 occurrences)
+28. commence                       (2 occurrences)
+29. agency                         (2 occurrences)
+30. computing                      (2 occurrences)
+31. research                       (2 occurrences)
+32. innovation                     (2 occurrences)
+33. human                          (2 occurrences)
+34. operate                        (2 occurrences)
+35. maintain                       (2 occurrences)
+36. support                        (2 occurrences)
+37. relevant                       (2 occurrences)
+38. law                            (2 occurrences)
+39. legislature                    (2 occurrences)
+40. operation                      (2 occurrences)
+41. current                        (2 occurrences)
+42. ongoing                        (2 occurrences)
+43. member                         (2 occurrences)
+44. advocate                       (2 occurrences)
+45. purpose                        (2 occurrences)
+46. business                       (1 occurrences)
+47. professions                    (1 occurrences)
+48. relate                         (1 occurrences)
+49. read                           (1 occurrences)
+50. cluster                        (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. business professions code
+ 2. government code
+ 3. labor code
+ 4. artificial intelligence
+ 5. government code
+ 6. government operations agency
+ 7. artificial intelligence
+ 8. 
+ minimum
+ 9. equitable innovation
+10. computational resource
+11. reasonable effort
+12. 
+ university
+13. d calcompute
+14. government operations agency
+15. 2 report
+16. follow element
+17. landscape analysis
+18. potential funding source
+19. c recommendation
+20. governance structure
+21. ongoing operation
+22. d recommendations
+23. 
+ process
+24. state technology workforce
+25. equitable pathway
+26. propose partnership
+27. licensing agreement
+28. nongovernmental entity
+29. technology base company
+30. g recommendation
+31. ongoing management
+32. state constitutional law
+33. 14 member
+34. national laboratory
+35. 2 representative
+36. 
+ assembly
+37. 3 representative
+38. stakeholder group
+39. relevant expertise
+40. consumer right advocate
+41. public interest advocate
+42. 4 expert
+43. artificial intelligence
+44. technical assistance
+45. 
+ necessary expense
+46. private donation
+47. budget act
+48. 
+ purpose

@@ -1,0 +1,135 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: California Health and Insurance Code
+================================================================================
+
+Document Information:
+  Title: California Health and Insurance Code
+  Category: civil_human_rights
+  Processed: 2026-01-21 02:35:43
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 11,107 characters
+Total tokens: 658
+Unique tokens: 158
+Total phrases: 156
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. tool                           (30 occurrences)
+ 2. health                         (28 occurrences)
+ 3. softw                          (21 occurrences)
+ 4. federal                        (20 occurrences)
+ 5. care                           (19 occurrences)
+ 6. review                         (16 occurrences)
+ 7. medical                        (16 occurrences)
+ 8. subdivision                    (15 occurrences)
+ 9. applicable                     (14 occurrences)
+10. clinical                       (14 occurrences)
+11. code                           (12 occurrences)
+12. utilization                    (12 occurrences)
+13. state                          (12 occurrences)
+14. services                       (12 occurrences)
+15. purpose                        (10 occurrences)
+16. base                           (10 occurrences)
+17. contract                       (10 occurrences)
+18. guidance                       (10 occurrences)
+19. service                        (9 occurrences)
+20. software                       (9 occurrences)
+21. necessity                      (8 occurrences)
+22. provider                       (8 occurrences)
+23. law                            (8 occurrences)
+24. issue                          (8 occurrences)
+25. commence                       (8 occurrences)
+26. management                     (6 occurrences)
+27. function                       (6 occurrences)
+28. determination                  (6 occurrences)
+29. information                    (6 occurrences)
+30. human                          (6 occurrences)
+31. government                     (6 occurrences)
+32. enrollee                       (5 occurrences)
+33. apply                          (5 occurrences)
+34. plan                           (4 occurrences)
+35. comply                         (4 occurrences)
+36. basis                          (4 occurrences)
+37. history                        (4 occurrences)
+38. individual                     (4 occurrences)
+39. circumstance                   (4 occurrences)
+40. contain                        (4 occurrences)
+41. directly                       (4 occurrences)
+42. indirectly                     (4 occurrences)
+43. procedure                      (4 occurrences)
+44. public                         (4 occurrences)
+45. subject                        (4 occurrences)
+46. rule                           (4 occurrences)
+47. implement                      (4 occurrences)
+48. enter                          (4 occurrences)
+49. exempt                         (4 occurrences)
+50. insure                         (4 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. health safety code
+ 2. insurance code
+ 3. artificial intelligence
+ 4. utilization review
+ 5. utilization management function
+ 6. medical necessity
+ 7. artificial intelligence
+ 8. software tool
+ 9. utilization review
+10. utilization management function
+11. medical 
+ necessity
+12. artificial intelligence
+13. tool basis
+14. 
+ determination
+15. follow information
+16. request 
+ provider
+17. enrollee medical
+18. clinical record
+19. artificial intelligence
+20. group dataset
+21. artificial intelligence
+22. tool criterion
+23. guideline complie
+24. artificial intelligence
+25. health care provider
+26. artificial intelligence
+27. state federal law
+28. f artificial intelligence
+29. applicable 
+ regulation
+30. federal department
+31. human services
+32. artificial intelligence
+33. compliance review
+34. department pursuant
+35. state department
+36. health care services
+37. h disclosure
+38. artificial 
+ intelligence
+39. software tool
+40. write 
+ policy
+41. artificial intelligence
+42. tool 
+ performance
+43. j patient datum
+44. intended state purpose
+45. medical information act
+46. civil code
+47. public 
+ law
+48. artificial intelligence
+49. health care service
+50. medical necessity

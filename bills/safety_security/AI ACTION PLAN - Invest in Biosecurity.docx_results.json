@@ -1,0 +1,462 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Invest in Biosecurity.docx",
+    "category": "safety_security",
+    "processed_date": "2026-01-21T02:36:33.854424"
+  },
+  "statistics": {
+    "raw_text_length": 1323,
+    "total_tokens": 109,
+    "total_phrases": 23,
+    "unique_tokens": 84
+  },
+  "tokens": [
+    "invest",
+    "biosecurity",
+    "unlock",
+    "nearly",
+    "limitless",
+    "potential",
+    "biology",
+    "cure",
+    "disease",
+    "novel",
+    "industrial",
+    "case",
+    "create",
+    "pathway",
+    "malicious",
+    "actor",
+    "synthesize",
+    "harmful",
+    "pathogen",
+    "biomolecule",
+    "solution",
+    "problem",
+    "multi",
+    "tiered",
+    "approach",
+    "design",
+    "screen",
+    "malicious",
+    "actor",
+    "tool",
+    "infrastructure",
+    "screening",
+    "tool",
+    "policy",
+    "enforcement",
+    "mechanism",
+    "mature",
+    "essential",
+    "work",
+    "ally",
+    "partner",
+    "ensure",
+    "international",
+    "adoption",
+    "recommend",
+    "policy",
+    "actions",
+    "institution",
+    "receive",
+    "federal",
+    "funding",
+    "scientific",
+    "research",
+    "nucleic",
+    "acid",
+    "synthesis",
+    "tool",
+    "synthesis",
+    "provider",
+    "robust",
+    "nucleic",
+    "acid",
+    "sequence",
+    "screening",
+    "customer",
+    "verification",
+    "procedure",
+    "create",
+    "enforcement",
+    "mechanism",
+    "rely",
+    "voluntary",
+    "attestation",
+    "lead",
+    "ostp",
+    "convene",
+    "government",
+    "industry",
+    "actor",
+    "develop",
+    "mechanism",
+    "facilitate",
+    "sharing",
+    "nucleic",
+    "acid",
+    "synthesis",
+    "provider",
+    "screen",
+    "potentially",
+    "fraudulent",
+    "malicious",
+    "customer",
+    "build",
+    "maintain",
+    "update",
+    "necessary",
+    "national",
+    "security",
+    "relate",
+    "evaluation",
+    "collaboration",
+    "caisi",
+    "doc",
+    "national",
+    "security",
+    "agency",
+    "relevant",
+    "research",
+    "institution"
+  ],
+  "phrases": [
+    "biosecurity \n ai",
+    "nearly limitless potential",
+    "new disease",
+    "new pathway",
+    "malicious actor",
+    "harmful pathogen",
+    "multi tiered approach",
+    "malicious actor",
+    "new tool",
+    "effective \n screening",
+    "enforcement mechanism",
+    "international adoption",
+    "recommend policy actions",
+    "federal funding",
+    "scientific research",
+    "synthesis provider",
+    "customer verification procedure",
+    "enforcement mechanism",
+    "voluntary attestation",
+    "convene government",
+    "industry actor",
+    "\n mechanism",
+    "data sharing"
+  ],
+  "token_frequencies": {
+    "malicious": 3,
+    "actor": 3,
+    "tool": 3,
+    "mechanism": 3,
+    "nucleic": 3,
+    "acid": 3,
+    "synthesis": 3,
+    "create": 2,
+    "screen": 2,
+    "screening": 2,
+    "policy": 2,
+    "enforcement": 2,
+    "institution": 2,
+    "research": 2,
+    "provider": 2,
+    "customer": 2,
+    "national": 2,
+    "security": 2,
+    "invest": 1,
+    "biosecurity": 1,
+    "unlock": 1,
+    "nearly": 1,
+    "limitless": 1,
+    "potential": 1,
+    "biology": 1,
+    "cure": 1,
+    "disease": 1,
+    "novel": 1,
+    "industrial": 1,
+    "case": 1,
+    "pathway": 1,
+    "synthesize": 1,
+    "harmful": 1,
+    "pathogen": 1,
+    "biomolecule": 1,
+    "solution": 1,
+    "problem": 1,
+    "multi": 1,
+    "tiered": 1,
+    "approach": 1,
+    "design": 1,
+    "infrastructure": 1,
+    "mature": 1,
+    "essential": 1,
+    "work": 1,
+    "ally": 1,
+    "partner": 1,
+    "ensure": 1,
+    "international": 1,
+    "adoption": 1,
+    "recommend": 1,
+    "actions": 1,
+    "receive": 1,
+    "federal": 1,
+    "funding": 1,
+    "scientific": 1,
+    "robust": 1,
+    "sequence": 1,
+    "verification": 1,
+    "procedure": 1,
+    "rely": 1,
+    "voluntary": 1,
+    "attestation": 1,
+    "lead": 1,
+    "ostp": 1,
+    "convene": 1,
+    "government": 1,
+    "industry": 1,
+    "develop": 1,
+    "facilitate": 1,
+    "sharing": 1,
+    "potentially": 1,
+    "fraudulent": 1,
+    "build": 1,
+    "maintain": 1,
+    "update": 1,
+    "necessary": 1,
+    "relate": 1,
+    "evaluation": 1,
+    "collaboration": 1,
+    "caisi": 1,
+    "doc": 1,
+    "agency": 1,
+    "relevant": 1
+  },
+  "top_tokens": [
+    {
+      "token": "malicious",
+      "count": 3
+    },
+    {
+      "token": "actor",
+      "count": 3
+    },
+    {
+      "token": "tool",
+      "count": 3
+    },
+    {
+      "token": "mechanism",
+      "count": 3
+    },
+    {
+      "token": "nucleic",
+      "count": 3
+    },
+    {
+      "token": "acid",
+      "count": 3
+    },
+    {
+      "token": "synthesis",
+      "count": 3
+    },
+    {
+      "token": "create",
+      "count": 2
+    },
+    {
+      "token": "screen",
+      "count": 2
+    },
+    {
+      "token": "screening",
+      "count": 2
+    },
+    {
+      "token": "policy",
+      "count": 2
+    },
+    {
+      "token": "enforcement",
+      "count": 2
+    },
+    {
+      "token": "institution",
+      "count": 2
+    },
+    {
+      "token": "research",
+      "count": 2
+    },
+    {
+      "token": "provider",
+      "count": 2
+    },
+    {
+      "token": "customer",
+      "count": 2
+    },
+    {
+      "token": "national",
+      "count": 2
+    },
+    {
+      "token": "security",
+      "count": 2
+    },
+    {
+      "token": "invest",
+      "count": 1
+    },
+    {
+      "token": "biosecurity",
+      "count": 1
+    },
+    {
+      "token": "unlock",
+      "count": 1
+    },
+    {
+      "token": "nearly",
+      "count": 1
+    },
+    {
+      "token": "limitless",
+      "count": 1
+    },
+    {
+      "token": "potential",
+      "count": 1
+    },
+    {
+      "token": "biology",
+      "count": 1
+    },
+    {
+      "token": "cure",
+      "count": 1
+    },
+    {
+      "token": "disease",
+      "count": 1
+    },
+    {
+      "token": "novel",
+      "count": 1
+    },
+    {
+      "token": "industrial",
+      "count": 1
+    },
+    {
+      "token": "case",
+      "count": 1
+    },
+    {
+      "token": "pathway",
+      "count": 1
+    },
+    {
+      "token": "synthesize",
+      "count": 1
+    },
+    {
+      "token": "harmful",
+      "count": 1
+    },
+    {
+      "token": "pathogen",
+      "count": 1
+    },
+    {
+      "token": "biomolecule",
+      "count": 1
+    },
+    {
+      "token": "solution",
+      "count": 1
+    },
+    {
+      "token": "problem",
+      "count": 1
+    },
+    {
+      "token": "multi",
+      "count": 1
+    },
+    {
+      "token": "tiered",
+      "count": 1
+    },
+    {
+      "token": "approach",
+      "count": 1
+    },
+    {
+      "token": "design",
+      "count": 1
+    },
+    {
+      "token": "infrastructure",
+      "count": 1
+    },
+    {
+      "token": "mature",
+      "count": 1
+    },
+    {
+      "token": "essential",
+      "count": 1
+    },
+    {
+      "token": "work",
+      "count": 1
+    },
+    {
+      "token": "ally",
+      "count": 1
+    },
+    {
+      "token": "partner",
+      "count": 1
+    },
+    {
+      "token": "ensure",
+      "count": 1
+    },
+    {
+      "token": "international",
+      "count": 1
+    },
+    {
+      "token": "adoption",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "biosecurity \n ai",
+    "nearly limitless potential",
+    "new disease",
+    "new pathway",
+    "malicious actor",
+    "harmful pathogen",
+    "multi tiered approach",
+    "malicious actor",
+    "new tool",
+    "effective \n screening",
+    "enforcement mechanism",
+    "international adoption",
+    "recommend policy actions",
+    "federal funding",
+    "scientific research",
+    "synthesis provider",
+    "customer verification procedure",
+    "enforcement mechanism",
+    "voluntary attestation",
+    "convene government",
+    "industry actor",
+    "\n mechanism",
+    "data sharing"
+  ]
+}

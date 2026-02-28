@@ -1,0 +1,136 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI Model Weights Foreign Direct Product Rule (FDPR)
+================================================================================
+
+Document Information:
+  Title: AI Model Weights Foreign Direct Product Rule (FDPR)
+  Category: national_security
+  Processed: 2026-01-21 02:36:27
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 40,426 characters
+Total tokens: 2,303
+Unique tokens: 239
+Total phrases: 716
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. produce                        (160 occurrences)
+ 2. foreign                        (155 occurrences)
+ 3. product                        (124 occurrences)
+ 4. scope                          (119 occurrences)
+ 5. plant                          (89 occurrences)
+ 6. meet                           (86 occurrences)
+ 7. ear                            (84 occurrences)
+ 8. entity                         (69 occurrences)
+ 9. component                      (57 occurrences)
+10. specify                        (51 occurrences)
+11. license                        (51 occurrences)
+12. subject                        (48 occurrences)
+13. fdp                            (46 occurrences)
+14. major                          (45 occurrences)
+15. rule                           (44 occurrences)
+16. list                           (43 occurrences)
+17. software                       (41 occurrences)
+18. complete                       (41 occurrences)
+19. ccl                            (31 occurrences)
+20. commodity                      (31 occurrences)
+21. supplement                     (30 occurrences)
+22. country                        (30 occurrences)
+23. footnote                       (27 occurrences)
+24. condition                      (26 occurrences)
+25. locate                         (23 occurrences)
+26. circuit                        (19 occurrences)
+27. destination                    (18 occurrences)
+28. production                     (18 occurrences)
+29. apply                          (17 occurrences)
+30. outside                        (15 occurrences)
+31. transaction                    (15 occurrences)
+32. applicable                     (15 occurrences)
+33. group                          (14 occurrences)
+34. consignee                      (12 occurrences)
+35. involve                        (11 occurrences)
+36. equipment                      (11 occurrences)
+37. destine                        (11 occurrences)
+38. review                         (11 occurrences)
+39. belarus                        (11 occurrences)
+40. following                      (10 occurrences)
+41. policy                         (10 occurrences)
+42. knowledge                      (10 occurrences)
+43. party                          (10 occurrences)
+44. integrated                     (10 occurrences)
+45. exception                      (9 occurrences)
+46. note                           (9 occurrences)
+47. advanced                       (9 occurrences)
+48. integrate                      (9 occurrences)
+49. russia                         (9 occurrences)
+50. series                         (8 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. foreign direct product
+ 2. fdp rule
+ 3. fdp rule
+ 4. foreign produce item
+ 5. united states
+ 6. 
+ direct product
+ 7. specified technology
+ 8. complete plant
+ 9. major 
+ component
+10. direct product
+11. specified technology
+12. complete plant
+13. major component
+14. direct product
+15. foreign produce item
+16. license requirement
+17. foreign produce item
+18. item classification
+19. end use
+20. end user
+21. relevant 
+ transaction
+22. foreign produce item
+23. license 
+ exception
+24. inform authority
+25. single quotation mark
+26. double quotation mark
+27. i)major component
+28. major component
+29. united states
+30. write certification
+31. future 
+ transaction
+32. end user scope
+33. foreign direct product
+34. fdp rule
+35. model certificate
+36. potential red flag
+37. 
+ item
+38. model certificate
+39. official designated employee
+40. certify company
+41. 
+ information
+42. paragraph b
+43. company diligence process
+44. 3)jurisdiction license requirement
+45. specific notice
+46. united states
+47. 
+ license requirement
+48. specific notice
+49. 
+ direction
+50. deputy assistant secretary

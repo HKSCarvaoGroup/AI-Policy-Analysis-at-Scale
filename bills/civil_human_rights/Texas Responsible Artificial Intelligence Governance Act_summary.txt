@@ -1,0 +1,142 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: Texas Responsible Artificial Intelligence Governance Act
+================================================================================
+
+Document Information:
+  Title: Texas Responsible Artificial Intelligence Governance Act
+  Category: civil_human_rights
+  Processed: 2026-01-21 02:35:51
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 37,755 characters
+Total tokens: 2,121
+Unique tokens: 715
+Total phrases: 551
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. agency                         (74 occurrences)
+ 2. state                          (62 occurrences)
+ 3. program                        (38 occurrences)
+ 4. information                    (31 occurrences)
+ 5. general                        (28 occurrences)
+ 6. council                        (28 occurrences)
+ 7. attorney                       (26 occurrences)
+ 8. law                            (23 occurrences)
+ 9. code                           (20 occurrences)
+10. individual                     (20 occurrences)
+11. applicable                     (17 occurrences)
+12. public                         (17 occurrences)
+13. relate                         (15 occurrences)
+14. business                       (14 occurrences)
+15. purpose                        (14 occurrences)
+16. consumer                       (13 occurrences)
+17. extent                         (13 occurrences)
+18. test                           (13 occurrences)
+19. biometric                      (12 occurrences)
+20. develop                        (12 occurrences)
+21. deploy                         (12 occurrences)
+22. activity                       (12 occurrences)
+23. service                        (12 occurrences)
+24. subchapter                     (12 occurrences)
+25. participant                    (12 occurrences)
+26. term                           (11 occurrences)
+27. federal                        (11 occurrences)
+28. texas                          (10 occurrences)
+29. right                          (10 occurrences)
+30. entity                         (10 occurrences)
+31. rule                           (10 occurrences)
+32. action                         (10 occurrences)
+33. follow                         (9 occurrences)
+34. available                      (9 occurrences)
+35. define                         (9 occurrences)
+36. process                        (9 occurrences)
+37. insurance                      (9 occurrences)
+38. regulatory                     (9 occurrences)
+39. deployment                     (8 occurrences)
+40. security                       (8 occurrences)
+41. risk                           (8 occurrences)
+42. authority                      (8 occurrences)
+43. treatment                      (8 occurrences)
+44. operation                      (8 occurrences)
+45. year                           (8 occurrences)
+46. issue                          (8 occurrences)
+47. violate                        (8 occurrences)
+48. member                         (8 occurrences)
+49. commerce                       (7 occurrences)
+50. identifier                     (7 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. civil penalty
+ 2. section a1
+ 3. section a2
+ 4. business commerce code
+ 5. 2 biometric
+ 6. 
+ retina
+ 7. iris scan
+ 8. biometric identifier
+ 9. commercial 
+ purpose
+10. biometric identifier
+11. publicly available source
+12. biometric identifier
+13. 1 voiceprint datum
+14. financial 
+ institution
+15. financial institution
+16. 
+ term
+17. 15 u.s.c. section
+18. biometric 
+ identifier
+19. 
+ purpose
+20. specific individual
+21. security incident
+22. identity theft
+23. malicious deceptive activity
+24. illegal 
+ activity
+25. 
+ system
+26. 
+ person
+27. security incident
+28. identity theft
+29. malicious deceptive activity
+30. illegal 
+ activity
+31. biometric identifier
+32. artificial intelligence system
+33. commercial purpose
+34. biometric identifier
+35. 1 section provision
+36. biometric identifier
+37. 2 penalty
+38. 
+ section
+39. section a3
+40. section 541.104(a
+41. business commerce code
+42. 
+ controller
+43. controller duty
+44. 
+ information
+45. personal datum
+46. personal datum
+47. 
+ notification
+48. processor system
+49. necessary information
+50. 
+ controller

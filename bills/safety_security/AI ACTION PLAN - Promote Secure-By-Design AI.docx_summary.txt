@@ -1,0 +1,95 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Promote Secure-By-Design AI.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Promote Secure-By-Design AI.docx
+  Category: safety_security
+  Processed: 2026-01-21 02:36:33
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 923 characters
+Total tokens: 67
+Unique tokens: 57
+Total phrases: 15
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. dod                            (3 occurrences)
+ 2. promote                        (2 occurrences)
+ 3. secure                         (2 occurrences)
+ 4. input                          (2 occurrences)
+ 5. government                     (2 occurrences)
+ 6. assurance                      (2 occurrences)
+ 7. lead                           (2 occurrences)
+ 8. doc                            (2 occurrences)
+ 9. odni                           (2 occurrences)
+10. design                         (1 occurrences)
+11. applications                   (1 occurrences)
+12. susceptible                    (1 occurrences)
+13. class                          (1 occurrences)
+14. adversarial                    (1 occurrences)
+15. poisoning                      (1 occurrences)
+16. privacy                        (1 occurrences)
+17. attack                         (1 occurrences)
+18. put                            (1 occurrences)
+19. performance                    (1 occurrences)
+20. risk                           (1 occurrences)
+21. responsibility                 (1 occurrences)
+22. ensure                         (1 occurrences)
+23. rely                           (1 occurrences)
+24. particularly                   (1 occurrences)
+25. national                       (1 occurrences)
+26. security                       (1 occurrences)
+27. application                    (1 occurrences)
+28. protect                        (1 occurrences)
+29. spurious                       (1 occurrences)
+30. malicious                      (1 occurrences)
+31. work                           (1 occurrences)
+32. advance                        (1 occurrences)
+33. field                          (1 occurrences)
+34. resilient                      (1 occurrences)
+35. development                    (1 occurrences)
+36. deployment                     (1 occurrences)
+37. activity                       (1 occurrences)
+38. recommend                      (1 occurrences)
+39. policy                         (1 occurrences)
+40. actions                        (1 occurrences)
+41. collaboration                  (1 occurrences)
+42. nist                           (1 occurrences)
+43. continue                       (1 occurrences)
+44. refine                         (1 occurrences)
+45. responsible                    (1 occurrences)
+46. generative                     (1 occurrences)
+47. frameworks                     (1 occurrences)
+48. roadmaps                       (1 occurrences)
+49. toolkit                        (1 occurrences)
+50. consultation                   (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. design ai
+ 2. adversarial input
+ 3. privacy attack
+ 4. u.s. 
+ government
+ 5. ai system
+ 6. national security application
+ 7. ai assurance
+ 8. core 
+ activity
+ 9. u.s. government
+10. recommend policy actions
+11. dod responsible ai
+12. generative ai frameworks
+13. ic 
+ standard
+14. ai assurance
+15. artificial intelligence

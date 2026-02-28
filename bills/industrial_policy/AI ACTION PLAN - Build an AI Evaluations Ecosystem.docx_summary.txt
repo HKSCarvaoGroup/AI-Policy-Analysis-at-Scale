@@ -1,0 +1,109 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Build an AI Evaluations Ecosystem.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Build an AI Evaluations Ecosystem.docx
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:53
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,598 characters
+Total tokens: 121
+Unique tokens: 91
+Total phrases: 28
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. evaluation                     (5 occurrences)
+ 2. doc                            (4 occurrences)
+ 3. nist                           (3 occurrences)
+ 4. federal                        (3 occurrences)
+ 5. agency                         (3 occurrences)
+ 6. development                    (3 occurrences)
+ 7. science                        (3 occurrences)
+ 8. build                          (2 occurrences)
+ 9. industry                       (2 occurrences)
+10. performance                    (2 occurrences)
+11. reliability                    (2 occurrences)
+12. measure                        (2 occurrences)
+13. exist                          (2 occurrences)
+14. law                            (2 occurrences)
+15. caisi                          (2 occurrences)
+16. lead                           (2 occurrences)
+17. doe                            (2 occurrences)
+18. nsf                            (2 occurrences)
+19. convene                        (2 occurrences)
+20. testbed                        (2 occurrences)
+21. evaluations                    (1 occurrences)
+22. ecosystem                      (1 occurrences)
+23. assess                         (1 occurrences)
+24. rigorous                       (1 occurrences)
+25. critical                       (1 occurrences)
+26. tool                           (1 occurrences)
+27. define                         (1 occurrences)
+28. regulated                      (1 occurrences)
+29. regulator                      (1 occurrences)
+30. explore                        (1 occurrences)
+31. application                    (1 occurrences)
+32. recommend                      (1 occurrences)
+33. policy                         (1 occurrences)
+34. actions                        (1 occurrences)
+35. publish                        (1 occurrences)
+36. guideline                      (1 occurrences)
+37. resource                       (1 occurrences)
+38. conduct                        (1 occurrences)
+39. distinct                       (1 occurrences)
+40. mission                        (1 occurrences)
+41. operation                      (1 occurrences)
+42. compliance                     (1 occurrences)
+43. support                        (1 occurrences)
+44. evaluate                       (1 occurrences)
+45. model                          (1 occurrences)
+46. meeting                        (1 occurrences)
+47. twice                          (1 occurrences)
+48. year                           (1 occurrences)
+49. auspex                         (1 occurrences)
+50. research                       (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. ai industry
+ 2. ai system
+ 3. rigorous evaluation
+ 4. critical tool
+ 5. ai reliability
+ 6. regulated industry
+ 7. exist law
+ 8. ai 
+ system
+ 9. recommend policy actions
+10. publish guideline
+11. federal agency
+12. ai system
+13. distinct mission
+14. exist law
+15. ai 
+ model
+16. convene meeting
+17. federal agency
+18. research community
+19. good practice
+20. ai evaluation
+21. new ai system
+22. broad multistakeholder team
+23. wide 
+ variety
+24. economic vertical
+25. healthcare delivery
+26. nist ai consortium
+27. 
+ collaborative establishment
+28. new measurement science

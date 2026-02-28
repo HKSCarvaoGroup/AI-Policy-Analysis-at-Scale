@@ -1,0 +1,523 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Ensure that the U.docx",
+    "category": "safety_security",
+    "processed_date": "2026-01-21T02:36:33.801591"
+  },
+  "statistics": {
+    "raw_text_length": 1860,
+    "total_tokens": 148,
+    "total_phrases": 29,
+    "unique_tokens": 94
+  },
+  "tokens": [
+    "ensure",
+    "government",
+    "forefront",
+    "evaluate",
+    "national",
+    "security",
+    "risks",
+    "frontier",
+    "models",
+    "powerful",
+    "pose",
+    "novel",
+    "national",
+    "security",
+    "risk",
+    "near",
+    "future",
+    "area",
+    "cyberattack",
+    "development",
+    "chemical",
+    "biological",
+    "radiological",
+    "nuclear",
+    "explosive",
+    "cbrne",
+    "weapon",
+    "novel",
+    "security",
+    "vulnerability",
+    "america",
+    "currently",
+    "lead",
+    "capability",
+    "risk",
+    "present",
+    "american",
+    "frontier",
+    "model",
+    "likely",
+    "preview",
+    "foreign",
+    "adversary",
+    "possess",
+    "near",
+    "future",
+    "understand",
+    "nature",
+    "risk",
+    "emerge",
+    "vital",
+    "national",
+    "defense",
+    "homeland",
+    "security",
+    "recommend",
+    "policy",
+    "actions",
+    "evaluate",
+    "frontier",
+    "national",
+    "security",
+    "risk",
+    "partnership",
+    "frontier",
+    "developer",
+    "lead",
+    "caisi",
+    "doc",
+    "collaboration",
+    "agency",
+    "relevant",
+    "expertise",
+    "cbrne",
+    "cyber",
+    "risk",
+    "lead",
+    "caisi",
+    "doc",
+    "collaboration",
+    "national",
+    "security",
+    "agency",
+    "evaluate",
+    "assess",
+    "potential",
+    "security",
+    "vulnerability",
+    "malign",
+    "foreign",
+    "influence",
+    "arise",
+    "adversary",
+    "critical",
+    "infrastructure",
+    "american",
+    "economy",
+    "possibility",
+    "backdoor",
+    "malicious",
+    "behavior",
+    "evaluation",
+    "assessment",
+    "capability",
+    "adversary",
+    "adoption",
+    "foreign",
+    "state",
+    "international",
+    "competition",
+    "prioritize",
+    "recruitment",
+    "lead",
+    "researcher",
+    "federal",
+    "agency",
+    "nist",
+    "caisi",
+    "doc",
+    "doe",
+    "dod",
+    "ic",
+    "ensure",
+    "federal",
+    "government",
+    "continue",
+    "offer",
+    "cutting",
+    "edge",
+    "evaluation",
+    "analysis",
+    "build",
+    "maintain",
+    "update",
+    "necessary",
+    "national",
+    "security",
+    "relate",
+    "evaluation",
+    "collaboration",
+    "caisi",
+    "doc",
+    "national",
+    "security",
+    "agency",
+    "relevant",
+    "research",
+    "institution"
+  ],
+  "phrases": [
+    "u.s. government",
+    "national security risks",
+    "frontier models",
+    "powerful ai system",
+    "near \n future",
+    "ai capability",
+    "american frontier model",
+    "foreign \n adversary",
+    "near future",
+    "\n risk",
+    "recommend policy actions",
+    "national security risk",
+    "frontier ai developer",
+    "\n agency",
+    "relevant expertise",
+    "cyber risk",
+    "national security agency",
+    "potential security vulnerability",
+    "adversary ai system",
+    "critical \n infrastructure",
+    "american economy",
+    "\n possibility",
+    "malicious behavior",
+    "foreign ai system",
+    "lead ai researcher",
+    "federal agency",
+    "federal government",
+    "cutting edge evaluation",
+    "ai system"
+  ],
+  "token_frequencies": {
+    "security": 9,
+    "national": 7,
+    "risk": 5,
+    "frontier": 4,
+    "lead": 4,
+    "caisi": 4,
+    "doc": 4,
+    "agency": 4,
+    "evaluate": 3,
+    "foreign": 3,
+    "adversary": 3,
+    "collaboration": 3,
+    "evaluation": 3,
+    "ensure": 2,
+    "government": 2,
+    "novel": 2,
+    "near": 2,
+    "future": 2,
+    "cbrne": 2,
+    "vulnerability": 2,
+    "capability": 2,
+    "american": 2,
+    "relevant": 2,
+    "federal": 2,
+    "forefront": 1,
+    "risks": 1,
+    "models": 1,
+    "powerful": 1,
+    "pose": 1,
+    "area": 1,
+    "cyberattack": 1,
+    "development": 1,
+    "chemical": 1,
+    "biological": 1,
+    "radiological": 1,
+    "nuclear": 1,
+    "explosive": 1,
+    "weapon": 1,
+    "america": 1,
+    "currently": 1,
+    "present": 1,
+    "model": 1,
+    "likely": 1,
+    "preview": 1,
+    "possess": 1,
+    "understand": 1,
+    "nature": 1,
+    "emerge": 1,
+    "vital": 1,
+    "defense": 1,
+    "homeland": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "partnership": 1,
+    "developer": 1,
+    "expertise": 1,
+    "cyber": 1,
+    "assess": 1,
+    "potential": 1,
+    "malign": 1,
+    "influence": 1,
+    "arise": 1,
+    "critical": 1,
+    "infrastructure": 1,
+    "economy": 1,
+    "possibility": 1,
+    "backdoor": 1,
+    "malicious": 1,
+    "behavior": 1,
+    "assessment": 1,
+    "adoption": 1,
+    "state": 1,
+    "international": 1,
+    "competition": 1,
+    "prioritize": 1,
+    "recruitment": 1,
+    "researcher": 1,
+    "nist": 1,
+    "doe": 1,
+    "dod": 1,
+    "ic": 1,
+    "continue": 1,
+    "offer": 1,
+    "cutting": 1,
+    "edge": 1,
+    "analysis": 1,
+    "build": 1,
+    "maintain": 1,
+    "update": 1,
+    "necessary": 1,
+    "relate": 1,
+    "research": 1,
+    "institution": 1
+  },
+  "top_tokens": [
+    {
+      "token": "security",
+      "count": 9
+    },
+    {
+      "token": "national",
+      "count": 7
+    },
+    {
+      "token": "risk",
+      "count": 5
+    },
+    {
+      "token": "frontier",
+      "count": 4
+    },
+    {
+      "token": "lead",
+      "count": 4
+    },
+    {
+      "token": "caisi",
+      "count": 4
+    },
+    {
+      "token": "doc",
+      "count": 4
+    },
+    {
+      "token": "agency",
+      "count": 4
+    },
+    {
+      "token": "evaluate",
+      "count": 3
+    },
+    {
+      "token": "foreign",
+      "count": 3
+    },
+    {
+      "token": "adversary",
+      "count": 3
+    },
+    {
+      "token": "collaboration",
+      "count": 3
+    },
+    {
+      "token": "evaluation",
+      "count": 3
+    },
+    {
+      "token": "ensure",
+      "count": 2
+    },
+    {
+      "token": "government",
+      "count": 2
+    },
+    {
+      "token": "novel",
+      "count": 2
+    },
+    {
+      "token": "near",
+      "count": 2
+    },
+    {
+      "token": "future",
+      "count": 2
+    },
+    {
+      "token": "cbrne",
+      "count": 2
+    },
+    {
+      "token": "vulnerability",
+      "count": 2
+    },
+    {
+      "token": "capability",
+      "count": 2
+    },
+    {
+      "token": "american",
+      "count": 2
+    },
+    {
+      "token": "relevant",
+      "count": 2
+    },
+    {
+      "token": "federal",
+      "count": 2
+    },
+    {
+      "token": "forefront",
+      "count": 1
+    },
+    {
+      "token": "risks",
+      "count": 1
+    },
+    {
+      "token": "models",
+      "count": 1
+    },
+    {
+      "token": "powerful",
+      "count": 1
+    },
+    {
+      "token": "pose",
+      "count": 1
+    },
+    {
+      "token": "area",
+      "count": 1
+    },
+    {
+      "token": "cyberattack",
+      "count": 1
+    },
+    {
+      "token": "development",
+      "count": 1
+    },
+    {
+      "token": "chemical",
+      "count": 1
+    },
+    {
+      "token": "biological",
+      "count": 1
+    },
+    {
+      "token": "radiological",
+      "count": 1
+    },
+    {
+      "token": "nuclear",
+      "count": 1
+    },
+    {
+      "token": "explosive",
+      "count": 1
+    },
+    {
+      "token": "weapon",
+      "count": 1
+    },
+    {
+      "token": "america",
+      "count": 1
+    },
+    {
+      "token": "currently",
+      "count": 1
+    },
+    {
+      "token": "present",
+      "count": 1
+    },
+    {
+      "token": "model",
+      "count": 1
+    },
+    {
+      "token": "likely",
+      "count": 1
+    },
+    {
+      "token": "preview",
+      "count": 1
+    },
+    {
+      "token": "possess",
+      "count": 1
+    },
+    {
+      "token": "understand",
+      "count": 1
+    },
+    {
+      "token": "nature",
+      "count": 1
+    },
+    {
+      "token": "emerge",
+      "count": 1
+    },
+    {
+      "token": "vital",
+      "count": 1
+    },
+    {
+      "token": "defense",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "u.s. government",
+    "national security risks",
+    "frontier models",
+    "powerful ai system",
+    "near \n future",
+    "ai capability",
+    "american frontier model",
+    "foreign \n adversary",
+    "near future",
+    "\n risk",
+    "recommend policy actions",
+    "national security risk",
+    "frontier ai developer",
+    "\n agency",
+    "relevant expertise",
+    "cyber risk",
+    "national security agency",
+    "potential security vulnerability",
+    "adversary ai system",
+    "critical \n infrastructure",
+    "american economy",
+    "\n possibility",
+    "malicious behavior",
+    "foreign ai system",
+    "lead ai researcher",
+    "federal agency",
+    "federal government",
+    "cutting edge evaluation",
+    "ai system"
+  ]
+}

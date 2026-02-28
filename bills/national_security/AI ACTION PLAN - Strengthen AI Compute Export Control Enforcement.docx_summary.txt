@@ -1,0 +1,94 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Strengthen AI Compute Export Control Enforcement.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Strengthen AI Compute Export Control Enforcement.docx
+  Category: national_security
+  Processed: 2026-01-21 02:36:11
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,167 characters
+Total tokens: 94
+Unique tokens: 69
+Total phrases: 14
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. compute                        (5 occurrences)
+ 2. export                         (4 occurrences)
+ 3. control                        (4 occurrences)
+ 4. country                        (4 occurrences)
+ 5. enforcement                    (3 occurrences)
+ 6. advanced                       (3 occurrences)
+ 7. chip                           (3 occurrences)
+ 8. security                       (2 occurrences)
+ 9. lead                           (2 occurrences)
+10. doc                            (2 occurrences)
+11. industry                       (2 occurrences)
+12. ensure                         (2 occurrences)
+13. monitoring                     (2 occurrences)
+14. strengthen                     (1 occurrences)
+15. essential                      (1 occurrences)
+16. era                            (1 occurrences)
+17. enable                         (1 occurrences)
+18. economic                       (1 occurrences)
+19. dynamism                       (1 occurrences)
+20. novel                          (1 occurrences)
+21. military                       (1 occurrences)
+22. capability                     (1 occurrences)
+23. deny                           (1 occurrences)
+24. foreign                        (1 occurrences)
+25. adversary                      (1 occurrences)
+26. access                         (1 occurrences)
+27. resource                       (1 occurrences)
+28. matter                         (1 occurrences)
+29. geostrategic                   (1 occurrences)
+30. competition                    (1 occurrences)
+31. national                       (1 occurrences)
+32. pursue                         (1 occurrences)
+33. creative                       (1 occurrences)
+34. approach                       (1 occurrences)
+35. recommend                      (1 occurrences)
+36. policy                         (1 occurrences)
+37. actions                        (1 occurrences)
+38. ostp                           (1 occurrences)
+39. nsc                            (1 occurrences)
+40. collaboration                  (1 occurrences)
+41. explore                        (1 occurrences)
+42. leverage                       (1 occurrences)
+43. exist                          (1 occurrences)
+44. location                       (1 occurrences)
+45. verification                   (1 occurrences)
+46. feature                        (1 occurrences)
+47. concern                        (1 occurrences)
+48. effort                         (1 occurrences)
+49. collaborate                    (1 occurrences)
+50. ic                             (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. ai era
+ 2. economic 
+ dynamism
+ 3. novel military capability
+ 4. foreign adversary access
+ 5. geostrategic competition
+ 6. national 
+ security
+ 7. creative approach
+ 8. recommend policy actions
+ 9. new effort
+10. ic official
+11. ai compute
+12. possible country
+13. 
+ enhance monitoring
+14. high risk

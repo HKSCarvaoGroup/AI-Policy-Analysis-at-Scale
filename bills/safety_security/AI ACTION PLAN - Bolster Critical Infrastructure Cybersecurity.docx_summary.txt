@@ -1,0 +1,110 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Bolster Critical Infrastructure Cybersecurity.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Bolster Critical Infrastructure Cybersecurity.docx
+  Category: safety_security
+  Processed: 2026-01-21 02:36:33
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,632 characters
+Total tokens: 128
+Unique tokens: 95
+Total phrases: 28
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. critical                       (6 occurrences)
+ 2. infrastructure                 (5 occurrences)
+ 3. cyber                          (4 occurrences)
+ 4. threat                         (4 occurrences)
+ 5. sharing                        (4 occurrences)
+ 6. tool                           (3 occurrences)
+ 7. sector                         (3 occurrences)
+ 8. vulnerability                  (3 occurrences)
+ 9. maintain                       (2 occurrences)
+10. robust                         (2 occurrences)
+11. defensive                      (2 occurrences)
+12. adversarial                    (2 occurrences)
+13. security                       (2 occurrences)
+14. information                    (2 occurrences)
+15. lead                           (2 occurrences)
+16. dhs                            (2 occurrences)
+17. private                        (2 occurrences)
+18. bolster                        (1 occurrences)
+19. cybersecurity                  (1 occurrences)
+20. advance                        (1 occurrences)
+21. coding                         (1 occurrences)
+22. software                       (1 occurrences)
+23. engineering                    (1 occurrences)
+24. capability                     (1 occurrences)
+25. utility                        (1 occurrences)
+26. offense                        (1 occurrences)
+27. defense                        (1 occurrences)
+28. expand                         (1 occurrences)
+29. posture                        (1 occurrences)
+30. especially                     (1 occurrences)
+31. important                      (1 occurrences)
+32. owner                          (1 occurrences)
+33. operate                        (1 occurrences)
+34. limited                        (1 occurrences)
+35. financial                      (1 occurrences)
+36. resource                       (1 occurrences)
+37. fortunately                    (1 occurrences)
+38. excellent                      (1 occurrences)
+39. continue                       (1 occurrences)
+40. adoption                       (1 occurrences)
+41. enable                         (1 occurrences)
+42. cyberdefensive                 (1 occurrences)
+43. provider                       (1 occurrences)
+44. stay                           (1 occurrences)
+45. ahead                          (1 occurrences)
+46. emerge                         (1 occurrences)
+47. expose                         (1 occurrences)
+48. safety                         (1 occurrences)
+49. homeland                       (1 occurrences)
+50. application                    (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. critical infrastructure cybersecurity
+ 2. ai system
+ 3. 
+ utility
+ 4. cyber offense
+ 5. critical 
+ infrastructure
+ 6. limited financial resource
+ 7. ai system
+ 8. excellent defensive tool
+ 9. continue adoption
+10. critical 
+ infrastructure
+11. emerge threat
+12. cyber critical infrastructure
+13. ai 
+ system
+14. adversarial threat
+15. performance shift
+16. datum poisoning
+17. adversarial example attack
+18. recommend policy actions
+19. ai information sharing
+20. analysis center
+21. ai isac
+22. private sector entity
+23. ai specific vulnerability
+24. collaborative consolidated sharing
+25. known ai vulnerability
+26. federal agency
+27. private sector
+28. 
+ process

@@ -1,0 +1,129 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: Executive Order 14277—Advancing Artificial Intelligence Education for American Youth
+================================================================================
+
+Document Information:
+  Title: Executive Order 14277—Advancing Artificial Intelligence Education for American Youth
+  Category: industrial_policy
+  Processed: 2026-01-21 02:36:03
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 13,694 characters
+Total tokens: 907
+Unique tokens: 380
+Total phrases: 215
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. education                      (30 occurrences)
+ 2. task                           (17 occurrences)
+ 3. program                        (15 occurrences)
+ 4. training                       (13 occurrences)
+ 5. labor                          (12 occurrences)
+ 6. agency                         (12 occurrences)
+ 7. law                            (12 occurrences)
+ 8. industry                       (11 occurrences)
+ 9. student                        (11 occurrences)
+10. opportunity                    (10 occurrences)
+11. skill                          (9 occurrences)
+12. educator                       (9 occurrences)
+13. resource                       (9 occurrences)
+14. grant                          (9 occurrences)
+15. workforce                      (8 occurrences)
+16. development                    (8 occurrences)
+17. challenge                      (8 occurrences)
+18. applicable                     (8 occurrences)
+19. youth                          (7 occurrences)
+20. utilize                        (7 occurrences)
+21. develop                        (7 occurrences)
+22. policy                         (7 occurrences)
+23. science                        (7 occurrences)
+24. consistent                     (7 occurrences)
+25. exist                          (7 occurrences)
+26. improve                        (6 occurrences)
+27. appropriate                    (6 occurrences)
+28. state                          (6 occurrences)
+29. relate                         (6 occurrences)
+30. encourage                      (6 occurrences)
+31. funding                        (6 occurrences)
+32. public                         (6 occurrences)
+33. partnership                    (6 occurrences)
+34. high                           (6 occurrences)
+35. create                         (5 occurrences)
+36. educational                    (5 occurrences)
+37. integrate                      (5 occurrences)
+38. teacher                        (5 occurrences)
+39. promote                        (5 occurrences)
+40. nsf                            (5 occurrences)
+41. implement                      (5 occurrences)
+42. support                        (5 occurrences)
+43. identify                       (5 occurrences)
+44. discretionary                  (5 occurrences)
+45. prioritize                     (5 occurrences)
+46. fund                           (5 occurrences)
+47. local                          (5 occurrences)
+48. base                           (5 occurrences)
+49. american                       (4 occurrences)
+50. work                           (4 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. artificial intelligence education
+ 2. artificial intelligence
+ 3. modern world
+ 4. united states
+ 5. global leader
+ 6. technological revolution
+ 7. nation youth
+ 8. ai technology
+ 9. ai competency
+10. foundational knowledge
+11. increasingly digital society
+12. early learning
+13. ai concept
+14. 
+ demystifie
+15. powerful technology
+16. 
+ generation
+17. american ai innovator
+18. new height
+19. train student
+20. educational outcome
+21. professional development program
+22. ai education
+23. complex evolve field
+24. industry leader
+25. ai skilled workforce
+26. educational program
+27. essential ai skill
+28. learn pathway
+29. ai education
+30. twelfth grade
+31. lifelong learner
+32. new skill
+33. change workforce
+34. strong framework
+35. comprehensive teacher training
+36. workforce development
+37. early stage
+38. educational journey
+39. postsecondary education
+40. critical thinking
+41. nation leadership
+42. ai drive future
+43. 2 policy
+44. united states
+45. ai literacy
+46. appropriate integration
+47. comprehensive ai training
+48. early exposure
+49. ai concept
+50. ai ready workforce

@@ -1,0 +1,144 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: s4230_118th_congress
+================================================================================
+
+Document Information:
+  Title: s4230_118th_congress
+  Category: safety_security
+  Processed: 2026-01-21 02:36:52
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 13,574 characters
+Total tokens: 755
+Unique tokens: 300
+Total phrases: 138
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. security                       (37 occurrences)
+ 2. vulnerability                  (23 occurrences)
+ 3. incident                       (18 occurrences)
+ 4. process                        (16 occurrences)
+ 5. safety                         (13 occurrences)
+ 6. information                    (11 occurrences)
+ 7. national                       (11 occurrences)
+ 8. risk                           (10 occurrences)
+ 9. associate                      (10 occurrences)
+10. institute                      (10 occurrences)
+11. database                       (10 occurrences)
+12. committee                      (10 occurrences)
+13. term                           (8 occurrences)
+14. infrastructure                 (8 occurrences)
+15. agency                         (8 occurrences)
+16. model                          (8 occurrences)
+17. party                          (7 occurrences)
+18. later                          (7 occurrences)
+19. ensure                         (7 occurrences)
+20. extent                         (7 occurrences)
+21. develop                        (7 occurrences)
+22. relevant                       (7 occurrences)
+23. secure                         (6 occurrences)
+24. voluntary                      (6 occurrences)
+25. enactment                      (6 occurrences)
+26. standards                      (6 occurrences)
+27. management                     (6 occurrences)
+28. researcher                     (6 occurrences)
+29. reporting                      (6 occurrences)
+30. supply                         (6 occurrences)
+31. chain                          (6 occurrences)
+32. characteristic                 (5 occurrences)
+33. procedure                      (5 occurrences)
+34. great                          (5 occurrences)
+35. practicable                    (5 occurrences)
+36. cybersecurity                  (5 occurrences)
+37. sector                         (5 occurrences)
+38. public                         (5 occurrences)
+39. common                         (5 occurrences)
+40. program                        (5 occurrences)
+41. test                           (5 occurrences)
+42. proprietary                    (5 occurrences)
+43. access                         (5 occurrences)
+44. confidentiality                (4 occurrences)
+45. availability                   (4 occurrences)
+46. base                           (4 occurrences)
+47. initiate                       (4 occurrences)
+48. mechanism                      (4 occurrences)
+49. relate                         (4 occurrences)
+50. center                         (4 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. security safety incident
+ 2. artificial intelligence
+ 3. 
+ purpose
+ 4. short title
+ 5. physical psychological harm
+ 6. human life
+ 7. 
+ extraction
+ 8. artificial intelligence system
+ 9. 
+ confidentiality
+10. adjacent system
+11. 
+ weakness
+12. artificial intelligence system
+13. data poisoning
+14. artificial intelligence system
+15. 
+ confidentiality
+16. adjacent system
+17. 3 voluntary tracking
+18. artificial 
+ intelligence
+19. 
+ director
+20. national institute
+21. technology shall--
+22. national vulnerability database
+23. 
+ institute
+24. great extent
+25. vulnerability management
+26. b voluntary tracking
+27. artificial intelligence security
+28. artificial intelligence safety
+29. 1 year
+30. public sector organization
+31. civil society group
+32. academic researcher
+33. 
+ institute
+34. affected 
+ party
+35. ii leverage
+36. great extent
+37. possible standardized disclosure
+38. information 
+ retrieval
+39. appropriate taxonomy
+40. relevant 
+ characteristic
+41. relevant 
+ criterion
+42. 2 identification
+43. relevant 
+ information
+44. describe 
+ incident
+45. b priorities.--in
+46. database case
+47. united states
+48. 
+ voluntary database
+49. public report
+50. incident 
+ description

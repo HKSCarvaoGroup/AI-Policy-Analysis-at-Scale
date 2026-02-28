@@ -1,0 +1,130 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: Executive Order 14141 Advancing United States Leadership in Artificial Intelligence Infrastructure
+================================================================================
+
+Document Information:
+  Title: Executive Order 14141 Advancing United States Leadership in Artificial Intelligence Infrastructure
+  Category: industrial_policy
+  Processed: 2026-01-21 02:36:02
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 80,919 characters
+Total tokens: 5,243
+Unique tokens: 1,111
+Total phrases: 1,124
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. infrastructure                 (122 occurrences)
+ 2. energy                         (112 occurrences)
+ 3. site                           (103 occurrences)
+ 4. appropriate                    (91 occurrences)
+ 5. federal                        (89 occurrences)
+ 6. center                         (71 occurrences)
+ 7. transmission                   (63 occurrences)
+ 8. development                    (49 occurrences)
+ 9. clean                          (48 occurrences)
+10. defense                        (48 occurrences)
+11. identify                       (43 occurrences)
+12. power                          (42 occurrences)
+13. national                       (41 occurrences)
+14. consistent                     (41 occurrences)
+15. resource                       (41 occurrences)
+16. develop                        (40 occurrences)
+17. frontier                       (40 occurrences)
+18. security                       (39 occurrences)
+19. generation                     (39 occurrences)
+20. agency                         (37 occurrences)
+21. operation                      (34 occurrences)
+22. term                           (34 occurrences)
+23. work                           (33 occurrences)
+24. describe                       (33 occurrences)
+25. operate                        (32 occurrences)
+26. plan                           (32 occurrences)
+27. applicable                     (32 occurrences)
+28. consultation                   (30 occurrences)
+29. interior                       (30 occurrences)
+30. information                    (28 occurrences)
+31. construction                   (27 occurrences)
+32. capacity                       (26 occurrences)
+33. project                        (26 occurrences)
+34. need                           (25 occurrences)
+35. relevant                       (25 occurrences)
+36. electricity                    (23 occurrences)
+37. facility                       (23 occurrences)
+38. interconnection                (23 occurrences)
+39. geothermal                     (22 occurrences)
+40. law                            (22 occurrences)
+41. ensure                         (21 occurrences)
+42. model                          (21 occurrences)
+43. high                           (21 occurrences)
+44. advance                        (20 occurrences)
+45. relate                         (20 occurrences)
+46. support                        (20 occurrences)
+47. cost                           (19 occurrences)
+48. public                         (19 occurrences)
+49. organization                   (19 occurrences)
+50. review                         (18 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. united states leadership
+ 2. artificial intelligence
+ 3. defining technology
+ 4. recent advancement
+ 5. rapidly grow relevance
+ 6. national security
+ 7. military capability
+ 8. intelligence analysis
+ 9. build ai
+10. united states
+11. national security
+12. united states government
+13. national security mission
+14. united states
+15. country infrastructure
+16. powerful ai tool
+17. significant implication
+18. united states
+19. time frame
+20. united states leadership
+21. ai development
+22. build ai
+23. united states
+24. advanced computing cluster
+25. ai model
+26. 
+ energy infrastructure
+27. ai electricity
+28. computational need
+29. critical 
+ component
+30. ai infrastructure
+31. construction material
+32. advanced electronic
+33. future frontier ai
+34. united states
+35. domestic ai infrastructure
+36. clean energy technology
+37. future economy
+38. nuclear energy
+39. united states
+40. large one
+41. ai infrastructure benefit
+42. national security
+43. economic competitiveness
+44. energy infrastructure
+45. united states leadership
+46. 2 policy
+47. united states
+48. ai infrastructure
+49. data center
+50. united 
+ states

@@ -1,0 +1,479 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Promote Mature Federal Capacity for AI Incident Response.docx",
+    "category": "safety_security",
+    "processed_date": "2026-01-21T02:36:33.918444"
+  },
+  "statistics": {
+    "raw_text_length": 1587,
+    "total_tokens": 122,
+    "total_phrases": 22,
+    "unique_tokens": 90
+  },
+  "tokens": [
+    "promote",
+    "mature",
+    "federal",
+    "capacity",
+    "incident",
+    "response",
+    "proliferation",
+    "prudent",
+    "planning",
+    "ensure",
+    "fail",
+    "impact",
+    "critical",
+    "service",
+    "infrastructure",
+    "minimized",
+    "response",
+    "imminent",
+    "prepare",
+    "eventuality",
+    "government",
+    "promote",
+    "development",
+    "incorporation",
+    "incident",
+    "response",
+    "action",
+    "exist",
+    "incident",
+    "response",
+    "doctrine",
+    "good",
+    "practice",
+    "public",
+    "private",
+    "sector",
+    "recommend",
+    "policy",
+    "actions",
+    "lead",
+    "nist",
+    "doc",
+    "caisi",
+    "partner",
+    "cybersecurity",
+    "industry",
+    "ensure",
+    "standard",
+    "response",
+    "framework",
+    "good",
+    "practice",
+    "technical",
+    "capability",
+    "fly",
+    "away",
+    "kit",
+    "incident",
+    "response",
+    "team",
+    "modify",
+    "cybersecurity",
+    "infrastructure",
+    "security",
+    "agency",
+    "cybersecurity",
+    "incident",
+    "vulnerability",
+    "response",
+    "playbook",
+    "incorporate",
+    "consideration",
+    "chief",
+    "information",
+    "security",
+    "officer",
+    "consult",
+    "chief",
+    "officer",
+    "senior",
+    "agency",
+    "officials",
+    "privacy",
+    "caisi",
+    "doc",
+    "agency",
+    "official",
+    "appropriate",
+    "agency",
+    "update",
+    "subordinate",
+    "playbook",
+    "accordingly",
+    "lead",
+    "dod",
+    "dhs",
+    "odni",
+    "coordination",
+    "ostp",
+    "nsc",
+    "omb",
+    "office",
+    "national",
+    "cyber",
+    "encourage",
+    "responsible",
+    "sharing",
+    "vulnerability",
+    "information",
+    "ongoing",
+    "effort",
+    "implement",
+    "executive",
+    "sustain",
+    "select",
+    "efforts",
+    "strengthen",
+    "nation",
+    "cybersecurity",
+    "amending",
+    "executive",
+    "executive"
+  ],
+  "phrases": [
+    "mature federal capacity",
+    "ai incident response",
+    "ai technology",
+    "prudent planning",
+    "critical service",
+    "u.s. \n government",
+    "good practice",
+    "public private sector",
+    "recommend policy actions",
+    "incident response team",
+    "cybersecurity incident",
+    "vulnerability response",
+    "ai system",
+    "chief ai officer",
+    "agency official",
+    "subordinate playbook",
+    "national cyber director",
+    "responsible \n sharing",
+    "ai vulnerability information",
+    "ongoing effort",
+    "executive order",
+    "select efforts"
+  ],
+  "token_frequencies": {
+    "response": 7,
+    "incident": 5,
+    "cybersecurity": 4,
+    "agency": 4,
+    "executive": 3,
+    "promote": 2,
+    "ensure": 2,
+    "infrastructure": 2,
+    "good": 2,
+    "practice": 2,
+    "lead": 2,
+    "doc": 2,
+    "caisi": 2,
+    "security": 2,
+    "vulnerability": 2,
+    "playbook": 2,
+    "chief": 2,
+    "information": 2,
+    "officer": 2,
+    "mature": 1,
+    "federal": 1,
+    "capacity": 1,
+    "proliferation": 1,
+    "prudent": 1,
+    "planning": 1,
+    "fail": 1,
+    "impact": 1,
+    "critical": 1,
+    "service": 1,
+    "minimized": 1,
+    "imminent": 1,
+    "prepare": 1,
+    "eventuality": 1,
+    "government": 1,
+    "development": 1,
+    "incorporation": 1,
+    "action": 1,
+    "exist": 1,
+    "doctrine": 1,
+    "public": 1,
+    "private": 1,
+    "sector": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "nist": 1,
+    "partner": 1,
+    "industry": 1,
+    "standard": 1,
+    "framework": 1,
+    "technical": 1,
+    "capability": 1,
+    "fly": 1,
+    "away": 1,
+    "kit": 1,
+    "team": 1,
+    "modify": 1,
+    "incorporate": 1,
+    "consideration": 1,
+    "consult": 1,
+    "senior": 1,
+    "officials": 1,
+    "privacy": 1,
+    "official": 1,
+    "appropriate": 1,
+    "update": 1,
+    "subordinate": 1,
+    "accordingly": 1,
+    "dod": 1,
+    "dhs": 1,
+    "odni": 1,
+    "coordination": 1,
+    "ostp": 1,
+    "nsc": 1,
+    "omb": 1,
+    "office": 1,
+    "national": 1,
+    "cyber": 1,
+    "encourage": 1,
+    "responsible": 1,
+    "sharing": 1,
+    "ongoing": 1,
+    "effort": 1,
+    "implement": 1,
+    "sustain": 1,
+    "select": 1,
+    "efforts": 1,
+    "strengthen": 1,
+    "nation": 1,
+    "amending": 1
+  },
+  "top_tokens": [
+    {
+      "token": "response",
+      "count": 7
+    },
+    {
+      "token": "incident",
+      "count": 5
+    },
+    {
+      "token": "cybersecurity",
+      "count": 4
+    },
+    {
+      "token": "agency",
+      "count": 4
+    },
+    {
+      "token": "executive",
+      "count": 3
+    },
+    {
+      "token": "promote",
+      "count": 2
+    },
+    {
+      "token": "ensure",
+      "count": 2
+    },
+    {
+      "token": "infrastructure",
+      "count": 2
+    },
+    {
+      "token": "good",
+      "count": 2
+    },
+    {
+      "token": "practice",
+      "count": 2
+    },
+    {
+      "token": "lead",
+      "count": 2
+    },
+    {
+      "token": "doc",
+      "count": 2
+    },
+    {
+      "token": "caisi",
+      "count": 2
+    },
+    {
+      "token": "security",
+      "count": 2
+    },
+    {
+      "token": "vulnerability",
+      "count": 2
+    },
+    {
+      "token": "playbook",
+      "count": 2
+    },
+    {
+      "token": "chief",
+      "count": 2
+    },
+    {
+      "token": "information",
+      "count": 2
+    },
+    {
+      "token": "officer",
+      "count": 2
+    },
+    {
+      "token": "mature",
+      "count": 1
+    },
+    {
+      "token": "federal",
+      "count": 1
+    },
+    {
+      "token": "capacity",
+      "count": 1
+    },
+    {
+      "token": "proliferation",
+      "count": 1
+    },
+    {
+      "token": "prudent",
+      "count": 1
+    },
+    {
+      "token": "planning",
+      "count": 1
+    },
+    {
+      "token": "fail",
+      "count": 1
+    },
+    {
+      "token": "impact",
+      "count": 1
+    },
+    {
+      "token": "critical",
+      "count": 1
+    },
+    {
+      "token": "service",
+      "count": 1
+    },
+    {
+      "token": "minimized",
+      "count": 1
+    },
+    {
+      "token": "imminent",
+      "count": 1
+    },
+    {
+      "token": "prepare",
+      "count": 1
+    },
+    {
+      "token": "eventuality",
+      "count": 1
+    },
+    {
+      "token": "government",
+      "count": 1
+    },
+    {
+      "token": "development",
+      "count": 1
+    },
+    {
+      "token": "incorporation",
+      "count": 1
+    },
+    {
+      "token": "action",
+      "count": 1
+    },
+    {
+      "token": "exist",
+      "count": 1
+    },
+    {
+      "token": "doctrine",
+      "count": 1
+    },
+    {
+      "token": "public",
+      "count": 1
+    },
+    {
+      "token": "private",
+      "count": 1
+    },
+    {
+      "token": "sector",
+      "count": 1
+    },
+    {
+      "token": "recommend",
+      "count": 1
+    },
+    {
+      "token": "policy",
+      "count": 1
+    },
+    {
+      "token": "actions",
+      "count": 1
+    },
+    {
+      "token": "nist",
+      "count": 1
+    },
+    {
+      "token": "partner",
+      "count": 1
+    },
+    {
+      "token": "industry",
+      "count": 1
+    },
+    {
+      "token": "standard",
+      "count": 1
+    },
+    {
+      "token": "framework",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "mature federal capacity",
+    "ai incident response",
+    "ai technology",
+    "prudent planning",
+    "critical service",
+    "u.s. \n government",
+    "good practice",
+    "public private sector",
+    "recommend policy actions",
+    "incident response team",
+    "cybersecurity incident",
+    "vulnerability response",
+    "ai system",
+    "chief ai officer",
+    "agency official",
+    "subordinate playbook",
+    "national cyber director",
+    "responsible \n sharing",
+    "ai vulnerability information",
+    "ongoing effort",
+    "executive order",
+    "select efforts"
+  ]
+}

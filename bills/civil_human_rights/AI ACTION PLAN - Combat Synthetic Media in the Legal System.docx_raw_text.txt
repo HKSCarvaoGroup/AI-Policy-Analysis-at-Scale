@@ -1,0 +1,20 @@
+Combat Synthetic Media in the Legal System
+One risk of AI that has become apparent to many Americans is malicious
+deepfakes, whether they be audio recordings, videos, or photos. While
+President Trump has already signed the TAKE IT DOWN Act, which was
+championed by First Lady Melania Trump and intended to protect against
+sexually explicit, non-consensual deepfakes, additional action is needed. 19 In
+particular, AI-generated media may present novel challenges to the legal
+system. For example, fake evidence could be used to attempt to deny justice to
+both plaintiffs and defendants. The Administration must give the courts and law
+enforcement the tools they need to overcome these new challenges.
+Recommended Policy Actions
+• Led by NIST at DOC, consider developing NIST’s Guardians of Forensic
+Evidence deepfake evaluation program into a formal guideline and a
+companion voluntary forensic benchmark.20
+• Led by the Department of Justice (DOJ), issue guidance to agencies that
+engage in adjudications to explore adopting a deepfake standard similar to
+the proposed Federal Rules of Evidence Rule 901(c) under consideration
+by the Advisory Committee on Evidence Rules.
+• Led by DOJ’s Office of Legal Policy, file formal comments on any proposed
+deepfake-related additions to the Federal Rules of Evidence.

@@ -1,0 +1,305 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Advance the Science of AI.docx",
+    "category": "industrial_policy",
+    "processed_date": "2026-01-21T02:35:53.121834"
+  },
+  "statistics": {
+    "raw_text_length": 675,
+    "total_tokens": 48,
+    "total_phrases": 12,
+    "unique_tokens": 42
+  },
+  "tokens": [
+    "advance",
+    "science",
+    "llms",
+    "generative",
+    "represent",
+    "paradigm",
+    "shift",
+    "science",
+    "future",
+    "breakthrough",
+    "similarly",
+    "transform",
+    "possible",
+    "imperative",
+    "remain",
+    "lead",
+    "pioneer",
+    "breakthrough",
+    "begin",
+    "strategic",
+    "targeted",
+    "investment",
+    "promising",
+    "path",
+    "frontier",
+    "recommend",
+    "policy",
+    "actions",
+    "prioritize",
+    "investment",
+    "theoretical",
+    "computational",
+    "experimental",
+    "research",
+    "preserve",
+    "america",
+    "leadership",
+    "discover",
+    "transformative",
+    "paradigm",
+    "advance",
+    "capability",
+    "reflect",
+    "priority",
+    "forthcoming",
+    "national",
+    "strategic",
+    "plan"
+  ],
+  "phrases": [
+    "generative ai system",
+    "paradigm shift",
+    "\n science",
+    "future breakthrough",
+    "united states",
+    "lead pioneer",
+    "\n breakthrough",
+    "strategic targeted investment",
+    "\n promising path",
+    "recommend policy actions",
+    "america leadership",
+    "\n priority"
+  ],
+  "token_frequencies": {
+    "advance": 2,
+    "science": 2,
+    "paradigm": 2,
+    "breakthrough": 2,
+    "strategic": 2,
+    "investment": 2,
+    "llms": 1,
+    "generative": 1,
+    "represent": 1,
+    "shift": 1,
+    "future": 1,
+    "similarly": 1,
+    "transform": 1,
+    "possible": 1,
+    "imperative": 1,
+    "remain": 1,
+    "lead": 1,
+    "pioneer": 1,
+    "begin": 1,
+    "targeted": 1,
+    "promising": 1,
+    "path": 1,
+    "frontier": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "prioritize": 1,
+    "theoretical": 1,
+    "computational": 1,
+    "experimental": 1,
+    "research": 1,
+    "preserve": 1,
+    "america": 1,
+    "leadership": 1,
+    "discover": 1,
+    "transformative": 1,
+    "capability": 1,
+    "reflect": 1,
+    "priority": 1,
+    "forthcoming": 1,
+    "national": 1,
+    "plan": 1
+  },
+  "top_tokens": [
+    {
+      "token": "advance",
+      "count": 2
+    },
+    {
+      "token": "science",
+      "count": 2
+    },
+    {
+      "token": "paradigm",
+      "count": 2
+    },
+    {
+      "token": "breakthrough",
+      "count": 2
+    },
+    {
+      "token": "strategic",
+      "count": 2
+    },
+    {
+      "token": "investment",
+      "count": 2
+    },
+    {
+      "token": "llms",
+      "count": 1
+    },
+    {
+      "token": "generative",
+      "count": 1
+    },
+    {
+      "token": "represent",
+      "count": 1
+    },
+    {
+      "token": "shift",
+      "count": 1
+    },
+    {
+      "token": "future",
+      "count": 1
+    },
+    {
+      "token": "similarly",
+      "count": 1
+    },
+    {
+      "token": "transform",
+      "count": 1
+    },
+    {
+      "token": "possible",
+      "count": 1
+    },
+    {
+      "token": "imperative",
+      "count": 1
+    },
+    {
+      "token": "remain",
+      "count": 1
+    },
+    {
+      "token": "lead",
+      "count": 1
+    },
+    {
+      "token": "pioneer",
+      "count": 1
+    },
+    {
+      "token": "begin",
+      "count": 1
+    },
+    {
+      "token": "targeted",
+      "count": 1
+    },
+    {
+      "token": "promising",
+      "count": 1
+    },
+    {
+      "token": "path",
+      "count": 1
+    },
+    {
+      "token": "frontier",
+      "count": 1
+    },
+    {
+      "token": "recommend",
+      "count": 1
+    },
+    {
+      "token": "policy",
+      "count": 1
+    },
+    {
+      "token": "actions",
+      "count": 1
+    },
+    {
+      "token": "prioritize",
+      "count": 1
+    },
+    {
+      "token": "theoretical",
+      "count": 1
+    },
+    {
+      "token": "computational",
+      "count": 1
+    },
+    {
+      "token": "experimental",
+      "count": 1
+    },
+    {
+      "token": "research",
+      "count": 1
+    },
+    {
+      "token": "preserve",
+      "count": 1
+    },
+    {
+      "token": "america",
+      "count": 1
+    },
+    {
+      "token": "leadership",
+      "count": 1
+    },
+    {
+      "token": "discover",
+      "count": 1
+    },
+    {
+      "token": "transformative",
+      "count": 1
+    },
+    {
+      "token": "capability",
+      "count": 1
+    },
+    {
+      "token": "reflect",
+      "count": 1
+    },
+    {
+      "token": "priority",
+      "count": 1
+    },
+    {
+      "token": "forthcoming",
+      "count": 1
+    },
+    {
+      "token": "national",
+      "count": 1
+    },
+    {
+      "token": "plan",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "generative ai system",
+    "paradigm shift",
+    "\n science",
+    "future breakthrough",
+    "united states",
+    "lead pioneer",
+    "\n breakthrough",
+    "strategic targeted investment",
+    "\n promising path",
+    "recommend policy actions",
+    "america leadership",
+    "\n priority"
+  ]
+}

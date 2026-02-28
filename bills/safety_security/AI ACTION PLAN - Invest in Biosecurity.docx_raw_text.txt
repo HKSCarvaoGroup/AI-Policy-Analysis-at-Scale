@@ -1,0 +1,20 @@
+Invest in Biosecurity
+AI will unlock nearly limitless potential in biology: cures for new diseases, novel
+industrial use cases, and more. At the same time, it could create new pathways
+for malicious actors to synthesize harmful pathogens and other biomolecules.
+The solution to this problem is a multi-tiered approach designed to screen for
+malicious actors, along with new tools and infrastructure for more effective
+screening. As these tools, policies, and enforcement mechanisms mature, it will
+be essential to work with allies and partners to ensure international adoption.
+Recommended Policy Actions
+• Require all institutions receiving Federal funding for scientific research to
+use nucleic acid synthesis tools and synthesis providers that have robust
+nucleic acid sequence screening and customer verification procedures.
+Create enforcement mechanisms for this requirement rather than relying
+on voluntary attestation.
+• Led by OSTP, convene government and industry actors to develop a
+mechanism to facilitate data sharing between nucleic acid synthesis
+providers to screen for potentially fraudulent or malicious customers.
+• Build, maintain, and update as necessary national security-related AI
+evaluations through collaboration between CAISI at DOC, national security
+agencies, and relevant research institutions.

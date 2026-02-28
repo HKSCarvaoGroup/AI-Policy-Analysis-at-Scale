@@ -1,0 +1,112 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Remove Red Tape and Onerous Regulation.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Remove Red Tape and Onerous Regulation.docx
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:54
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 2,295 characters
+Total tokens: 177
+Unique tokens: 123
+Total phrases: 30
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. federal                        (9 occurrences)
+ 2. state                          (6 occurrences)
+ 3. funding                        (5 occurrences)
+ 4. innovation                     (4 occurrences)
+ 5. lead                           (4 occurrences)
+ 6. agency                         (4 occurrences)
+ 7. regulatory                     (3 occurrences)
+ 8. unduly                         (3 occurrences)
+ 9. policy                         (3 occurrences)
+10. hinder                         (3 occurrences)
+11. work                           (3 occurrences)
+12. red                            (2 occurrences)
+13. tape                           (2 occurrences)
+14. onerous                        (2 occurrences)
+15. executive                      (2 occurrences)
+16. regime                         (2 occurrences)
+17. relate                         (2 occurrences)
+18. interfere                      (2 occurrences)
+19. law                            (2 occurrences)
+20. office                         (2 occurrences)
+21. appropriate                    (2 occurrences)
+22. omb                            (2 occurrences)
+23. consistent                     (2 occurrences)
+24. ensure                         (2 occurrences)
+25. communications                 (2 occurrences)
+26. commission                     (2 occurrences)
+27. review                         (2 occurrences)
+28. ftc                            (2 occurrences)
+29. burden                         (2 occurrences)
+30. remove                         (1 occurrences)
+31. maintain                       (1 occurrences)
+32. global                         (1 occurrences)
+33. leadership                     (1 occurrences)
+34. america                        (1 occurrences)
+35. private                        (1 occurrences)
+36. sector                         (1 occurrences)
+37. unencumbered                   (1 occurrences)
+38. bureaucratic                   (1 occurrences)
+39. president                      (1 occurrences)
+40. trump                          (1 occurrences)
+41. take                           (1 occurrences)
+42. multiple                       (1 occurrences)
+43. step                           (1 occurrences)
+44. goal                           (1 occurrences)
+45. rescind                        (1 occurrences)
+46. biden                          (1 occurrences)
+47. foreshadow                     (1 occurrences)
+48. far                            (1 occurrences)
+49. important                      (1 occurrences)
+50. smother                        (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. red tape
+ 2. onerous regulation
+ 3. global leadership
+ 4. america private sector
+ 5. bureaucratic red tape
+ 6. president trump
+ 7. multiple step
+ 8. biden executive order
+ 9. early stage
+10. state federal level
+11. federal government
+12. burdensome ai regulation
+13. state right
+14. prudent law
+15. recommend policy actions
+16. science technology policy
+17. current federal regulation
+18. relevant federal agency
+19. appropriate 
+ action
+20. executive 
+ order
+21. 
+ federal agency
+22. federal agency
+23. applicable law
+24. funding decision
+25. federal communications commission
+26. agency ability
+27. 
+ communications act
+28. 
+ previous administration
+29. ftc final order
+30. consent decree

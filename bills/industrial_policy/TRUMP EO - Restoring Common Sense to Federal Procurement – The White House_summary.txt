@@ -1,0 +1,135 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: TRUMP EO - Restoring Common Sense to Federal Procurement – The White House
+================================================================================
+
+Document Information:
+  Title: TRUMP EO - Restoring Common Sense to Federal Procurement – The White House
+  Category: industrial_policy
+  Processed: 2026-01-21 02:36:03
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 6,935 characters
+Total tokens: 430
+Unique tokens: 233
+Total phrases: 91
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. far                            (31 occurrences)
+ 2. agency                         (17 occurrences)
+ 3. federal                        (12 occurrences)
+ 4. procurement                    (11 occurrences)
+ 5. acquisition                    (11 occurrences)
+ 6. administrator                  (9 occurrences)
+ 7. policy                         (8 occurrences)
+ 8. council                        (8 occurrences)
+ 9. executive                      (6 occurrences)
+10. objective                      (5 occurrences)
+11. law                            (5 occurrences)
+12. reform                         (5 occurrences)
+13. government                     (4 occurrences)
+14. year                           (4 occurrences)
+15. public                         (4 occurrences)
+16. regulatory                     (4 occurrences)
+17. office                         (4 occurrences)
+18. statute                        (4 occurrences)
+19. appropriate                    (4 occurrences)
+20. create                         (3 occurrences)
+21. national                       (3 occurrences)
+22. defense                        (3 occurrences)
+23. management                     (3 occurrences)
+24. ensure                         (3 occurrences)
+25. supplemental                   (3 occurrences)
+26. identify                       (3 occurrences)
+27. issue                          (3 occurrences)
+28. memorandum                     (3 occurrences)
+29. guidance                       (3 occurrences)
+30. final                          (3 occurrences)
+31. rule                           (3 occurrences)
+32. accordance                     (3 occurrences)
+33. promulgate                     (3 occurrences)
+34. good                           (2 occurrences)
+35. service                        (2 occurrences)
+36. business                       (2 occurrences)
+37. implement                      (2 occurrences)
+38. codify                         (2 occurrences)
+39. basis                          (2 occurrences)
+40. product                        (2 occurrences)
+41. comprehensive                  (2 occurrences)
+42. regulations                    (2 occurrences)
+43. barrier                        (2 occurrences)
+44. prudent                        (2 occurrences)
+45. american                       (2 occurrences)
+46. expenditure                    (2 occurrences)
+47. unnecessary                    (2 occurrences)
+48. advance                        (2 occurrences)
+49. remove                         (2 occurrences)
+50. contain                        (2 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. common sense
+ 2. federal government
+ 3. large buyer
+ 4. federal government
+ 5. federal acquisition regulation
+ 6. uniform procedure
+ 7. executive department
+ 8. federal acquisition system
+ 9. timely basis
+10. good value product
+11. 
+ public trust
+12. public policy objective
+13. 2,000 page
+14. onerous bureaucracy
+15. federal procurement
+16. consistently negative assessment
+17. 
+ efficiency
+18. comprehensive study
+19. 2019 report
+20. advisory panel
+21. fiscal year
+22. public law
+23. acquisition procurement policy
+24. prudent vehicle
+25. federal 
+ government
+26. harmful effect
+27. american taxpayer
+28. commercial product
+29. office supply
+30. 
+ management
+31. 
+ comprehensive reform
+32. executive order
+33. unleash prosperity
+34. executive branch
+35. unnecessary regulatory burden
+36. american 
+ people
+37. 2 policy
+38. united states
+39. undue barrier
+40. unnecessary regulation
+41. far provision
+42. federal acquisition regulation
+43. 
+ code
+44. federal regulations
+45. b administrator
+46. c agency
+47. executive department
+48. military department
+49. independent 
+ establishment
+50. 5 u.s.c.

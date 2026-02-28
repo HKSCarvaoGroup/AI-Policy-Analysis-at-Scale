@@ -1,0 +1,137 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: hr2385_119th_congress
+================================================================================
+
+Document Information:
+  Title: hr2385_119th_congress
+  Category: industrial_policy
+  Processed: 2026-01-21 02:36:04
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 25,027 characters
+Total tokens: 1,512
+Unique tokens: 448
+Total phrases: 374
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. nairr                          (95 occurrences)
+ 2. resource                       (65 occurrences)
+ 3. entity                         (39 occurrences)
+ 4. national                       (36 occurrences)
+ 5. research                       (35 occurrences)
+ 6. office                         (33 occurrences)
+ 7. management                     (30 occurrences)
+ 8. program                        (29 occurrences)
+ 9. operating                      (29 occurrences)
+10. steering                       (26 occurrences)
+11. subcommittee                   (25 occurrences)
+12. policy                         (21 occurrences)
+13. science                        (20 occurrences)
+14. access                         (19 occurrences)
+15. term                           (16 occurrences)
+16. advisory                       (15 occurrences)
+17. develop                        (14 occurrences)
+18. agency                         (14 occurrences)
+19. describe                       (13 occurrences)
+20. committee                      (12 occurrences)
+21. federal                        (11 occurrences)
+22. security                       (11 occurrences)
+23. computational                  (10 occurrences)
+24. relate                         (10 occurrences)
+25. development                    (9 occurrences)
+26. funding                        (9 occurrences)
+27. relevant                       (9 occurrences)
+28. process                        (9 occurrences)
+29. base                           (8 occurrences)
+30. member                         (8 occurrences)
+31. code                           (8 occurrences)
+32. employee                       (8 occurrences)
+33. privacy                        (8 occurrences)
+34. guidance                       (8 occurrences)
+35. ensure                         (7 occurrences)
+36. foundation                     (7 occurrences)
+37. performance                    (7 occurrences)
+38. coordination                   (7 occurrences)
+39. eligible                       (7 occurrences)
+40. follow                         (6 occurrences)
+41. select                         (6 occurrences)
+42. review                         (6 occurrences)
+43. coordinate                     (6 occurrences)
+44. oversee                        (6 occurrences)
+45. institute                      (6 occurrences)
+46. standards                      (6 occurrences)
+47. support                        (6 occurrences)
+48. available                      (6 occurrences)
+49. successor                      (6 occurrences)
+50. integrity                      (6 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. short title
+ 2. 
+ american
+ 3. artificial intelligence act
+ 4. 2 finding
+ 5. computational resource
+ 6. large dataset
+ 7. 2 access
+ 8. computational resource
+ 9. artificial intelligence research
+10. large technology company
+11. 3 lack
+12. computational datum resource
+13. insufficient diversity
+14. diverse talent
+15. united 
+ states
+16. united states leadership
+17. artificial intelligence
+18. artificial 
+ intelligence
+19. united states
+20. implementation plan
+21. nairr steering subcommittee.--section
+22. william m.
+23. fiscal year
+24. redesignate subsection
+25. operate entity
+26. program management office
+27. ` resource
+28. 
+ interagency committee
+29. steering subcommittee
+30. 
+ section
+31. science technology policy
+32. science technology policy
+33. assistant chair
+34. nairr steering subcommittee
+35. predetermine schedule
+36. interagency 
+ committee
+37. nairr steering subcommittee
+38. 
+ director determines--
+39. ` `
+40. substantial expertise
+41. artificial intelligence research
+42. ` ` c
+43. significant relationship
+44. nairr steering subcommittee
+45. 
+ office
+46. science technology policy
+47. 
+ composition
+48. nairr steering subcommittee
+49. 
+ composition
+50. nairr steering subcommittee

@@ -7,7 +7,6 @@ to congressional data including bill text, metadata, and more.
 
 from typing import Optional, Dict, List
 import requests
-from urllib.parse import urljoin
 import os
 
 # Try to load .env file if python-dotenv is available

@@ -1,0 +1,137 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: California Cartwright Act - Algorithmic Pricing
+================================================================================
+
+Document Information:
+  Title: California Cartwright Act - Algorithmic Pricing
+  Category: antitrust
+  Processed: 2026-01-21 02:35:35
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 5,293 characters
+Total tokens: 321
+Unique tokens: 152
+Total phrases: 55
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. service                        (8 occurrences)
+ 2. law                            (7 occurrences)
+ 3. state                          (7 occurrences)
+ 4. distribute                     (7 occurrences)
+ 5. common                         (7 occurrences)
+ 6. pricing                        (7 occurrences)
+ 7. trust                          (6 occurrences)
+ 8. unlawful                       (6 occurrences)
+ 9. complaint                      (6 occurrences)
+10. cartwright                     (5 occurrences)
+11. trade                          (5 occurrences)
+12. recommend                      (5 occurrences)
+13. product                        (5 occurrences)
+14. crime                          (5 occurrences)
+15. business                       (4 occurrences)
+16. code                           (4 occurrences)
+17. exist                          (4 occurrences)
+18. contract                       (4 occurrences)
+19. combination                    (4 occurrences)
+20. form                           (4 occurrences)
+21. conspiracy                     (4 occurrences)
+22. restrain                       (4 occurrences)
+23. commerce                       (4 occurrences)
+24. price                          (4 occurrences)
+25. commercial                     (4 occurrences)
+26. term                           (4 occurrences)
+27. california                     (4 occurrences)
+28. add                            (3 occurrences)
+29. professions                    (3 occurrences)
+30. antitrust                      (3 occurrences)
+31. contain                        (3 occurrences)
+32. fact                           (3 occurrences)
+33. action                         (3 occurrences)
+34. independent                    (3 occurrences)
+35. set                            (3 occurrences)
+36. local                          (3 occurrences)
+37. constitution                   (3 occurrences)
+38. reimbursement                  (3 occurrences)
+39. meaning                        (3 occurrences)
+40. infraction                     (3 occurrences)
+41. relate                         (2 occurrences)
+42. attorney                       (2 occurrences)
+43. general                        (2 occurrences)
+44. impose                         (2 occurrences)
+45. consumer                       (2 occurrences)
+46. enforcement                    (2 occurrences)
+47. certain                        (2 occurrences)
+48. thing                          (2 occurrences)
+49. sufficient                     (2 occurrences)
+50. actual                         (2 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. business regulation
+ 2. aguiar curry
+ 3. cartwright act
+ 4. exist law
+ 5. attorney general
+ 6. 
+ department
+ 7. legal matter
+ 8. attorney general
+ 9. consumer protection
+10. charitable trust
+11. antitrust 
+ law
+12. exist law
+13. cartwright act
+14. certain act
+15. unlawful restraint
+16. unlawful trust
+17. exist law
+18. cartwright act
+19. f actual allegation
+20. cartwright act
+21. independent 
+ action
+22. common pricing
+23. common pricing algorithm
+24. 
+ similar product
+25. cartwright 
+ act
+26. california constitution
+27. local agency
+28. school district
+29. certain cost
+30. statutory 
+ provision
+31. specified reason
+32. common pricing algorithm
+33. similar product
+34. antitrust law
+35. follow definition
+36. antitrust law
+37. commercial term
+38. 
+ level
+39. 
+ computer
+40. competitor datum
+41. price commercial term
+42. 5 person
+43. end consumer
+44. product 
+ service
+45. independent 
+ contractor
+46. business professions code
+47. f actual allegation
+48. independent action
+49. california constitution
+50. local agency

@@ -1,0 +1,139 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: NDAA
+================================================================================
+
+Document Information:
+  Title: NDAA
+  Category: national_security
+  Processed: 2026-01-21 02:36:29
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 36,589 characters
+Total tokens: 1,906
+Unique tokens: 591
+Total phrases: 465
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. defense                        (71 occurrences)
+ 2. model                          (38 occurrences)
+ 3. chief                          (32 occurrences)
+ 4. officer                        (28 occurrences)
+ 5. national                       (25 occurrences)
+ 6. term                           (25 occurrences)
+ 7. community                      (24 occurrences)
+ 8. develop                        (24 occurrences)
+ 9. security                       (24 occurrences)
+10. functional                     (22 occurrences)
+11. military                       (18 occurrences)
+12. ligence                        (17 occurrences)
+13. year                           (16 occurrences)
+14. assessment                     (16 occurrences)
+15. team                           (16 occurrences)
+16. appropriate                    (16 occurrences)
+17. committee                      (15 occurrences)
+18. cross                          (15 occurrences)
+19. later                          (14 occurrences)
+20. information                    (14 occurrences)
+21. environment                    (14 occurrences)
+22. development                    (13 occurrences)
+23. lead                           (13 occurrences)
+24. technical                      (13 occurrences)
+25. guidance                       (12 occurrences)
+26. command                        (12 occurrences)
+27. staff                          (12 occurrences)
+28. identify                       (12 occurrences)
+29. advanced                       (12 occurrences)
+30. fiscal                         (11 occurrences)
+31. application                    (11 occurrences)
+32. steering                       (11 occurrences)
+33. public                         (10 occurrences)
+34. agency                         (10 occurrences)
+35. risk                           (10 occurrences)
+36. ment                           (10 occurrences)
+37. sandbox                        (10 occurrences)
+38. task                           (10 occurrences)
+39. adversary                      (10 occurrences)
+40. service                        (9 occurrences)
+41. operational                    (9 occurrences)
+42. tion                           (9 occurrences)
+43. give                           (9 occurrences)
+44. joint                          (9 occurrences)
+45. function                       (9 occurrences)
+46. performance                    (8 occurrences)
+47. resource                       (8 occurrences)
+48. consider                       (8 occurrences)
+49. describe                       (8 occurrences)
+50. purpose                        (8 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. subtitle d
+ 2. fiscal year
+ 3. subpara- 
+ graph
+ 4. datum center
+ 5. military installation
+ 6. triennial update
+ 7. additional resource usage
+ 8. datum center
+ 9. increase footprint
+10. ii assessment
+11. datum center
+12. iii anticipate effect
+13. surround community
+14. 
+ increase power
+15. resource need
+16. datum center
+17. military installation
+18. iv strategy
+19. 
+ community
+20. military installation
+21. data center
+22. infrastructure planning
+23. broad need
+24. 3 triennial
+25. update roadmap
+26. department systems
+27. exclusion 
+ removal
+28. cover artificial intelligence
+29. 2 consideration
+30. department systems
+31. 
+ enactment
+32. defense wide guidance
+33. national 
+ security
+34. 3 prohibitionforcontractors
+35. con- 
+ tract
+36. b use
+37. artificial intelligence developed
+38. 
+ artificial intelligence
+39. con- 
+ tractor
+40. con- 
+ tractor
+41. artificial intelligence
+42. perform- 
+ ance
+43. b waiver
+44. general.—the secretary
+45. 
+ prohibition
+46. scientifically valid research
+47. 20 u.s.c.
+48. national security
+49. counter terrorism
+50. operational military activity

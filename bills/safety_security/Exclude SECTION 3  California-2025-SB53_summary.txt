@@ -1,0 +1,134 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: Exclude SECTION 3  California-2025-SB53
+================================================================================
+
+Document Information:
+  Title: Exclude SECTION 3  California-2025-SB53
+  Category: safety_security
+  Processed: 2026-01-21 02:36:36
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 41,193 characters
+Total tokens: 2,638
+Unique tokens: 676
+Total phrases: 633
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. frontier                       (170 occurrences)
+ 2. developer                      (105 occurrences)
+ 3. model                          (78 occurrences)
+ 4. risk                           (48 occurrences)
+ 5. employee                       (42 occurrences)
+ 6. large                          (39 occurrences)
+ 7. safety                         (37 occurrences)
+ 8. catastrophic                   (35 occurrences)
+ 9. public                         (34 occurrences)
+10. incident                       (32 occurrences)
+11. information                    (29 occurrences)
+12. law                            (26 occurrences)
+13. foundation                     (24 occurrences)
+14. office                         (23 occurrences)
+15. emergency                      (23 occurrences)
+16. services                       (23 occurrences)
+17. critical                       (23 occurrences)
+18. code                           (21 occurrences)
+19. subdivision                    (20 occurrences)
+20. result                         (17 occurrences)
+21. framework                      (16 occurrences)
+22. federal                        (16 occurrences)
+23. following                      (16 occurrences)
+24. government                     (14 occurrences)
+25. internal                       (14 occurrences)
+26. state                          (13 occurrences)
+27. apply                          (12 occurrences)
+28. describe                       (12 occurrences)
+29. attorney                       (12 occurrences)
+30. assessment                     (11 occurrences)
+31. agency                         (11 occurrences)
+32. purpose                        (11 occurrences)
+33. commence                       (10 occurrences)
+34. business                       (10 occurrences)
+35. standard                       (10 occurrences)
+36. general                        (10 occurrences)
+37. development                    (10 occurrences)
+38. legislature                    (10 occurrences)
+39. protect                        (10 occurrences)
+40. loss                           (10 occurrences)
+41. control                        (10 occurrences)
+42. professions                    (9 occurrences)
+43. exist                          (9 occurrences)
+44. transparency                   (9 occurrences)
+45. publish                        (9 occurrences)
+46. california                     (9 occurrences)
+47. adopt                          (9 occurrences)
+48. reasonable                     (9 occurrences)
+49. cause                          (9 occurrences)
+50. right                          (9 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. business professions code
+ 2. government code
+ 3. labor code
+ 4. artificial intelligence
+ 5. artificial intelligence model
+ 6. large developer
+ 7. exist law
+ 8. artificial intelligence
+ 9. 
+ substantial modification
+10. foundation model
+11. frontier 
+ developer
+12. large frontier developer
+13. 
+ internet website
+14. frontier ai framework
+15. large frontier developer
+16. national standard
+17. international standard
+18. frontier ai framework
+19. large frontier developer
+20. emergency services
+21. catastrophic risk
+22. internal use
+23. frontier model
+24. emergency services
+25. 
+ frontier developer
+26. emergency services
+27. catastrophic risk
+28. internal use
+29. frontier model
+30. critical safety incident
+31. emergency services
+32. catastrophic risk
+33. internet use
+34. cover employee report
+35. whistleblow protection
+36. civil penalty
+37. attorney 
+ general
+38. 2 exist law
+39. government operations agency
+40. exist law
+41. interagency body
+42. comprehensive inventory
+43. government operations agency
+44. 
+ framework
+45. artificial intelligence
+46. government operations agency
+47. 
+ consortium
+48. budget act
+49. exist law
+50. certain entity

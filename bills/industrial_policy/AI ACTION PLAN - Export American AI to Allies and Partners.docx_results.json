@@ -1,0 +1,394 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Export American AI to Allies and Partners.docx",
+    "category": "industrial_policy",
+    "processed_date": "2026-01-21T02:35:53.920858"
+  },
+  "statistics": {
+    "raw_text_length": 1001,
+    "total_tokens": 79,
+    "total_phrases": 14,
+    "unique_tokens": 64
+  },
+  "tokens": [
+    "export",
+    "american",
+    "allies",
+    "partners",
+    "meet",
+    "global",
+    "demand",
+    "export",
+    "stack",
+    "hardware",
+    "model",
+    "software",
+    "application",
+    "standard",
+    "country",
+    "willing",
+    "join",
+    "america",
+    "alliance",
+    "failure",
+    "meet",
+    "demand",
+    "unforced",
+    "error",
+    "cause",
+    "country",
+    "turn",
+    "rival",
+    "distribution",
+    "diffusion",
+    "american",
+    "stop",
+    "strategic",
+    "rival",
+    "make",
+    "ally",
+    "dependent",
+    "foreign",
+    "adversary",
+    "recommend",
+    "policy",
+    "actions",
+    "operationalize",
+    "program",
+    "doc",
+    "aim",
+    "gather",
+    "proposal",
+    "industry",
+    "consortium",
+    "stack",
+    "export",
+    "package",
+    "consortium",
+    "select",
+    "doc",
+    "economic",
+    "diplomacy",
+    "action",
+    "group",
+    "trade",
+    "development",
+    "agency",
+    "export",
+    "import",
+    "bank",
+    "international",
+    "development",
+    "finance",
+    "corporation",
+    "state",
+    "dos",
+    "coordinate",
+    "doc",
+    "facilitate",
+    "deal",
+    "meet",
+    "security",
+    "standard"
+  ],
+  "phrases": [
+    "american ai",
+    "united states",
+    "global demand",
+    "america ai alliance",
+    "unforced error",
+    "\n distribution",
+    "american technology",
+    "strategic rival",
+    "foreign adversary technology",
+    "recommend policy actions",
+    "industry consortium",
+    "export import bank",
+    "state dos",
+    "u.s.-approve security requirement"
+  ],
+  "token_frequencies": {
+    "export": 4,
+    "meet": 3,
+    "doc": 3,
+    "american": 2,
+    "demand": 2,
+    "stack": 2,
+    "standard": 2,
+    "country": 2,
+    "rival": 2,
+    "consortium": 2,
+    "development": 2,
+    "allies": 1,
+    "partners": 1,
+    "global": 1,
+    "hardware": 1,
+    "model": 1,
+    "software": 1,
+    "application": 1,
+    "willing": 1,
+    "join": 1,
+    "america": 1,
+    "alliance": 1,
+    "failure": 1,
+    "unforced": 1,
+    "error": 1,
+    "cause": 1,
+    "turn": 1,
+    "distribution": 1,
+    "diffusion": 1,
+    "stop": 1,
+    "strategic": 1,
+    "make": 1,
+    "ally": 1,
+    "dependent": 1,
+    "foreign": 1,
+    "adversary": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "operationalize": 1,
+    "program": 1,
+    "aim": 1,
+    "gather": 1,
+    "proposal": 1,
+    "industry": 1,
+    "package": 1,
+    "select": 1,
+    "economic": 1,
+    "diplomacy": 1,
+    "action": 1,
+    "group": 1,
+    "trade": 1,
+    "agency": 1,
+    "import": 1,
+    "bank": 1,
+    "international": 1,
+    "finance": 1,
+    "corporation": 1,
+    "state": 1,
+    "dos": 1,
+    "coordinate": 1,
+    "facilitate": 1,
+    "deal": 1,
+    "security": 1
+  },
+  "top_tokens": [
+    {
+      "token": "export",
+      "count": 4
+    },
+    {
+      "token": "meet",
+      "count": 3
+    },
+    {
+      "token": "doc",
+      "count": 3
+    },
+    {
+      "token": "american",
+      "count": 2
+    },
+    {
+      "token": "demand",
+      "count": 2
+    },
+    {
+      "token": "stack",
+      "count": 2
+    },
+    {
+      "token": "standard",
+      "count": 2
+    },
+    {
+      "token": "country",
+      "count": 2
+    },
+    {
+      "token": "rival",
+      "count": 2
+    },
+    {
+      "token": "consortium",
+      "count": 2
+    },
+    {
+      "token": "development",
+      "count": 2
+    },
+    {
+      "token": "allies",
+      "count": 1
+    },
+    {
+      "token": "partners",
+      "count": 1
+    },
+    {
+      "token": "global",
+      "count": 1
+    },
+    {
+      "token": "hardware",
+      "count": 1
+    },
+    {
+      "token": "model",
+      "count": 1
+    },
+    {
+      "token": "software",
+      "count": 1
+    },
+    {
+      "token": "application",
+      "count": 1
+    },
+    {
+      "token": "willing",
+      "count": 1
+    },
+    {
+      "token": "join",
+      "count": 1
+    },
+    {
+      "token": "america",
+      "count": 1
+    },
+    {
+      "token": "alliance",
+      "count": 1
+    },
+    {
+      "token": "failure",
+      "count": 1
+    },
+    {
+      "token": "unforced",
+      "count": 1
+    },
+    {
+      "token": "error",
+      "count": 1
+    },
+    {
+      "token": "cause",
+      "count": 1
+    },
+    {
+      "token": "turn",
+      "count": 1
+    },
+    {
+      "token": "distribution",
+      "count": 1
+    },
+    {
+      "token": "diffusion",
+      "count": 1
+    },
+    {
+      "token": "stop",
+      "count": 1
+    },
+    {
+      "token": "strategic",
+      "count": 1
+    },
+    {
+      "token": "make",
+      "count": 1
+    },
+    {
+      "token": "ally",
+      "count": 1
+    },
+    {
+      "token": "dependent",
+      "count": 1
+    },
+    {
+      "token": "foreign",
+      "count": 1
+    },
+    {
+      "token": "adversary",
+      "count": 1
+    },
+    {
+      "token": "recommend",
+      "count": 1
+    },
+    {
+      "token": "policy",
+      "count": 1
+    },
+    {
+      "token": "actions",
+      "count": 1
+    },
+    {
+      "token": "operationalize",
+      "count": 1
+    },
+    {
+      "token": "program",
+      "count": 1
+    },
+    {
+      "token": "aim",
+      "count": 1
+    },
+    {
+      "token": "gather",
+      "count": 1
+    },
+    {
+      "token": "proposal",
+      "count": 1
+    },
+    {
+      "token": "industry",
+      "count": 1
+    },
+    {
+      "token": "package",
+      "count": 1
+    },
+    {
+      "token": "select",
+      "count": 1
+    },
+    {
+      "token": "economic",
+      "count": 1
+    },
+    {
+      "token": "diplomacy",
+      "count": 1
+    },
+    {
+      "token": "action",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "american ai",
+    "united states",
+    "global demand",
+    "america ai alliance",
+    "unforced error",
+    "\n distribution",
+    "american technology",
+    "strategic rival",
+    "foreign adversary technology",
+    "recommend policy actions",
+    "industry consortium",
+    "export import bank",
+    "state dos",
+    "u.s.-approve security requirement"
+  ]
+}

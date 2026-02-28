@@ -1,0 +1,142 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: s232_119th_congress
+================================================================================
+
+Document Information:
+  Title: s232_119th_congress
+  Category: antitrust
+  Processed: 2026-01-21 02:35:42
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 13,527 characters
+Total tokens: 726
+Unique tokens: 278
+Total phrases: 198
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. pricing                        (43 occurrences)
+ 2. term                           (27 occurrences)
+ 3. price                          (25 occurrences)
+ 4. commission                     (19 occurrences)
+ 5. commercial                     (18 occurrences)
+ 6. service                        (17 occurrences)
+ 7. set                            (14 occurrences)
+ 8. information                    (13 occurrences)
+ 9. recommend                      (13 occurrences)
+10. distribute                     (12 occurrences)
+11. product                        (11 occurrences)
+12. nonpublic                      (9 occurrences)
+13. market                         (9 occurrences)
+14. attorney                       (9 occurrences)
+15. competitor                     (8 occurrences)
+16. trade                          (8 occurrences)
+17. defendant                      (8 occurrences)
+18. antitrust                      (7 occurrences)
+19. general                        (7 occurrences)
+20. federal                        (6 occurrences)
+21. employee                       (6 occurrences)
+22. independent                    (6 occurrences)
+23. contractor                     (6 occurrences)
+24. process                        (6 occurrences)
+25. purpose                        (5 occurrences)
+26. available                      (5 occurrences)
+27. distribution                   (5 occurrences)
+28. different                      (5 occurrences)
+29. customer                       (5 occurrences)
+30. seek                           (5 occurrences)
+31. applicable                     (5 occurrences)
+32. law                            (4 occurrences)
+33. related                        (4 occurrences)
+34. competition                    (4 occurrences)
+35. engage                         (4 occurrences)
+36. identical                      (4 occurrences)
+37. appropriate                    (4 occurrences)
+38. consumer                       (4 occurrences)
+39. occur                          (4 occurrences)
+40. relief                         (4 occurrences)
+41. presumption                    (4 occurrences)
+42. disclosure                     (4 occurrences)
+43. enforcement                    (3 occurrences)
+44. sherman                        (3 occurrences)
+45. give                           (3 occurrences)
+46. industry                       (3 occurrences)
+47. write                          (3 occurrences)
+48. later                          (3 occurrences)
+49. responsible                    (3 occurrences)
+50. development                    (3 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. anticompetitive conduct
+ 2. pricing 
+ algorithm
+ 3. pricing algorithm
+ 4. nonpublic competitor datum
+ 5. increase 
+ transparency
+ 6. sherman act
+ 7. short title
+ 8. clayton act
+ 9. distributing.--the term
+10. 
+ sale
+11. 5 nonpublic competitor
+12. nonpublic datum
+13. related market
+14. underlie datum
+15. narrative industry report
+16. news report
+17. business 
+ commentary
+18. commercial 
+ term
+19. relate product
+20. specific competitor
+21. 
+ term
+22. clayton act
+23. independent 
+ contractor
+24. computational process
+25. computational 
+ process
+26. machine learning
+27. price commercial term
+28. interstate foreign commerce
+29. competition law enforcement
+30. general.--a person
+31. pricing 
+ algorithm
+32. write request
+33. attorney general
+34. 
+ commission
+35. write 
+ request
+36. later date
+37. attorney general
+38. 
+ commission
+39. attorney general
+40. 
+ commission
+41. write report
+42. pricing algorithm
+43. shall 
+ include--
+44. 1 information
+45. pricing algorithm
+46. pricing algorithm
+47. contact information
+48. 
+ development
+49. pricing algorithm
+50. 2 information

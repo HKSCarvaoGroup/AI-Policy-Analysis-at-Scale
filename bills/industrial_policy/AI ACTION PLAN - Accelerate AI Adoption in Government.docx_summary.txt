@@ -1,0 +1,122 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Accelerate AI Adoption in Government.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Accelerate AI Adoption in Government.docx
+  Category: industrial_policy
+  Processed: 2026-01-21 02:35:53
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 2,432 characters
+Total tokens: 194
+Unique tokens: 131
+Total phrases: 37
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. council                        (8 occurrences)
+ 2. federal                        (7 occurrences)
+ 3. agency                         (7 occurrences)
+ 4. government                     (4 occurrences)
+ 5. omb                            (4 occurrences)
+ 6. chief                          (4 occurrences)
+ 7. officer                        (4 occurrences)
+ 8. adoption                       (3 occurrences)
+ 9. public                         (3 occurrences)
+10. case                           (3 occurrences)
+11. advanced                       (3 occurrences)
+12. coordination                   (3 occurrences)
+13. model                          (3 occurrences)
+14. accelerate                     (2 occurrences)
+15. tool                           (2 occurrences)
+16. great                          (2 occurrences)
+17. policy                         (2 occurrences)
+18. caioc                          (2 occurrences)
+19. interagency                    (2 occurrences)
+20. collaboration                  (2 occurrences)
+21. relevant                       (2 occurrences)
+22. management                     (2 occurrences)
+23. privacy                        (2 occurrences)
+24. create                         (2 occurrences)
+25. talent                         (2 occurrences)
+26. program                        (2 occurrences)
+27. gsa                            (2 occurrences)
+28. extent                         (2 occurrences)
+29. practicable                    (2 occurrences)
+30. transfer                       (2 occurrences)
+31. capability                     (2 occurrences)
+32. access                         (2 occurrences)
+33. service                        (2 occurrences)
+34. serve                          (1 occurrences)
+35. far                            (1 occurrences)
+36. efficiency                     (1 occurrences)
+37. slow                           (1 occurrences)
+38. manual                         (1 occurrences)
+39. internal                       (1 occurrences)
+40. process                        (1 occurrences)
+41. streamline                     (1 occurrences)
+42. interaction                    (1 occurrences)
+43. take                           (1 occurrences)
+44. transformative                 (1 occurrences)
+45. help                           (1 occurrences)
+46. deliver                        (1 occurrences)
+47. highly                         (1 occurrences)
+48. responsive                     (1 occurrences)
+49. american                       (1 occurrences)
+50. people                         (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. ai tool
+ 2. federal government
+ 3. use case
+ 4. public interaction
+ 5. transformative use
+ 6. american people
+ 7. onerous rule
+ 8. 
+ biden administration
+ 9. recommend policy actions
+10. 
+ primary venue
+11. interagency coordination
+12. ai 
+ adoption
+13. strategic coordination
+14. interagency council
+15. statistical policy
+16. federal privacy council
+17. talent exchange program
+18. rapid detail
+19. federal staff
+20. specialized ai talent
+21. personnel 
+ management
+22. ai procurement toolbox
+23. federal enterprise
+24. great extent
+25. 
+ system
+26. federal agency
+27. multiple 
+ model
+28. relevant privacy
+29. datum governance
+30. transparency law
+31. ample flexibility
+32. advanced ai capability
+33. use 
+ case
+34. federal agency
+35. maximum extent
+36. frontier language model
+37. 
+ delivery

@@ -1,0 +1,110 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: AI ACTION PLAN - Align Protection Measures Globally.docx
+================================================================================
+
+Document Information:
+  Title: AI ACTION PLAN - Align Protection Measures Globally.docx
+  Category: national_security
+  Processed: 2026-01-21 02:36:11
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 1,777 characters
+Total tokens: 150
+Unique tokens: 104
+Total phrases: 32
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. control                        (11 occurrences)
+ 2. export                         (4 occurrences)
+ 3. ally                           (4 occurrences)
+ 4. doc                            (4 occurrences)
+ 5. protection                     (3 occurrences)
+ 6. lead                           (3 occurrences)
+ 7. dos                            (3 occurrences)
+ 8. develop                        (3 occurrences)
+ 9. adversary                      (3 occurrences)
+10. supply                         (3 occurrences)
+11. align                          (2 occurrences)
+12. america                        (2 occurrences)
+13. impose                         (2 occurrences)
+14. policy                         (2 occurrences)
+15. coordination                   (2 occurrences)
+16. doe                            (2 occurrences)
+17. complementary                  (2 occurrences)
+18. strategic                      (2 occurrences)
+19. work                           (2 occurrences)
+20. exist                          (2 occurrences)
+21. plan                           (2 occurrences)
+22. adopt                          (2 occurrences)
+23. dod                            (2 occurrences)
+24. ensure                         (2 occurrences)
+25. defense                        (2 occurrences)
+26. measures                       (1 occurrences)
+27. globally                       (1 occurrences)
+28. strong                         (1 occurrences)
+29. sensitive                      (1 occurrences)
+30. encourage                      (1 occurrences)
+31. partner                        (1 occurrences)
+32. follow                         (1 occurrences)
+33. backfill                       (1 occurrences)
+34. tool                           (1 occurrences)
+35. foreign                        (1 occurrences)
+36. product                        (1 occurrences)
+37. rule                           (1 occurrences)
+38. secondary                      (1 occurrences)
+39. tariff                         (1 occurrences)
+40. achieve                        (1 occurrences)
+41. great                          (1 occurrences)
+42. international                  (1 occurrences)
+43. alignment                      (1 occurrences)
+44. recommend                      (1 occurrences)
+45. actions                        (1 occurrences)
+46. nsc                            (1 occurrences)
+47. nsf                            (1 occurrences)
+48. implement                      (1 occurrences)
+49. share                          (1 occurrences)
+50. information                    (1 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. strong export control
+ 2. sensitive technology
+ 3. u.s. control
+ 4. great international alignment
+ 5. recommend policy actions
+ 6. basic research
+ 7. high education
+ 8. strategic adversary
+ 9. exist effort
+10. new diplomatic campaign
+11. ai global alliance
+12. align incentive
+13. policy lever
+14. key ally
+15. export control
+16. supply chain
+17. american ally
+18. export control
+19. expand new initiative
+20. plurilateral control
+21. sole reliance
+22. multilateral treaty body
+23. exist u.s. control
+24. 
+ future control
+25. play field
+26. u.s. allied control
+27. u.s. export control
+28. new control
+29. u.s. adversary
+30. defense industrial base
+31. control stake
+32. defense supplier

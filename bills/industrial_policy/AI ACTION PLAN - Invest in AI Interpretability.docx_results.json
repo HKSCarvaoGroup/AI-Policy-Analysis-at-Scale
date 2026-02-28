@@ -1,0 +1,458 @@
+{
+  "bill_info": {
+    "title": "AI ACTION PLAN - Invest in AI Interpretability.docx",
+    "category": "industrial_policy",
+    "processed_date": "2026-01-21T02:35:54.055589"
+  },
+  "statistics": {
+    "raw_text_length": 1361,
+    "total_tokens": 103,
+    "total_phrases": 26,
+    "unique_tokens": 80
+  },
+  "tokens": [
+    "invest",
+    "interpretability",
+    "control",
+    "robustness",
+    "breakthrough",
+    "today",
+    "inner",
+    "working",
+    "frontier",
+    "poorly",
+    "understand",
+    "technologist",
+    "know",
+    "llms",
+    "work",
+    "high",
+    "level",
+    "explain",
+    "model",
+    "produce",
+    "specific",
+    "output",
+    "hard",
+    "predict",
+    "behavior",
+    "specific",
+    "lack",
+    "predictability",
+    "turn",
+    "challenge",
+    "advanced",
+    "defense",
+    "national",
+    "security",
+    "application",
+    "life",
+    "stake",
+    "well",
+    "able",
+    "full",
+    "potential",
+    "high",
+    "stake",
+    "national",
+    "security",
+    "domain",
+    "fundamental",
+    "breakthrough",
+    "research",
+    "problem",
+    "recommend",
+    "policy",
+    "actions",
+    "launch",
+    "development",
+    "program",
+    "lead",
+    "defense",
+    "advanced",
+    "research",
+    "projects",
+    "agency",
+    "collaboration",
+    "caisi",
+    "doc",
+    "nsf",
+    "advance",
+    "interpretability",
+    "control",
+    "adversarial",
+    "robustness",
+    "prioritize",
+    "fundamental",
+    "advancement",
+    "interpretability",
+    "control",
+    "robustness",
+    "forthcoming",
+    "national",
+    "strategic",
+    "plan",
+    "dod",
+    "doe",
+    "caisi",
+    "doc",
+    "homeland",
+    "security",
+    "dhs",
+    "nsf",
+    "academic",
+    "partner",
+    "coordinate",
+    "hackathon",
+    "initiative",
+    "solicit",
+    "good",
+    "bright",
+    "academia",
+    "test",
+    "transparency",
+    "control",
+    "security",
+    "vulnerability"
+  ],
+  "phrases": [
+    "ai interpretability",
+    "robustness \n breakthrough",
+    "inner working",
+    "frontier ai system",
+    "high level",
+    "specific output",
+    "specific ai system",
+    "advanced ai",
+    "national security",
+    "\n application",
+    "united states",
+    "ai system",
+    "full potential",
+    "fundamental breakthrough",
+    "research problem",
+    "recommend policy actions",
+    "technology development program",
+    "ai interpretability",
+    "ai control system",
+    "adversarial robustness",
+    "fundamental advancement",
+    "ai interpretability",
+    "homeland security",
+    "academic partner",
+    "u.s. academia",
+    "ai \n system"
+  ],
+  "token_frequencies": {
+    "control": 4,
+    "security": 4,
+    "interpretability": 3,
+    "robustness": 3,
+    "national": 3,
+    "breakthrough": 2,
+    "high": 2,
+    "specific": 2,
+    "advanced": 2,
+    "defense": 2,
+    "stake": 2,
+    "fundamental": 2,
+    "research": 2,
+    "caisi": 2,
+    "doc": 2,
+    "nsf": 2,
+    "invest": 1,
+    "today": 1,
+    "inner": 1,
+    "working": 1,
+    "frontier": 1,
+    "poorly": 1,
+    "understand": 1,
+    "technologist": 1,
+    "know": 1,
+    "llms": 1,
+    "work": 1,
+    "level": 1,
+    "explain": 1,
+    "model": 1,
+    "produce": 1,
+    "output": 1,
+    "hard": 1,
+    "predict": 1,
+    "behavior": 1,
+    "lack": 1,
+    "predictability": 1,
+    "turn": 1,
+    "challenge": 1,
+    "application": 1,
+    "life": 1,
+    "well": 1,
+    "able": 1,
+    "full": 1,
+    "potential": 1,
+    "domain": 1,
+    "problem": 1,
+    "recommend": 1,
+    "policy": 1,
+    "actions": 1,
+    "launch": 1,
+    "development": 1,
+    "program": 1,
+    "lead": 1,
+    "projects": 1,
+    "agency": 1,
+    "collaboration": 1,
+    "advance": 1,
+    "adversarial": 1,
+    "prioritize": 1,
+    "advancement": 1,
+    "forthcoming": 1,
+    "strategic": 1,
+    "plan": 1,
+    "dod": 1,
+    "doe": 1,
+    "homeland": 1,
+    "dhs": 1,
+    "academic": 1,
+    "partner": 1,
+    "coordinate": 1,
+    "hackathon": 1,
+    "initiative": 1,
+    "solicit": 1,
+    "good": 1,
+    "bright": 1,
+    "academia": 1,
+    "test": 1,
+    "transparency": 1,
+    "vulnerability": 1
+  },
+  "top_tokens": [
+    {
+      "token": "control",
+      "count": 4
+    },
+    {
+      "token": "security",
+      "count": 4
+    },
+    {
+      "token": "interpretability",
+      "count": 3
+    },
+    {
+      "token": "robustness",
+      "count": 3
+    },
+    {
+      "token": "national",
+      "count": 3
+    },
+    {
+      "token": "breakthrough",
+      "count": 2
+    },
+    {
+      "token": "high",
+      "count": 2
+    },
+    {
+      "token": "specific",
+      "count": 2
+    },
+    {
+      "token": "advanced",
+      "count": 2
+    },
+    {
+      "token": "defense",
+      "count": 2
+    },
+    {
+      "token": "stake",
+      "count": 2
+    },
+    {
+      "token": "fundamental",
+      "count": 2
+    },
+    {
+      "token": "research",
+      "count": 2
+    },
+    {
+      "token": "caisi",
+      "count": 2
+    },
+    {
+      "token": "doc",
+      "count": 2
+    },
+    {
+      "token": "nsf",
+      "count": 2
+    },
+    {
+      "token": "invest",
+      "count": 1
+    },
+    {
+      "token": "today",
+      "count": 1
+    },
+    {
+      "token": "inner",
+      "count": 1
+    },
+    {
+      "token": "working",
+      "count": 1
+    },
+    {
+      "token": "frontier",
+      "count": 1
+    },
+    {
+      "token": "poorly",
+      "count": 1
+    },
+    {
+      "token": "understand",
+      "count": 1
+    },
+    {
+      "token": "technologist",
+      "count": 1
+    },
+    {
+      "token": "know",
+      "count": 1
+    },
+    {
+      "token": "llms",
+      "count": 1
+    },
+    {
+      "token": "work",
+      "count": 1
+    },
+    {
+      "token": "level",
+      "count": 1
+    },
+    {
+      "token": "explain",
+      "count": 1
+    },
+    {
+      "token": "model",
+      "count": 1
+    },
+    {
+      "token": "produce",
+      "count": 1
+    },
+    {
+      "token": "output",
+      "count": 1
+    },
+    {
+      "token": "hard",
+      "count": 1
+    },
+    {
+      "token": "predict",
+      "count": 1
+    },
+    {
+      "token": "behavior",
+      "count": 1
+    },
+    {
+      "token": "lack",
+      "count": 1
+    },
+    {
+      "token": "predictability",
+      "count": 1
+    },
+    {
+      "token": "turn",
+      "count": 1
+    },
+    {
+      "token": "challenge",
+      "count": 1
+    },
+    {
+      "token": "application",
+      "count": 1
+    },
+    {
+      "token": "life",
+      "count": 1
+    },
+    {
+      "token": "well",
+      "count": 1
+    },
+    {
+      "token": "able",
+      "count": 1
+    },
+    {
+      "token": "full",
+      "count": 1
+    },
+    {
+      "token": "potential",
+      "count": 1
+    },
+    {
+      "token": "domain",
+      "count": 1
+    },
+    {
+      "token": "problem",
+      "count": 1
+    },
+    {
+      "token": "recommend",
+      "count": 1
+    },
+    {
+      "token": "policy",
+      "count": 1
+    },
+    {
+      "token": "actions",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "ai interpretability",
+    "robustness \n breakthrough",
+    "inner working",
+    "frontier ai system",
+    "high level",
+    "specific output",
+    "specific ai system",
+    "advanced ai",
+    "national security",
+    "\n application",
+    "united states",
+    "ai system",
+    "full potential",
+    "fundamental breakthrough",
+    "research problem",
+    "recommend policy actions",
+    "technology development program",
+    "ai interpretability",
+    "ai control system",
+    "adversarial robustness",
+    "fundamental advancement",
+    "ai interpretability",
+    "homeland security",
+    "academic partner",
+    "u.s. academia",
+    "ai \n system"
+  ]
+}

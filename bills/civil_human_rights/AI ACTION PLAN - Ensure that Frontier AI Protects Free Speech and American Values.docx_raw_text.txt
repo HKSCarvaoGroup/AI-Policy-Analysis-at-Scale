@@ -1,0 +1,21 @@
+Ensure that Frontier AI Protects Free Speech and American
+Values
+AI systems will play a profound role in how we educate our children, do our jobs,
+and consume media. It is essential that these systems be built from the ground
+up with freedom of speech and expression in mind, and that U.S. government
+policy does not interfere with that objective. We must ensure that free speech
+flourishes in the era of AI and that AI procured by the Federal government
+objectively reflects truth rather than social engineering agendas.
+Recommended Policy Actions
+• Led by the Department of Commerce (DOC) through the National Institute
+of Standards and Technology (NIST), revise the NIST AI Risk
+Management Framework to eliminate references to misinformation,
+Diversity, Equity, and Inclusion, and climate change. 6
+• Update Federal procurement guidelines to ensure that the government
+only contracts with frontier large language model (LLM) developers who
+ensure that their systems are objective and free from top-down ideological
+bias.
+• Led by DOC through NIST’s Center for AI Standards and Innovation
+(CAISI), conduct research and, as appropriate, publish evaluations of
+frontier models from the People’s Republic of China for alignment with
+Chinese Communist Party talking points and censorship.

@@ -1,0 +1,135 @@
+================================================================================
+DOCUMENT PROCESSING SUMMARY: hr3919_119th_congress
+================================================================================
+
+Document Information:
+  Title: hr3919_119th_congress
+  Category: national_security
+  Processed: 2026-01-21 02:36:31
+
+--------------------------------------------------------------------------------
+STATISTICS
+--------------------------------------------------------------------------------
+
+Raw text length: 6,564 characters
+Total tokens: 385
+Unique tokens: 218
+Total phrases: 103
+
+--------------------------------------------------------------------------------
+TOP 50 TOKENS
+--------------------------------------------------------------------------------
+
+ 1. security                       (18 occurrences)
+ 2. threat                         (12 occurrences)
+ 3. actor                          (11 occurrences)
+ 4. playbook                       (8 occurrences)
+ 5. advanced                       (7 occurrences)
+ 6. model                          (7 occurrences)
+ 7. develop                        (6 occurrences)
+ 8. committee                      (6 occurrences)
+ 9. term                           (6 occurrences)
+10. national                       (5 occurrences)
+11. strategy                       (5 occurrences)
+12. development                    (5 occurrences)
+13. highly                         (5 occurrences)
+14. theft                          (4 occurrences)
+15. component                      (4 occurrences)
+16. respect                        (4 occurrences)
+17. government                     (4 occurrences)
+18. relevant                       (4 occurrences)
+19. private                        (4 occurrences)
+20. research                       (4 occurrences)
+21. secure                         (3 occurrences)
+22. relate                         (3 occurrences)
+23. center                         (3 occurrences)
+24. identification                 (3 occurrences)
+25. information                    (3 occurrences)
+26. insight                        (3 occurrences)
+27. cyber                          (3 occurrences)
+28. sector                         (3 occurrences)
+29. conduct                        (3 occurrences)
+30. matter                         (3 occurrences)
+31. expert                         (3 occurrences)
+32. appropriate                    (3 occurrences)
+33. congressional                  (3 occurrences)
+34. public                         (3 occurrences)
+35. agency                         (2 occurrences)
+36. developer                      (2 occurrences)
+37. capable                        (2 occurrences)
+38. cybersecurity                  (2 occurrences)
+39. risk                           (2 occurrences)
+40. protect                        (2 occurrences)
+41. critical                       (2 occurrences)
+42. access                         (2 occurrences)
+43. progress                       (2 occurrences)
+44. level                          (2 occurrences)
+45. covered                        (2 occurrences)
+46. weight                         (2 occurrences)
+47. insider                        (2 occurrences)
+48. classified                     (2 occurrences)
+49. unclassified                   (2 occurrences)
+50. suitable                       (2 occurrences)
+
+--------------------------------------------------------------------------------
+TOP 50 PHRASES
+--------------------------------------------------------------------------------
+
+ 1. national security agency
+ 2. short title
+ 3. requirement.--the director
+ 4. national security agency
+ 5. successor office
+ 6. cover ai technology
+ 7. technology theft
+ 8. threat actor
+ 9. 1 identification
+10. potential vulnerability
+11. advanced ai developer
+12. cover ai technology
+13. cybersecurity risk
+14. security challenge
+15. cover ai technology
+16. critical 
+ component
+17. threat vector
+18. threat actor
+19. ai model
+20. key component
+21. advanced ai system
+22. training 
+ system
+23. c related information
+24. 3 strategy
+25. cyber 
+ threat
+26. threat actor
+27. cover ai technology
+28. 4 identification
+29. substantial involvement
+30. 5 analysis
+31. united states government
+32. hypothetical 
+ initiative
+33. model weight
+34. insider threat
+35. emergency response
+36. 
+ strategy
+37. technology 
+ theft
+38. threat actor
+39. shall 
+ include--
+40. 1 detailed methodology
+41. intelligence assessment
+42. classified annex
+43. 2 unclassified portion
+44. general guideline
+45. good practice
+46. relevant 
+ individual
+47. private sector
+48. ai security playbook
+49. prominent ai developer
+50. national security

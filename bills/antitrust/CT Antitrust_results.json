@@ -1,0 +1,458 @@
+{
+  "bill_info": {
+    "title": "CT Antitrust",
+    "category": "antitrust",
+    "processed_date": "2026-01-21T02:35:34.788329"
+  },
+  "statistics": {
+    "raw_text_length": 1702,
+    "total_tokens": 112,
+    "total_phrases": 26,
+    "unique_tokens": 71
+  },
+  "tokens": [
+    "revenue",
+    "management",
+    "device",
+    "device",
+    "commonly",
+    "know",
+    "revenue",
+    "management",
+    "software",
+    "programmed",
+    "automate",
+    "process",
+    "perform",
+    "calculation",
+    "nonpublic",
+    "competitor",
+    "concern",
+    "local",
+    "state",
+    "wide",
+    "rent",
+    "occupancy",
+    "level",
+    "purpose",
+    "advise",
+    "landlord",
+    "leave",
+    "unit",
+    "vacant",
+    "rent",
+    "landlord",
+    "obtain",
+    "unit",
+    "revenue",
+    "management",
+    "device",
+    "product",
+    "incorporate",
+    "revenue",
+    "management",
+    "device",
+    "publish",
+    "exist",
+    "rental",
+    "aggregated",
+    "manner",
+    "recommend",
+    "rental",
+    "rate",
+    "occupancy",
+    "level",
+    "future",
+    "lease",
+    "product",
+    "purpose",
+    "rent",
+    "income",
+    "limit",
+    "accordance",
+    "affordable",
+    "housing",
+    "program",
+    "guideline",
+    "local",
+    "state",
+    "federal",
+    "program",
+    "nonpublic",
+    "competitor",
+    "information",
+    "available",
+    "general",
+    "public",
+    "information",
+    "actual",
+    "rent",
+    "amount",
+    "occupancy",
+    "level",
+    "lease",
+    "start",
+    "similar",
+    "regardless",
+    "information",
+    "attributable",
+    "specific",
+    "competitor",
+    "anonymize",
+    "derive",
+    "compete",
+    "related",
+    "market",
+    "unlawful",
+    "practice",
+    "general",
+    "statute",
+    "revenue",
+    "management",
+    "device",
+    "set",
+    "rental",
+    "rate",
+    "occupancy",
+    "level",
+    "residential",
+    "dwelling",
+    "unit",
+    "subject",
+    "investigation",
+    "enforcement",
+    "general",
+    "statute"
+  ],
+  "phrases": [
+    "revenue management device",
+    "revenue management software",
+    "occupancy level",
+    "\n purpose",
+    "exist rental datum",
+    "aggregated manner",
+    "rental rate",
+    "occupancy level",
+    "future lease",
+    "rent income limit",
+    "nonpublic competitor datum",
+    "general public",
+    "occupancy level",
+    "lease start",
+    "similar \n datum",
+    "\n specific competitor",
+    "related \n market",
+    "unlawful practice",
+    "\n general statute",
+    "revenue management device",
+    "rental rate",
+    "occupancy level",
+    "residential dwelling unit",
+    "c violation",
+    "investigation enforcement provision",
+    "\n general statute"
+  ],
+  "token_frequencies": {
+    "revenue": 5,
+    "management": 5,
+    "device": 5,
+    "rent": 4,
+    "occupancy": 4,
+    "level": 4,
+    "competitor": 3,
+    "unit": 3,
+    "rental": 3,
+    "information": 3,
+    "general": 3,
+    "nonpublic": 2,
+    "local": 2,
+    "state": 2,
+    "purpose": 2,
+    "landlord": 2,
+    "product": 2,
+    "rate": 2,
+    "lease": 2,
+    "program": 2,
+    "statute": 2,
+    "commonly": 1,
+    "know": 1,
+    "software": 1,
+    "programmed": 1,
+    "automate": 1,
+    "process": 1,
+    "perform": 1,
+    "calculation": 1,
+    "concern": 1,
+    "wide": 1,
+    "advise": 1,
+    "leave": 1,
+    "vacant": 1,
+    "obtain": 1,
+    "incorporate": 1,
+    "publish": 1,
+    "exist": 1,
+    "aggregated": 1,
+    "manner": 1,
+    "recommend": 1,
+    "future": 1,
+    "income": 1,
+    "limit": 1,
+    "accordance": 1,
+    "affordable": 1,
+    "housing": 1,
+    "guideline": 1,
+    "federal": 1,
+    "available": 1,
+    "public": 1,
+    "actual": 1,
+    "amount": 1,
+    "start": 1,
+    "similar": 1,
+    "regardless": 1,
+    "attributable": 1,
+    "specific": 1,
+    "anonymize": 1,
+    "derive": 1,
+    "compete": 1,
+    "related": 1,
+    "market": 1,
+    "unlawful": 1,
+    "practice": 1,
+    "set": 1,
+    "residential": 1,
+    "dwelling": 1,
+    "subject": 1,
+    "investigation": 1,
+    "enforcement": 1
+  },
+  "top_tokens": [
+    {
+      "token": "revenue",
+      "count": 5
+    },
+    {
+      "token": "management",
+      "count": 5
+    },
+    {
+      "token": "device",
+      "count": 5
+    },
+    {
+      "token": "rent",
+      "count": 4
+    },
+    {
+      "token": "occupancy",
+      "count": 4
+    },
+    {
+      "token": "level",
+      "count": 4
+    },
+    {
+      "token": "competitor",
+      "count": 3
+    },
+    {
+      "token": "unit",
+      "count": 3
+    },
+    {
+      "token": "rental",
+      "count": 3
+    },
+    {
+      "token": "information",
+      "count": 3
+    },
+    {
+      "token": "general",
+      "count": 3
+    },
+    {
+      "token": "nonpublic",
+      "count": 2
+    },
+    {
+      "token": "local",
+      "count": 2
+    },
+    {
+      "token": "state",
+      "count": 2
+    },
+    {
+      "token": "purpose",
+      "count": 2
+    },
+    {
+      "token": "landlord",
+      "count": 2
+    },
+    {
+      "token": "product",
+      "count": 2
+    },
+    {
+      "token": "rate",
+      "count": 2
+    },
+    {
+      "token": "lease",
+      "count": 2
+    },
+    {
+      "token": "program",
+      "count": 2
+    },
+    {
+      "token": "statute",
+      "count": 2
+    },
+    {
+      "token": "commonly",
+      "count": 1
+    },
+    {
+      "token": "know",
+      "count": 1
+    },
+    {
+      "token": "software",
+      "count": 1
+    },
+    {
+      "token": "programmed",
+      "count": 1
+    },
+    {
+      "token": "automate",
+      "count": 1
+    },
+    {
+      "token": "process",
+      "count": 1
+    },
+    {
+      "token": "perform",
+      "count": 1
+    },
+    {
+      "token": "calculation",
+      "count": 1
+    },
+    {
+      "token": "concern",
+      "count": 1
+    },
+    {
+      "token": "wide",
+      "count": 1
+    },
+    {
+      "token": "advise",
+      "count": 1
+    },
+    {
+      "token": "leave",
+      "count": 1
+    },
+    {
+      "token": "vacant",
+      "count": 1
+    },
+    {
+      "token": "obtain",
+      "count": 1
+    },
+    {
+      "token": "incorporate",
+      "count": 1
+    },
+    {
+      "token": "publish",
+      "count": 1
+    },
+    {
+      "token": "exist",
+      "count": 1
+    },
+    {
+      "token": "aggregated",
+      "count": 1
+    },
+    {
+      "token": "manner",
+      "count": 1
+    },
+    {
+      "token": "recommend",
+      "count": 1
+    },
+    {
+      "token": "future",
+      "count": 1
+    },
+    {
+      "token": "income",
+      "count": 1
+    },
+    {
+      "token": "limit",
+      "count": 1
+    },
+    {
+      "token": "accordance",
+      "count": 1
+    },
+    {
+      "token": "affordable",
+      "count": 1
+    },
+    {
+      "token": "housing",
+      "count": 1
+    },
+    {
+      "token": "guideline",
+      "count": 1
+    },
+    {
+      "token": "federal",
+      "count": 1
+    },
+    {
+      "token": "available",
+      "count": 1
+    }
+  ],
+  "top_phrases": [
+    "revenue management device",
+    "revenue management software",
+    "occupancy level",
+    "\n purpose",
+    "exist rental datum",
+    "aggregated manner",
+    "rental rate",
+    "occupancy level",
+    "future lease",
+    "rent income limit",
+    "nonpublic competitor datum",
+    "general public",
+    "occupancy level",
+    "lease start",
+    "similar \n datum",
+    "\n specific competitor",
+    "related \n market",
+    "unlawful practice",
+    "\n general statute",
+    "revenue management device",
+    "rental rate",
+    "occupancy level",
+    "residential dwelling unit",
+    "c violation",
+    "investigation enforcement provision",
+    "\n general statute"
+  ]
+}
